@@ -217,6 +217,29 @@ Le premier problème est le nom. Les médecins ne classent pas ce trouble parmi 
 
 **Livrables attendus** : le journal de recherche, le tableau des études, une synthèse par question avec sa certitude, et le dossier d’une page.
 
+## Ce que ce dossier n'a pas livré de cette méthode
+
+Un lecteur accorde à un document le crédit de la méthode qu'il annonce. Celle-ci a été écrite en
+même temps que le dossier, et plusieurs de ses livrables n'existent pas. Le relevé complet, une
+ligne par promesse, est dans [revue/promesses.tsv](revue/promesses.tsv) ; l'essentiel :
+
+- **Aucun protocole daté n'a été figé avant lecture des résultats.** Le dossier a été écrit en
+  deux jours, les questions arrêtées en cours de route. Cette promesse-là ne peut pas être tenue
+  après coup : elle vaut pour le prochain dossier, pas pour celui-ci.
+- **Le journal de recherche n'est pas au format PRISMA-S.** Les bases, les dates et les langues
+  sont données en prose ; l'équation exacte de chaque recherche, le nombre de résultats et le
+  nombre gardé après doublons manquent, donc la recherche ne peut pas être refaite à l'identique.
+- **Les grilles de risque de biais ne sont remplies sur aucune étude.**
+  [revue/etudes.tsv](revue/etudes.tsv) nomme la grille attendue et le risque jugé pour les études
+  qui portent les conclusions les plus engageantes, ce qui n'est pas la même chose que d'avoir
+  rempli RoB 2 ou QUADAS-3.
+- **Aucune liste d'exclusion motivée n'existe.** On voit les études retenues, pas celles qui ont
+  été écartées ni pourquoi.
+- **La deuxième lecture indépendante a eu lieu le 23 décembre 2026**, et elle est partielle : 50
+  affirmations sur 264, par des agents et non par une personne
+  ([verdict](revue/2026-12-23-verdict.md)). La relecture humaine que cette méthode exige reste à
+  faire.
+
 ## Limites de la méthode
 
 - **« Toutes les langues et toutes les universités » reste un objectif, pas une garantie.** Les bases payantes (Embase, Ichushi-Web, SinoMed) et beaucoup de textes complets demandent l’aide d’une bibliothèque universitaire.
