@@ -1,0 +1,894 @@
+[
+ {
+  "id": "A-87faccec",
+  "strate": "1-decision",
+  "ou": "README.md:16",
+  "phrase_masquee": "- La prise de sang DAO ne suffit pas à poser le diagnostic : en Suède, [?1] de [?2]adultes de la population générale sont sous la normale, sans lien avec des symptômes. Détail",
+  "valeurs_attendues": [
+   "44 %",
+   "1 051"
+  ],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/37447214/"
+  ],
+  "pmid": "37447214",
+  "pmcid": null,
+  "source_jointe": "source-37447214.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-212907df",
+  "strate": "1-decision",
+  "ou": "README.md:17",
+  "phrase_masquee": "- Un déficit en DAO n’explique probablement pas la majorité des cas : des souris privées du gène ne réagissent pas plus à l’histamine avalée que les autres. Détail",
+  "valeurs_attendues": [],
+  "urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8989821/"
+  ],
+  "pmid": null,
+  "pmcid": "PMC8989821",
+  "source_jointe": "source-PMC8989821.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-1f56f9d8",
+  "strate": "1-decision",
+  "ou": "README.md:18",
+  "phrase_masquee": "- Les variants génétiques vendus comme « déficit en DAO » sont presque aussi fréquents chez les témoins que chez les patients : [?1] contre [?2]. Détail",
+  "valeurs_attendues": [
+   "72 %",
+   "79 %"
+  ],
+  "urls": [
+   "https://www.mdpi.com/2072-6643/16/8/1142"
+  ],
+  "pmid": null,
+  "pmcid": null,
+  "source_jointe": null,
+  "portee": "aucun",
+  "resume_disponible": false
+ },
+ {
+  "id": "A-8bcb22cd",
+  "strate": "1-decision",
+  "ou": "README.md:19",
+  "phrase_masquee": "- Le régime pauvre en histamine est la piste la mieux soutenue, sur la base d’un petit essai suédois de [?1]patients. Détail",
+  "valeurs_attendues": [
+   "18"
+  ],
+  "urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11300302/"
+  ],
+  "pmid": null,
+  "pmcid": "PMC11300302",
+  "source_jointe": "source-PMC11300302.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-0b97c2cb",
+  "strate": "1-decision",
+  "ou": "README.md:20",
+  "phrase_masquee": "- Le corps produit aussi de l’histamine lui-même, notamment dans les tissus enflammés. Cette source n’a jamais été mesurée chez des patients dits intolérants. Détail",
+  "valeurs_attendues": [],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/30654600/"
+  ],
+  "pmid": "30654600",
+  "pmcid": null,
+  "source_jointe": "source-30654600.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-cb05dc0c",
+  "strate": "1-decision",
+  "ou": "synthese-clinique/01-essentiel.md:10",
+  "phrase_masquee": "- **La prise de sang « DAO » ne suffit pas.** En Suède, [?1] de [?2]adultes pris au hasard ont une valeur sous la normale, sans lien avec des symptômes.",
+  "valeurs_attendues": [
+   "44 %",
+   "1 051"
+  ],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/37447214/"
+  ],
+  "pmid": "37447214",
+  "pmcid": null,
+  "source_jointe": "source-37447214.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-7803b526",
+  "strate": "1-decision",
+  "ou": "synthese-clinique/01-essentiel.md:11",
+  "phrase_masquee": "- **Le régime pauvre en histamine est la piste la mieux soutenue.** Un petit essai suédois montre moins de douleurs digestives et de symptômes cutanés.",
+  "valeurs_attendues": [],
+  "urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11300302/"
+  ],
+  "pmid": null,
+  "pmcid": "PMC11300302",
+  "source_jointe": "source-PMC11300302.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-a8e2f6a6",
+  "strate": "1-decision",
+  "ou": "synthese-clinique/01-essentiel.md:13",
+  "phrase_masquee": "- **Les listes d’aliments interdits sont trop larges.** Seuls [?1] des aliments exclus contiennent assez d’histamine pour le justifier.",
+  "valeurs_attendues": [
+   "32 %"
+  ],
+  "urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338"
+  ],
+  "pmid": null,
+  "pmcid": "PMC8143338",
+  "source_jointe": "source-PMC8143338.txt",
+  "portee": "texte intégral",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-61ee2fff",
+  "strate": "1-decision",
+  "ou": "synthese-clinique/01-essentiel.md:9",
+  "phrase_masquee": "- **Le trouble semble réel chez une partie des patients, mais plus rare que les suspicions.** À Munich, [?1]adultes suspects ont reçu un placebo puis de l’histamine : [?2]ont eu une réaction objective à l’histamine seule, et [?3]autres restent possibles. [?4]avaient réagi au placebo.",
+  "valeurs_attendues": [
+   "59",
+   "4",
+   "5",
+   "37"
+  ],
+  "urls": [
+   "https://education.aaaai.org/sites/default/files/media/2023-11/Placebo-Controlled%20Histamine%20Challenge%20Disproves.pdf"
+  ],
+  "pmid": null,
+  "pmcid": null,
+  "source_jointe": null,
+  "portee": "aucun",
+  "resume_disponible": false
+ },
+ {
+  "id": "A-01537819",
+  "strate": "1-decision",
+  "ou": "synthese-clinique/02-page-pour-le-medecin.md:24",
+  "phrase_masquee": "- Tests cutanés pour une allergie alimentaire à IgE, et tryptase pour une mastocytose, comme le propose l’algorithme de Barcelone.",
+  "valeurs_attendues": [],
+  "urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7463562"
+  ],
+  "pmid": null,
+  "pmcid": "PMC7463562",
+  "source_jointe": "source-PMC7463562.txt",
+  "portee": "texte intégral",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-84a80231",
+  "strate": "1-decision",
+  "ou": "synthese-clinique/02-page-pour-le-medecin.md:25",
+  "phrase_masquee": "- En cas d’épisode sévère : tryptase [?1]à [?2]heures après le début. Une hausse de plus de [?3] + [?4] au-dessus du taux de base est l’un des trois critères d’activation mastocytaire.",
+  "valeurs_attendues": [
+   "1",
+   "4",
+   "20 %",
+   "2 ng/mL"
+  ],
+  "urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6643056"
+  ],
+  "pmid": null,
+  "pmcid": "PMC6643056",
+  "source_jointe": "source-PMC6643056.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-d6d14485",
+  "strate": "1-decision",
+  "ou": "synthese-clinique/02-page-pour-le-medecin.md:26",
+  "phrase_masquee": "- Tests respiratoires au lactose et au fructose. Dans une série autrichienne de [?1]patients, [?2] de ceux qui absorbaient mal ces sucres avaient aussi une DAO basse.",
+  "valeurs_attendues": [
+   "439",
+   "37 %"
+  ],
+  "urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5155086"
+  ],
+  "pmid": null,
+  "pmcid": "PMC5155086",
+  "source_jointe": "source-PMC5155086.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-5392532f",
+  "strate": "1-decision",
+  "ou": "synthese-clinique/02-page-pour-le-medecin.md:31",
+  "phrase_masquee": "Certains médicaments bloquent l’enzyme DAO en laboratoire. L’effet chez le patient reste mal établi : aucun arrêt sans avis médical.",
+  "valeurs_attendues": [],
+  "urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4127955/"
+  ],
+  "pmid": null,
+  "pmcid": "PMC4127955",
+  "source_jointe": "source-PMC4127955.txt",
+  "portee": "texte intégral",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-5aeba8bb",
+  "strate": "1-decision",
+  "ou": "synthese-clinique/02-page-pour-le-medecin.md:7",
+  "phrase_masquee": "Motif : suspicion de réactions à l’histamine alimentaire. La référence la plus détaillée est la recommandation germanophone de [?1]dont la mise à jour est en cours. Elle parle de « réactions indésirables à l’histamine ingérée », car le mécanisme n’est pas démontré.",
+  "valeurs_attendues": [
+   "2021,"
+  ],
+  "urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827",
+   "https://www.awmf.org/aktuelles/awmf-aktuell/vorgehen-bei-verdacht-auf-unvertraeglichkeit-gegenueber-histamin-in-nahrungsmitteln-/-nahrungshistamin"
+  ],
+  "pmid": null,
+  "pmcid": "PMC8511827",
+  "source_jointe": "source-PMC8511827.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-e12b79e2",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/03-diagnostic.md:15",
+  "phrase_masquee": "| Wöhrl, Autriche, 2004| [?1]femmes en bonne santé, [?2] | [?3]sur [?4]ont eu des symptômes |",
+  "valeurs_attendues": [
+   "10",
+   "75 mg",
+   "5",
+   "10"
+  ],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/15603203/"
+  ],
+  "pmid": "15603203",
+  "pmcid": null,
+  "source_jointe": "source-15603203.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-5bf34d89",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/03-diagnostic.md:18",
+  "phrase_masquee": "| Siebenhaar, Allemagne, 2016| [?1]patients avec urticaire chronique, [?2] | [?3]sur [?4]positifs à la fois à l’interrogatoire, au régime et à la provocation |",
+  "valeurs_attendues": [
+   "157",
+   "75 mg",
+   "2",
+   "157"
+  ],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/27329741/"
+  ],
+  "pmid": "27329741",
+  "pmcid": null,
+  "source_jointe": "source-27329741.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-38fb527a",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/03-diagnostic.md:40",
+  "phrase_masquee": "Les variants du gène de la DAO sont presque aussi fréquents chez les personnes saines : [?1] des patients et [?2] des témoins en portent au moins un. La méthylhistamine urinaire est une piste de recherche, testée chez [?3]patients.",
+  "valeurs_attendues": [
+   "79 %",
+   "72 %",
+   "32"
+  ],
+  "urls": [
+   "https://www.mdpi.com/2072-6643/16/8/1142",
+   "https://ouci.dntb.gov.ua/en/works/l1gNkMy7/"
+  ],
+  "pmid": null,
+  "pmcid": null,
+  "source_jointe": null,
+  "portee": "aucun",
+  "resume_disponible": false
+ },
+ {
+  "id": "A-b2cfef6a",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/04-traitements.md:13",
+  "phrase_masquee": "| Rentzos, Suède, 2024| Tirage au sort, régimes croisés, [?1]patients, [?2] chacun | Moins de douleurs digestives et de symptômes cutanés ; pas de différence sur les maux de tête |",
+  "valeurs_attendues": [
+   "18",
+   "3 semaines"
+  ],
+  "urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11300302/"
+  ],
+  "pmid": null,
+  "pmcid": "PMC11300302",
+  "source_jointe": "source-PMC11300302.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-b771ef5c",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/04-traitements.md:17",
+  "phrase_masquee": "| Lackner, Autriche, 2019| Questionnaire, [?1]patients, sans témoins | [?2]patients sur [?3]améliorés |",
+  "valeurs_attendues": [
+   "63",
+   "50",
+   "63"
+  ],
+  "urls": [
+   "https://www.nature.com/articles/s41430-018-0260-5"
+  ],
+  "pmid": null,
+  "pmcid": null,
+  "source_jointe": null,
+  "portee": "aucun",
+  "resume_disponible": false
+ },
+ {
+  "id": "A-c3a3da8d",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/04-traitements.md:18",
+  "phrase_masquee": "| Wagner, Allemagne, 2017| [?1]patients avec urticaire et troubles digestifs, [?2] | [?3] nettement améliorés |",
+  "valeurs_attendues": [
+   "56",
+   "3 semaines",
+   "61 %"
+  ],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/27624921/"
+  ],
+  "pmid": "27624921",
+  "pmcid": null,
+  "source_jointe": "source-27624921.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-cce92e53",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/04-traitements.md:19",
+  "phrase_masquee": "| Son, Corée du Sud, 2018| [?1]patients avec urticaire, [?2], sans témoins | Score d’urticaire de [?3]à [?4]|",
+  "valeurs_attendues": [
+   "22",
+   "4 semaines",
+   "10,3",
+   "4,1"
+  ],
+  "urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5839887"
+  ],
+  "pmid": null,
+  "pmcid": "PMC5839887",
+  "source_jointe": "source-PMC5839887.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-7f98b4bc",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/04-traitements.md:30",
+  "phrase_masquee": "| Komericki, Autriche, 2011| Double aveugle croisé, [?1]patients | Score total de symptômes plus bas qu’avec le placebo (p = [?2]) | Non indiqué dans le résumé |",
+  "valeurs_attendues": [
+   "39",
+   "0,014"
+  ],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/21165702/"
+  ],
+  "pmid": "21165702",
+  "pmcid": null,
+  "source_jointe": "source-21165702.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-8db88f4b",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/04-traitements.md:31",
+  "phrase_masquee": "| Yacoub, Italie, 2018| Double aveugle croisé, urticaire, [?1]patients | Pas d’effet global sur l’urticaire ; amélioration chez les [?2]patients à DAO basse | AETPharma |",
+  "valeurs_attendues": [
+   "20",
+   "5"
+  ],
+  "urls": [
+   "https://www.deficitdao.org/wp-content/uploads/2018/12/030-DAO-in-Chronic-Spontaneous-Urticaria.pdf"
+  ],
+  "pmid": null,
+  "pmcid": null,
+  "source_jointe": null,
+  "portee": "aucun",
+  "resume_disponible": false
+ },
+ {
+  "id": "A-504cf7a3",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/04-traitements.md:34",
+  "phrase_masquee": "| Ferrer-Garcia, Espagne, 2026| Double aveugle, insomnie et variants génétiques, [?1]patients, [?2] | Score d’insomnie en baisse comparable dans les deux groupes | Étude enregistrée par AB Biotek |",
+  "valeurs_attendues": [
+   "101",
+   "28 jours"
+  ],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/41437955/"
+  ],
+  "pmid": "41437955",
+  "pmcid": null,
+  "source_jointe": "source-41437955.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-b93160ff",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/04-traitements.md:42",
+  "phrase_masquee": "- Probiotiques : un essai de Hohenheim sur [?1]patients s’est terminé en juillet [?2]Aucun résultat trouvé au [?3]décembre [?4]",
+  "valeurs_attendues": [
+   "54",
+   "2025.",
+   "22",
+   "2026."
+  ],
+  "urls": [
+   "https://www.syfrah.com/trial/NCT07397962"
+  ],
+  "pmid": null,
+  "pmcid": null,
+  "source_jointe": null,
+  "portee": "aucun",
+  "resume_disponible": false
+ },
+ {
+  "id": "A-ad549a9b",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/05-alimentation.md:31",
+  "phrase_masquee": "La même étude n’a pas détecté d’histamine dans la viande fraîche, le lait, le yaourt, les œufs, les agrumes, la banane, l’ananas, la fraise, le kiwi, l’avocat, les noix, le chocolat ni le thé. Certains, comme les agrumes, la banane et les noix, contiennent de la putrescine. Elle ralentit la DAO en laboratoire, mais l’effet dans un repas reste mal connu. Ces aliments se testent un par un, plutôt que de les supprimer tous d’office.",
+  "valeurs_attendues": [],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/35694170/"
+  ],
+  "pmid": "35694170",
+  "pmcid": null,
+  "source_jointe": "source-35694170.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-3336b427",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/05-alimentation.md:35",
+  "phrase_masquee": "- Le froid compte beaucoup. Du thon volontairement contaminé atteint [?1] après [?2] à [?3]°C, et [?4] à [?5]°C.",
+  "valeurs_attendues": [
+   "68 mg/kg",
+   "6 jours",
+   "4",
+   "2 721 mg/kg",
+   "12"
+  ],
+  "urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9778485/"
+  ],
+  "pmid": null,
+  "pmcid": "PMC9778485",
+  "source_jointe": "source-PMC9778485.txt",
+  "portee": "texte intégral",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-2da1e559",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/05-alimentation.md:37",
+  "phrase_masquee": "- Une étude coréenne trouve plus d’histamine après friture ou gril, et peu de changement à l’eau. Elle porte sur peu d’échantillons.",
+  "valeurs_attendues": [],
+  "urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5705351"
+  ],
+  "pmid": null,
+  "pmcid": "PMC5705351",
+  "source_jointe": "source-PMC5705351.txt",
+  "portee": "texte intégral",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-a2ceac28",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/05-alimentation.md:7",
+  "phrase_masquee": "L’histamine se trouve surtout dans les aliments fermentés, affinés ou mal conservés, et dans quelques légumes. Une équipe de Barcelone a comparé [?1]régimes publiés : ils ne s’accordent tous que sur les saucissons secs, les fromages affinés, le vin et la bière.",
+  "valeurs_attendues": [
+   "10"
+  ],
+  "urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338"
+  ],
+  "pmid": null,
+  "pmcid": "PMC8143338",
+  "source_jointe": "source-PMC8143338.txt",
+  "portee": "texte intégral",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-08d0c66e",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/06-travaux-par-pays.md:11",
+  "phrase_masquee": "| Allemagne | Recommandation de [?1]mise au point de [?2]thèse de la Charité, [?3]mémoire de Hambourg, 2017| Position la plus critique ; preuves jugées contradictoires |",
+  "valeurs_attendues": [
+   "2021,",
+   "2025,",
+   "2013,"
+  ],
+  "urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827",
+   "https://pubmed.ncbi.nlm.nih.gov/40063271/",
+   "https://refubium.fu-berlin.de/handle/fub188/12684?show=full",
+   "https://reposit.haw-hamburg.de/bitstream/20.500.12738/9019/1/Sponbiel_geschwaerzt.pdf"
+  ],
+  "pmid": "40063271",
+  "pmcid": "PMC8511827",
+  "source_jointe": "source-40063271.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-daef95c6",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/06-travaux-par-pays.md:15",
+  "phrase_masquee": "| France | Kanny, [?1]Cornillier, [?2]revue de Lefèvre et Kanny, 2017| Pionnière à Nancy dans les années 1990; peu de travaux récents |",
+  "valeurs_attendues": [
+   "1993,",
+   "2019,"
+  ],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/10779295/",
+   "https://pubmed.ncbi.nlm.nih.gov/30085322/",
+   "https://ouci.dntb.gov.ua/works/4MgVoZN9"
+  ],
+  "pmid": "10779295",
+  "pmcid": null,
+  "source_jointe": "source-10779295.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-376513c7",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/06-travaux-par-pays.md:20",
+  "phrase_masquee": "| Tchéquie | Hakl et Litzman, 2023| L’amélioration sous régime est le principal critère ; plusieurs mémoires d’université |",
+  "valeurs_attendues": [],
+  "urls": [
+   "https://casopisvnitrnilekarstvi.cz/en/artkey/vnl-202301-0005_histamine-intolerance.php"
+  ],
+  "pmid": null,
+  "pmcid": null,
+  "source_jointe": null,
+  "portee": "aucun",
+  "resume_disponible": false
+ },
+ {
+  "id": "A-659ffebc",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/06-travaux-par-pays.md:27",
+  "phrase_masquee": "| Taïwan | Chiang, 2022| [?1]patients avec urticaire : une DAO basse va avec une meilleure réponse au régime |",
+  "valeurs_attendues": [
+   "78"
+  ],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/35242884/"
+  ],
+  "pmid": "35242884",
+  "pmcid": null,
+  "source_jointe": "source-35242884.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-49663c9b",
+  "strate": "2-synthese",
+  "ou": "synthese-clinique/07-essais-en-cours.md:11",
+  "phrase_masquee": "| ISRCTN64888465,Barcelone | Régime pauvre en histamine et DAO, animale ou végétale, contre placebo ; [?1]patients prévus ; payé par DR Healthcare | Recrutement ouvert, fin prévue le [?2]juin 2027|",
+  "valeurs_attendues": [
+   "300",
+   "7"
+  ],
+  "urls": [
+   "https://www.isrctn.com/pdf/ISRCTN64888465"
+  ],
+  "pmid": null,
+  "pmcid": null,
+  "source_jointe": null,
+  "portee": "aucun",
+  "resume_disponible": false
+ },
+ {
+  "id": "A-6d62d450",
+  "strate": "3-mecanisme",
+  "ou": "dossier-de-recherche/04-dosage-sanguin-dao.md:7",
+  "phrase_masquee": "Le problème du dosage n’est pas statistique, il est pré-analytique. La même équipe viennoise a développé le premier dosage immunologique quantitatif de la DAO humaine et a découvert au passage pourquoi les chiffres publiés depuis trente ans ne veulent pas dire ce qu’on croit (Boehm, 2017).",
+  "valeurs_attendues": [],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/28041932/"
+  ],
+  "pmid": "28041932",
+  "pmcid": null,
+  "source_jointe": "source-28041932.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-b7857975",
+  "strate": "3-mecanisme",
+  "ou": "dossier-de-recherche/05-genetique.md:24",
+  "phrase_masquee": "Il y a plus intéressant, et c’est un angle mort. Le variant Thr105Ile de la HNMT (rs11558538) réduit réellement l’activité et la stabilité thermique de l’enzyme, c’est démontré depuis 1998sur protéine purifiée (Preuss, Mayo Clinic). Il a été associé à l’asthme, à la dermatite atopique de l’enfant, à la maladie de Parkinson, au tremblement essentiel et à l’alcoolisme, dispersion qui évoque plus un biais de publication qu’un mécanisme unique.",
+  "valeurs_attendues": [],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/9547362/"
+  ],
+  "pmid": "9547362",
+  "pmcid": null,
+  "source_jointe": "source-9547362.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-a56224b9",
+  "strate": "3-mecanisme",
+  "ou": "dossier-de-recherche/06-cofacteurs.md:19",
+  "phrase_masquee": "La vitamine C ferme la liste. Elle n’est pas un cofacteur de la DAO. Une petite étude de 1992décrit un effet antihistaminique de l’acide ascorbique supplémentaire, et c’est à peu près tout ce qui existe. Hypothèse, rien de plus.",
+  "valeurs_attendues": [],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/1578094/"
+  ],
+  "pmid": "1578094",
+  "pmcid": null,
+  "source_jointe": "source-1578094.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-64d0cb32",
+  "strate": "3-mecanisme",
+  "ou": "dossier-de-recherche/08-production-endogene-hdc.md:23",
+  "phrase_masquee": "Le promoteur de *Hdc* a été disséqué : la boîte GC est critique. Sa délétion par CRISPR abolit la transcription de *Hdc* et l’anaphylaxie histaminergique chez la souris (Li, J Allergy Clin Immunol 2023). Côté inducteurs, la liste est hétéroclite et instructive : gastrine dans l’estomac, LPS et TNF dans les cellules myéloïdes, et — détail clinique utile — l’alendronate, qui induit l’HDC chez la souris par la voie du mévalonate (Int Immunopharmacol 2007). Un bisphosphonate qui fait monter la production d’histamine n’est pas une information banale pour quelqu’un qui réagit à des médicaments sans mécanisme allergique identifié.",
+  "valeurs_attendues": [],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/36804390/",
+   "https://pubmed.ncbi.nlm.nih.gov/17178381/"
+  ],
+  "pmid": "36804390",
+  "pmcid": null,
+  "source_jointe": "source-36804390.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-2037c7e3",
+  "strate": "3-mecanisme",
+  "ou": "dossier-de-recherche/08-production-endogene-hdc.md:31",
+  "phrase_masquee": "Les souris *Hdc*-/- ne sont pas le contrôle négatif simple qu’on attendrait. Elles montrent que l’histamine contrôle l’éosinophilie dans l’asthme expérimental mais pas l’hyperréactivité bronchique, et qu’elle intervient dans la phase de sensibilisation et dans l’immunité innée, pas seulement dans la phase effectrice (Ohtsu, Adv Exp Med Biol 2010). Le déficit n’est donc pas neutre : il déplace le phénotype au lieu de l’éteindre.",
+  "valeurs_attendues": [],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/21618884/"
+  ],
+  "pmid": "21618884",
+  "pmcid": null,
+  "source_jointe": "source-21618884.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-3cd8827f",
+  "strate": "3-mecanisme",
+  "ou": "dossier-de-recherche/10-hnmt.md:25",
+  "phrase_masquee": "Et voici le trou : **je n’ai trouvé aucune étude ayant génotypé HNMT dans une cohorte d’intolérance à l’histamine.** Des centaines de publications sur la DAO, rien sur l’enzyme qui traite l’histamine endogène. Le plus proche est un travail coréen sur l’urticaire chronique avec intolérance à l’aspirine, et c’est le plus convaincant du lot : le polymorphisme [?1]A>G du [?2]’UTR — pas Thr105Ile — était associé au phénotype, l’allèle [?3]A donnait une stabilité de l’ARNm, une quantité de protéine et une activité enzymatique plus basses, et les patients porteurs avaient une activité HNMT érythrocytaire plus faible et une libération d’histamine basophilaire plus forte (Allergy 2009). Démonstration complète, *in vitro* et *in vivo*, sur un phénotype d’intolérance — et jamais reprise dans le champ de l’intolérance à l’histamine.",
+  "valeurs_attendues": [
+   "939",
+   "3",
+   "939"
+  ],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/19178400/"
+  ],
+  "pmid": "19178400",
+  "pmcid": null,
+  "source_jointe": "source-19178400.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-66affab2",
+  "strate": "3-mecanisme",
+  "ou": "dossier-de-recherche/11-terrains.md:13",
+  "phrase_masquee": "Les données récentes la rattachent à des réactions médicamenteuses. Dans deux cohortes européennes d’anaphylaxie médicamenteuse génotypées par PCR digitale, la tryptasémie alpha était présente chez [?1] et [?2] des patients, et surtout chez [?3] de ceux dont la réaction était due à un antibiotique ou à un anticorps monoclonal, contre [?4] pour les autres médicaments (J Allergy Clin Immunol Pract 2025). Point important : dans ces deux cohortes, **tous** les patients ayant une tryptase de base élevée avaient une tryptasémie alpha héréditaire.",
+  "valeurs_attendues": [
+   "13 %",
+   "15 %",
+   "26 %",
+   "7 %"
+  ],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/40239920/"
+  ],
+  "pmid": "40239920",
+  "pmcid": null,
+  "source_jointe": "source-40239920.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-b8c2ed36",
+  "strate": "3-mecanisme",
+  "ou": "dossier-de-recherche/13-voie-par-voie.md:16",
+  "phrase_masquee": "| Stress et CRH | CRH-R1et HDC surexprimés dans l’urticaire chronique (J Invest Dermatol 2005) ; dégranulation induite par le stress chez le rongeur (Endocrinology 1995) | Aucun essai d’intervention sur le stress dans ce phénotype | Aucune molécule ; seules les approches comportementales |",
+  "valeurs_attendues": [],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/16297195/",
+   "https://pubmed.ncbi.nlm.nih.gov/7588332/"
+  ],
+  "pmid": "16297195",
+  "pmcid": null,
+  "source_jointe": "source-16297195.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-de486668",
+  "strate": "3-mecanisme",
+  "ou": "dossier-de-recherche/13-voie-par-voie.md:23",
+  "phrase_masquee": "| Tryptasémie alpha héréditaire | Trait autosomique dominant, relation dose-gène, [?1]à [?2] de la population (Lyons 2018) ; [?3] des anaphylaxies aux antibiotiques et monoclonaux (JACI Pract 2025) | Lien avec l’intolérance alimentaire à l’histamine non établi | Test *TPSAB1* par PCR digitale, disponible |",
+  "valeurs_attendues": [
+   "4",
+   "6 %",
+   "26 %"
+  ],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/30007465/",
+   "https://pubmed.ncbi.nlm.nih.gov/40239920/"
+  ],
+  "pmid": "30007465",
+  "pmcid": null,
+  "source_jointe": "source-30007465.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-c4f823af",
+  "strate": "3-mecanisme",
+  "ou": "dossier-de-recherche/13-voie-par-voie.md:24",
+  "phrase_masquee": "| SAMA consensuel | Critères explicites, dont l’élévation de tryptase de [?1] + [?2] pendant un épisode (AAAAI 2019) | Syndrome primitif ou constellation : non tranché ; mécanismes inconnus (JACI 2024) | Tryptase pendant un épisode : l’examen le plus rentable |",
+  "valeurs_attendues": [
+   "20 %",
+   "2 ng/mL"
+  ],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/31476322/",
+   "https://pubmed.ncbi.nlm.nih.gov/38851398/"
+  ],
+  "pmid": "31476322",
+  "pmcid": null,
+  "source_jointe": "source-31476322.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-dcbfcdd9",
+  "strate": "3-mecanisme",
+  "ou": "dossier-de-recherche/22-audit-des-sources-mondiales.md:48",
+  "phrase_masquee": "La recommandation allemande de 2021a raison : il n’existe aucun essai contre placebo d’antihistaminique dans l’intolérance à l’histamine. Mais il en existe un dans l’intestin irritable, et je ne l’avais pas trouvé parce qu’il est enregistré dans le registre européen et non dans ClinicalTrials.gov (EudraCT 2013-[?1]-[?2]KU Leuven).",
+  "valeurs_attendues": [
+   "001199",
+   "39,"
+  ],
+  "urls": [
+   "https://www.clinicaltrialsregister.eu/ctr-search/search?query=histamine+intolerance"
+  ],
+  "pmid": null,
+  "pmcid": null,
+  "source_jointe": null,
+  "portee": "aucun",
+  "resume_disponible": false
+ },
+ {
+  "id": "A-b592474d",
+  "strate": "3-mecanisme",
+  "ou": "dossier-de-recherche/22-audit-des-sources-mondiales.md:50",
+  "phrase_masquee": "L’essai de phase [?1]a randomisé [?2]patients non constipés répondant aux critères de Rome III entre [?3] d’ébastine, un antihistaminique H1,et un placebo, pendant [?4]. Sur le critère principal composite, soulagement global et douleur abdominale conjointement, [?5] de répondeurs sous ébastine contre [?6] sous placebo, p = [?7]Pris séparément, les deux critères vont dans le même sens sans atteindre le seuil (Gut 2024). Une étude ouverte a ensuite comparé [?8]et [?9] : [?10] de répondeurs sur la douleur contre [?11], et [?12] de répondeurs francs contre [?13] (Neurogastroenterol Motil 2026). Une revue systématique des traitements dirigés contre le mastocyte recense onze essais, [?14]patients, avec un signal favorable pour le cromoglycate, l’ébastine, la kétotifène et l’association palmitoéthanolamide-polydatine, mais trois essais seulement à faible risque de biais (Acta Gastroenterol Belg 2024).",
+  "valeurs_attendues": [
+   "2",
+   "202",
+   "20 mg",
+   "12 semaines",
+   "12 %",
+   "4 %",
+   "0,047.",
+   "20",
+   "40 mg",
+   "62 %",
+   "32 %",
+   "40 %",
+   "12 %",
+   "943"
+  ],
+  "urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/38191268/",
+   "https://pubmed.ncbi.nlm.nih.gov/41603723/",
+   "https://pubmed.ncbi.nlm.nih.gov/38431786/"
+  ],
+  "pmid": "38191268",
+  "pmcid": null,
+  "source_jointe": "source-38191268.txt",
+  "portee": "résumé",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-281d0375",
+  "strate": "4-methode",
+  "ou": "methode-de-recherche.md:106",
+  "phrase_masquee": "**Journal de recherche**, une ligne par recherche, d’après la liste PRISMA-S : base et plateforme, date, équation exacte, filtres, nombre de résultats, nombre gardé après doublons.",
+  "valeurs_attendues": [],
+  "urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366"
+  ],
+  "pmid": null,
+  "pmcid": "PMC8270366",
+  "source_jointe": "source-PMC8270366.txt",
+  "portee": "texte intégral",
+  "resume_disponible": true
+ },
+ {
+  "id": "A-f3664081",
+  "strate": "4-methode",
+  "ou": "methode-de-recherche.md:148",
+  "phrase_masquee": "Pour parler à un médecin français, on donne aussi l’équivalent HAS : grade A (preuve établie), B (présomption), C (faible niveau de preuve) ou accord d’experts.",
+  "valeurs_attendues": [],
+  "urls": [
+   "https://www.has-sante.fr/upload/docs/application/pdf/2013-06/etat_des_lieux_niveau_preuve_gradation.pdf"
+  ],
+  "pmid": null,
+  "pmcid": null,
+  "source_jointe": null,
+  "portee": "aucun",
+  "resume_disponible": false
+ },
+ {
+  "id": "A-f239544b",
+  "strate": "4-methode",
+  "ou": "methode-de-recherche.md:224",
+  "phrase_masquee": "- **C’est une revue rapide, pas une revue Cochrane complète.** Elle suit les recommandations pour revues rapides, dont celle d’associer des patients et des soignants au choix des questions.",
+  "valeurs_attendues": [],
+  "urls": [
+   "https://bmj.com/content/384/bmj-2023-076335"
+  ],
+  "pmid": null,
+  "pmcid": null,
+  "source_jointe": null,
+  "portee": "aucun",
+  "resume_disponible": false
+ },
+ {
+  "id": "A-3d51390b",
+  "strate": "4-methode",
+  "ou": "methode-de-recherche.md:65",
+  "phrase_masquee": "- BASE : [?1]millions de documents venant de [?2]dépôts et éditeurs, au dernier relevé consulté (avril 2024).",
+  "valeurs_attendues": [
+   "394",
+   "11 456"
+  ],
+  "urls": [
+   "https://base.ub.uni-bielefeld.de/about_sources_english.html"
+  ],
+  "pmid": null,
+  "pmcid": null,
+  "source_jointe": null,
+  "portee": "aucun",
+  "resume_disponible": false
+ }
+]

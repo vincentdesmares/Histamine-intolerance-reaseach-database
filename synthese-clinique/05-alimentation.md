@@ -4,7 +4,7 @@ Synthèse clinique, partie 5 sur 8. État au 22 décembre 2026. [Retour au somma
 
 > Rédigé par Claude, une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
 
-L’histamine se trouve surtout dans les aliments fermentés, affinés ou mal conservés, et dans quelques légumes. Une [équipe de Barcelone](https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338) a comparé 10 régimes publiés : ils ne s’accordent tous que sur les saucissons secs, les fromages affinés, le vin et la bière.
+L’histamine se trouve surtout dans les aliments fermentés, affinés ou mal conservés, et dans quelques légumes. Une [équipe de Barcelone](https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338) a comparé les listes de 10 publications : les seuls aliments que toutes excluent sont les aliments fermentés, par exemple les saucissons secs, les fromages affinés, le vin et la bière. Pour tout le reste, la moitié des listes au plus s’accordent.
 
 Les teneurs moyennes les plus fortes sont celles du soja fermenté, de la choucroute et de l’aubergine. Histamine en mg par kg ou par litre, produits vendus en Espagne ([Sánchez-Pérez et al., Nutrients, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338)).
 
@@ -32,7 +32,7 @@ La même étude n’a pas détecté d’histamine dans la viande fraîche, le la
 
 ## Conservation et cuisson
 
-- Le froid compte beaucoup. Du [thon volontairement contaminé](https://pmc.ncbi.nlm.nih.gov/articles/PMC9778485/) atteint 68 mg/kg après 6 jours à 4 °C, et 2 721 mg/kg à 12 °C.
+- Le froid compte beaucoup. Du [thon volontairement contaminé](https://pmc.ncbi.nlm.nih.gov/articles/PMC9778485/) atteint 68 mg/kg après 6 jours à 4 °C, et 2 721 mg/kg à 12 °C. Dans la même expérience, le thon **non** contaminé n’a jamais formé d’histamine, même devenu moisi : ce sont les bactéries qui en fabriquent, pas le temps qui passe. Un poisson avarié n’est donc pas forcément chargé en histamine, et un poisson d’apparence correcte peut l’être.
 - La cuisson ne détruit pas l’histamine déjà formée, selon la même étude.
 - Une [étude coréenne](https://pmc.ncbi.nlm.nih.gov/articles/PMC5705351) trouve plus d’histamine après friture ou gril, et peu de changement à l’eau. Elle porte sur peu d’échantillons.
 - L’alcool peut aggraver les symptômes même quand la boisson contient peu d’histamine, car il gêne sa dégradation.

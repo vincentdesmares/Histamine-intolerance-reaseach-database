@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+# Les copies de sources servent à la vérification en aveugle et restent locales :
+# republier le texte intégral d'articles dans un dépôt public est une décision
+# d'éditeur, pas un effet de bord d'une relecture. Le script les retélécharge.
+revue/verification/*/source-*.txt
