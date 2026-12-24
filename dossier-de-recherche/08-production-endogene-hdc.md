@@ -1,8 +1,8 @@
 # Ce que le corps fabrique lui-même
 
-Dossier de recherche, partie 8 sur 24. État au 23 décembre 2026. [Retour au sommaire](../README.md)
+Dossier de recherche, partie 8 sur 24. Révision ciblée du 24 décembre 2026. [Retour au sommaire](../README.md)
 
-> Rédigé par Claude, une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
+> Rédigé avec une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
 
 Tout ce qui précède porte sur l’histamine qui entre par la bouche et sur l’enzyme censée la détruire. Mais le corps en fabrique en permanence, et une seule enzyme s’en charge : l’histidine décarboxylase, qui retire le groupe carboxyle de la L-histidine. Il n’existe aucune autre voie de synthèse chez les mammifères, ce qui fait de cette enzyme un goulot d’étranglement unique, et donc une cible singulièrement propre.
 
@@ -36,13 +36,13 @@ Un résultat de 2026 ajoute une dimension inattendue. L’histamine est fixée d
 
 ## Une cible pharmacologique qui existe déjà
 
-C’est la trouvaille la plus concrète de cet axe. L’inhibition de l’HDC n’est pas une idée théorique : elle est faisable, et elle a même un médicament en France.
+L’inhibition de l’HDC a été étudiée dans des modèles expérimentaux et dans d’autres indications.
 
 L’outil de recherche est l'α-fluorométhylhistidine, un inhibiteur suicide caractérisé depuis les années 1980 ([Bhattacharjee, J Biol Chem 1990](https://pubmed.ncbi.nlm.nih.gov/2182624/)). Il vient d’être réutilisé avec succès dans un modèle murin de cachexie cancéreuse, où l’activité HDC musculaire était élevée et où l’inhibition a protégé de l’atrophie ([J Exp Med 2025](https://pubmed.ncbi.nlm.nih.gov/40600951/)). Il n’a jamais été développé chez l’humain.
 
-Mais la tritoqualine, elle, est un inhibiteur d’HDC commercialisé. Le résumé des caractéristiques du produit de l’HYPOSTAMINE 100 mg est sur le site de l’ANSM : indication « traitement d’appoint des manifestations allergiques diverses, notamment la rhinite spasmodique et l’urticaire », réservé à l’adulte, 2 à 6 comprimés par jour ([RCP ANSM](https://agence-prd.ansm.sante.fr/php/ecodex/rcp/R0199771.htm)). Un essai randomisé de 1986 l’a comparée à la dexchlorphéniramine chez 21 patients atteints de rhinite pollinique : amélioration symptomatique équivalente, baisse significative de l’histamine plasmatique sous tritoqualine seulement, et aucun ralentissement des temps de réaction, contrairement à l’antihistaminique ([Int J Clin Pharmacol Res 1986](https://pubmed.ncbi.nlm.nih.gov/2873107/)).
+Un [ancien résumé des caractéristiques de l’HYPOSTAMINE](https://agence-prd.ansm.sante.fr/php/ecodex/rcp/R0199771.htm) mentionne la tritoqualine comme traitement d’appoint de manifestations allergiques. La disponibilité actuelle en France reste à vérifier. Un [essai de 1986](https://pubmed.ncbi.nlm.nih.gov/2873107/) l’a comparée à la dexchlorphéniramine chez 21 patients souffrant de rhinite pollinique.
 
-Il faut dire tout de suite ce qui cloche. Vingt et un patients, 1986, aucune réplication moderne, aucun essai dans l’intolérance à l’histamine, et un travail animal qui montre des effets tissulaires peu cohérents, dont une baisse transitoire de la DAO intestinale, soit l’inverse de ce qu’on voudrait ([Arzneimittelforschung 1986](https://pubmed.ncbi.nlm.nih.gov/2425817/)). Le RCP de l’ANSM n’a pas été mis à jour depuis le 7 octobre 2011 et je n’ai pas pu confirmer que la spécialité est encore commercialisée. C’est néanmoins, à ma connaissance, la seule molécule accessible en France qui vise la production plutôt que le récepteur ou la dégradation. C’est une question à poser à un médecin, pas une conclusion.
+Cet essai ne porte pas sur les réactions à l’histamine ingérée. Un [travail animal](https://pubmed.ncbi.nlm.nih.gov/2425817/) décrit des effets variables selon les tissus, dont une baisse transitoire de la DAO intestinale. Ces données ne justifient pas de proposer cette molécule dans l’indication étudiée ici.
 
 ---
 

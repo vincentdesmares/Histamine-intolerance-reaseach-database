@@ -1,11 +1,16 @@
-molecule,classe,mecanisme_suppose,cible,ic50_ou_ki_uM,modele_source,conc_plasmatique_libre_uM,conc_luminale_estimee_uM,cas_cliniques_humains,verdict_preuve,source_primaire
-Isoniazide,Antituberculeux,Inhibition DAO (antagoniste PLP/B6),DAO,<10,Humain + biochimie,20-60,~8000 (300 mg/250 mL),Oui (intoxications scombroïdes documentées),Solide,Littérature pharmacovigilance classique
-Morphine,Opioïde,Dégranulation mastocytaire directe,MRGPRX2,~5-50,Mastocytes humains + clinique,0.05-0.5,Variable,"Oui (prurit, flush, hypotension)",Solide,PMID:25517090;PMID:34421893
-Vancomycine,Antibiotique glycopeptide,Dégranulation mastocytaire directe,MRGPRX2,~10-100,Mastocytes humains + clinique,10-30 (IV),N/A (IV),Oui (vancomycin infusion reaction),Solide,PMID:34421893
-Ciprofloxacine,Fluoroquinolone,Dégranulation mastocytaire directe,MRGPRX2,~20-100,Mastocytes humains + clinique,3-10,~6000 (500 mg/250 mL),Oui (réactions pseudo-allergiques),Solide,PMID:25517090;PMID:34421893
-Rocuronium,Curare non dépolarisant,Dégranulation mastocytaire directe,MRGPRX2,~50-200,Mastocytes humains (diffère du murin),2-15 (IV),N/A (IV),Oui (anaphylaxie peropératoire non-IgE),Modéré,PMID:34421893;PMID:42963501
-Aspirine / AINS,Anti-inflammatoire non stéroïdien,Déviation 5-LOX + perméabilité intestinale,COX-1 / barrière,N/A,Clinique humaine,10-100,~11000 (500 mg/250 mL),Oui (exacerbations cutanées/digestives),Solide,Revues urticaire / perméabilité intestinale
-Alcool / Acétaldéhyde,Toxique / boisson,Compétition ALDH + perméabilité + apport amines,ALDH / barrière,N/A,Clinique humaine,10000-20000,Élevée,"Oui (flush, céphalées)",Solide,Pharmacologie clinique établie
-Amodiaquine,Antipaludéen,Inhibition compétitive HNMT,HNMT,0.02,HNMT humaine recombinante,0.05-0.2,~4000,Non évalué dans HIT,Préclinique-solide,Enzymologie HNMT humaine
-Acétylcystéine,Mucolytique,Inhibition DAO supposée,DAO,>1000,In vitro (DAO rein de porc),10-30,~14000 (600 mg/250 mL),Non démontré en essai contrôlé,Faible-in-vitro,Listes historiques in vitro
-Vérapamil,Inhibiteur calcique,Inhibition DAO supposée,DAO,~100-500,In vitro (DAO rein de porc),0.02-0.1,~1000 (120 mg/250 mL),Non démontré en essai contrôlé,Faible-in-vitro,Listes historiques in vitro
+molecule,modele_source,observation,limite,sources
+Chloroquine,"DAO humaine purifiée, in vitro",Inhibition de > 90 % dans cet essai,Résumé de congrès. Aucune prédiction individuelle.,PMC4127955
+Acide clavulanique,"DAO humaine purifiée, in vitro",Inhibition de > 90 % dans cet essai,Résumé de congrès. Aucune prédiction individuelle.,PMC4127955
+Cimétidine,"DAO humaine purifiée, in vitro",Inhibition de environ 50 % dans cet essai,Résumé de congrès. Aucune prédiction individuelle.,PMC4127955
+Vérapamil,"DAO humaine purifiée, in vitro",Inhibition de environ 50 % dans cet essai,Résumé de congrès. Aucune prédiction individuelle.,PMC4127955
+Isoniazide,"DAO humaine purifiée, in vitro",Inhibition de > 20 % dans cet essai,"Une série décrit aussi huit intoxications après du poisson, sans isoler le rôle du médicament.",PMC4127955;PMID:16357449
+Métamizole,"DAO humaine purifiée, in vitro",Inhibition de > 20 % dans cet essai,Résumé de congrès. Aucune prédiction individuelle.,PMC4127955
+Acétylcystéine,"DAO humaine purifiée, in vitro",Inhibition de > 20 % dans cet essai,Résumé de congrès. Aucune prédiction individuelle.,PMC4127955
+Amitriptyline,"DAO humaine purifiée, in vitro",Inhibition de > 20 % dans cet essai,Résumé de congrès. Aucune prédiction individuelle.,PMC4127955
+Morphine,"Activation de MRGPRX2, revue, tableau 1","EC50 rapportée de 4,5 à 7 µmol/L",Dépend du modèle. Ce n’est ni une concentration à viser ni un seuil de réaction clinique.,PMID:34421893
+Vancomycine,"Activation de MRGPRX2, revue, tableau 1",EC50 rapportée de environ 60 µg/mL,Dépend du modèle. Ce n’est ni une concentration à viser ni un seuil de réaction clinique.,PMID:34421893
+Ciprofloxacine,"Activation de MRGPRX2, revue, tableau 1","EC50 rapportée de 6,8 µg/mL",Dépend du modèle. Ce n’est ni une concentration à viser ni un seuil de réaction clinique.,PMID:34421893
+Rocuronium,"Activation de MRGPRX2, revue, tableau 1",EC50 rapportée de 261 µg/mL,Dépend du modèle. Ce n’est ni une concentration à viser ni un seuil de réaction clinique.,PMID:34421893
+Indométacine (AINS),23 volontaires sains,Augmentation de la perméabilité intestinale,"Aucune conclusion sur une intolérance, ni sur tous les AINS.",PMID:29897814
+Vin rouge (exposition alimentaire),Personnes ayant mal toléré le vin,Symptômes chez 22 des 28 patients,Les effets de l’alcool et des autres composés ne sont pas séparés.,PMID:8005453
+Amodiaquine,Étude structurale de la HNMT,Occupation du site de liaison de l’histamine et inhibition enzymatique,Pas de test clinique dans cette indication.,PMID:16168438

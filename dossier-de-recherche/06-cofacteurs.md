@@ -1,25 +1,27 @@
-# Co-facteurs : le cuivre oui, la vitamine B6 non
+# DAO, cuivre et vitamines B6 et C
 
-Dossier de recherche, partie 6 sur 24. État au 23 décembre 2026. [Retour au sommaire](../README.md)
+Dossier de recherche, partie 6 sur 24. Révision ciblée du 24 décembre 2026. [Retour au sommaire](../README.md)
 
-> Rédigé par Claude, une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
+> Rédigé avec une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
 
-La recommandation la plus répandue sur les forums et dans plusieurs revues, prendre de la vitamine B6 parce que c’est le co-facteur de la DAO, repose sur une erreur de chimie corrigée il y a trente-cinq ans.
+**La présence d’un cofacteur dans une enzyme ne suffit pas à justifier une supplémentation.** Pour la diamine oxydase (DAO), il faut distinguer la structure de l’enzyme, son activité dans le sang et les symptômes après un repas.
 
-Voici la chronologie. Les catalogues d’enzymes classaient les amine oxydases plasmatiques parmi les enzymes à phosphate de pyridoxal, la forme active de la B6. En 1987 ce classement est réfuté expérimentalement ([Knowles, 1987](https://pubmed.ncbi.nlm.nih.gov/3593209/)), et en 1992 le vrai cofacteur est identifié : la topaquinone, que l’enzyme fabrique elle-même en oxydant une de ses propres tyrosines, en présence de cuivre ([Janes, Berkeley](https://pubmed.ncbi.nlm.nih.gov/1457410/)).
+## Quelle enzyme utilise la vitamine B6 ?
 
-La DAO n’a donc aucun besoin de B6 alimentaire. C’est établi, et la recommandation a survécu à sa réfutation parce que personne ne relit les sources primaires.
+En 1987, [Knowles et coll.](https://pubmed.ncbi.nlm.nih.gov/3593209/) n’ont pas retrouvé de phosphate de pyridoxal, une forme active de la vitamine B6, dans l’amine oxydase du plasma porcin. En 1992, [Janes et coll.](https://pubmed.ncbi.nlm.nih.gov/1457410/) ont identifié la topaquinone dans plusieurs amine oxydases, dont celle du rein de porc.
 
-Il y a plus troublant, et c’est mon inférence, pas un résultat publié. Le phosphate de pyridoxal est bien le cofacteur d’une enzyme de cette histoire, mais c’est l’histidine décarboxylase, celle qui fabrique l’histamine à partir de l’histidine. Mécaniquement, une supplémentation généreuse en B6 favorise donc plutôt la synthèse d’histamine que sa dégradation, chez l’hôte comme chez les bactéries intestinales qui portent la même enzyme.
+La [structure de la DAO humaine](https://pubmed.ncbi.nlm.nih.gov/19764817/) montre un ion cuivre et une topaquinone dans chaque site actif. Cette dernière provient de la modification d’une tyrosine de la protéine. La [revue de Finney et coll.](https://pubmed.ncbi.nlm.nih.gov/24407025/) décrit cette famille d’enzymes dépendantes du cuivre.
 
-Le cuivre, lui, est réel. Le site actif porte un ion cuivre de type 2, nécessaire à la fois à la formation de la topaquinone et à la catalyse ([Finney, revue 2014](https://pubmed.ncbi.nlm.nih.gov/24407025/)). Chez un adulte en carence spontanée en cuivre, l’activité DAO plasmatique était basse puis s’est corrigée après réplétion, et le même effet s’observe chez le rat en carence marginale ([DiSilvestro, Ohio State, 1997](https://pubmed.ncbi.nlm.nih.gov/9399025/)).
+Le phosphate de pyridoxal intervient dans l’activité de l’[histidine décarboxylase](08-production-endogene-hdc.md), qui produit de l’histamine. Cela ne permet pas de prédire qu’un apport supplémentaire de B6 augmenterait la production ou les symptômes chez une personne dont les besoins sont déjà couverts.
 
-C’est la seule piste nutritionnelle avec une base mécanistique solide, et elle s’évalue pour quelques euros. Elle ne concerne que les personnes réellement carencées, situation rare mais pas exceptionnelle après chirurgie bariatrique, en malabsorption, ou sous apport élevé de zinc, qui bloque l’absorption du cuivre. Aucun essai n’a testé la réplétion en cuivre dans l’intolérance à l’histamine, et un excès de cuivre est toxique.
+## Que montrent les études sur les apports ?
 
-La vitamine C ferme la liste. Elle n’est pas un cofacteur de la DAO. Une [petite étude de 1992](https://pubmed.ncbi.nlm.nih.gov/1578094/) décrit un effet antihistaminique de l’acide ascorbique supplémentaire, et c’est à peu près tout ce qui existe. Hypothèse, rien de plus.
+[DiSilvestro et coll.](https://pubmed.ncbi.nlm.nih.gov/9399025/) ont observé une activité basse de la DAO plasmatique chez un adulte en carence spontanée en cuivre et chez des rats recevant une alimentation pauvre en cuivre. Ces observations ne mesurent pas l’effet d’une supplémentation sur des symptômes alimentaires. Un excès de cuivre peut être toxique.
+
+Chez dix volontaires en bonne santé, [Johnston et coll.](https://pubmed.ncbi.nlm.nih.gov/1578094/) ont observé une baisse de 38 % de l’histamine sanguine après deux semaines de supplémentation en vitamine C par rapport aux périodes avant et après supplémentation. Cette mesure ne renseigne pas sur le bénéfice clinique chez des patients présentant des symptômes après un repas.
 
 ---
 
-Précédent : [La génétique : quatre variants qui n’en sont pas](05-genetique.md)\
+Précédent : [Génétique d’AOC1 et limites des panels](05-genetique.md)\
 Suivant : [L’autre source d’histamine : les bactéries](07-bacteries.md)\
 [Sommaire](../README.md)

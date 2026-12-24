@@ -1,18 +1,21 @@
 # Ce que cet axe change en pratique
 
-Dossier de recherche, partie 14 sur 24. État au 23 décembre 2026. [Retour au sommaire](../README.md)
+Dossier de recherche, partie 14 sur 24. Révision ciblée du 24 décembre 2026. [Retour au sommaire](../README.md)
 
-> Rédigé par Claude, une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
+> Rédigé avec une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
 
-Cinq choses, classées par ce qui est faisable tout de suite.
+**Un journal apporte des informations utiles même si le mécanisme reste incertain.** Pour chaque épisode survenu spontanément, noter le délai, les signes et leur durée, les repas, les médicaments, l’effort, la chaleur et les autres circonstances pertinentes. Inclure des repas comparables bien tolérés. La [fiche à remplir avant la consultation](../synthese-clinique/02-page-pour-le-medecin.md) propose un modèle à conserver en privé.
 
-1. **La tryptase pendant un épisode, avec une valeur de base.** C’est le seul examen qui transforme un récit en donnée opposable, il est banal et peu coûteux, et c’est le critère que les recommandations exigent. Deux prélèvements : un à distance de tout épisode, un pendant ou juste après. Demander au laboratoire le délai maximal admis après le début des symptômes, qui conditionne la validité du résultat.
-2. **Le nombre de copies de *TPSAB1*.** Un trait dominant, qui explique à lui seul une tryptase de base élevée et une partie des réactions médicamenteuses. Sa fréquence dans la population n’est pas établie, contrairement à ce que laisse croire le chiffre de 4 à 6 % souvent cité, qui est celui des tryptases de base élevées. Le test existe.
-3. **Relire la liste des médicaments à la lumière de MRGPRX2.** Les réactions légères à modérées par cette voie sont plus fréquentes qu’on ne le reconnaît, et prévisibles à forte dose pour certaines molécules. Cela ne coûte rien et cela peut expliquer des épisodes attribués à l’alimentation.
-4. **Tenir le registre de symptômes autour des déclencheurs endogènes, pas seulement des repas.** Effort, stress, chaleur, froid, infections, prises médicamenteuses, cycle. Si le signal apparaît là et pas dans l’assiette, le modèle entièrement alimentaire est réfuté pour cette personne, et c’est un argument solide à présenter.
-5. **Le séquençage de *HNMT*, et pas seulement d’*AOC1*.** Ce n’est pas un examen de routine et aucun laboratoire ne le propose dans cette indication. Mais c’est l’enzyme qui traite l’histamine produite à l’intérieur du corps, et le variant 939A>G a une démonstration fonctionnelle complète que les variants d’*AOC1* n’ont jamais eue. C’est une demande à formuler en recherche, pas en soin courant.
+## Ce qui dépend du contexte clinique
 
-Et une chose à ne pas faire : prendre de la vitamine B6 à haute dose ou de la L-histidine en complément en espérant aider la dégradation. Mécaniquement, cela alimente la production.
+- En France, en cas de gêne respiratoire, de gonflement du visage ou de la gorge ou de malaise, **appeler immédiatement le 15 ou le 112**. Ne jamais retarder les soins pour obtenir un prélèvement.
+- Lors d’une suspicion de réaction systémique, une équipe médicale peut comparer la tryptase aiguë à sa valeur de base. Cette comparaison répond à une question sur l’activation mastocytaire. Elle n’identifie pas un aliment.
+- Si une réaction suit une prise médicamenteuse, en parler au prescripteur. La chronologie seule n’identifie pas le mécanisme. Ne pas modifier le traitement ni réessayer un médicament suspect de sa propre initiative.
+- Une tryptase basale élevée peut amener un spécialiste à examiner plusieurs explications, dont la [tryptasémie alpha héréditaire](11-terrains.md). Des personnes porteuses du trait n’ont aucun symptôme. Les cohortes citées ne justifient pas un dépistage systématique devant une plainte alimentaire.
+
+## Ce qui relève de la recherche
+
+La contribution de *HNMT*, d’*AOC1* et de la production locale d’histamine reste incertaine. Les données sur les enzymes ne suffisent ni à recommander des compléments de vitamine B6, de cuivre ou de L-histidine, ni à prévoir leur effet chez une personne. [Comment tester les hypothèses](21-experience-proposee.md).
 
 ---
 

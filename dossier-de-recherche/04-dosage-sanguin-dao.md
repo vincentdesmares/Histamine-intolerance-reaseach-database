@@ -1,33 +1,44 @@
-# Pourquoi le dosage sanguin de la DAO ne peut pas marcher
+# Que mesure le dosage sanguin de la DAO ?
 
-Dossier de recherche, partie 4 sur 24. État au 23 décembre 2026. [Retour au sommaire](../README.md)
+Dossier de recherche, partie 4 sur 24. Révision ciblée du 24 décembre 2026. [Retour au sommaire](../README.md)
 
-> Rédigé par Claude, une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
+> Rédigé avec une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
 
-Le problème du dosage n’est pas statistique, il est pré-analytique. La même équipe viennoise a développé le premier dosage immunologique quantitatif de la DAO humaine et a découvert au passage pourquoi les chiffres publiés depuis trente ans ne veulent pas dire ce qu’on croit ([Boehm, 2017](https://pubmed.ncbi.nlm.nih.gov/28041932/)).
+**Le dosage de la DAO sérique ne suffit pas à attribuer des symptômes à un repas.** Les résultats changent selon la méthode, les conditions de prélèvement et surtout les personnes auxquelles on compare le patient.
 
-Premier fait : chez une personne non enceinte, il n’y a presque pas de DAO dans le sang. Les concentrations médianes vont de 0,5 à 1,5 ng/mL chez le volontaire sain comme chez le patient atteint de mastocytose, contre environ 145 ng/mL pendant la grossesse, où le placenta en produit massivement. Les « normes » des dosages d’activité commerciaux se situent donc à la limite du détectable.
+## Quand le comparateur change
 
-Deuxième fait, plus gênant : ce que mesure un sérum, c’est en bonne partie la dégranulation des polynucléaires pendant la coagulation du tube ([Boehm, 2020](https://pubmed.ncbi.nlm.nih.gov/32997559/)). Les concentrations montent avec le temps dans le sérum, pas dans un plasma EDTA ou citrate. Activer les neutrophiles in vitro multiplie la valeur par plus de dix, et injecter du LPS à des volontaires libère de la DAO dans leur sang.
+Dans l’[étude rétrospective d’Arih et coll. (2023)](https://pubmed.ncbi.nlm.nih.gov/37836530/), les auteurs distinguent 41 patients remplissant cinq critères cliniques, 208 en remplissant moins et 50 témoins sains. Les critères incluent la réponse à des interventions. Voici les performances rapportées pour une activité inférieure à 10 U/mL.
 
-Troisième fait : la vraie réserve de DAO n’est pas circulante, elle est fixée sur l’héparane sulfate de l’endothélium. C’est pour cela qu’une injection d’héparine la libère d’un coup, et que le dosage post-héparine, lui, fonctionne très bien pour ce qu’il mesure vraiment : la masse d’entérocytes. Dans la maladie cœliaque non traitée, il tombe à 1,53 U/mL contre 5,85 chez le témoin, quasiment sans recouvrement entre les groupes ([Corazza, Bologne, 1988](https://pubmed.ncbi.nlm.nih.gov/3134178/)).
+| Groupe de comparaison des 41 patients | Sensibilité | Spécificité |
+| --- | ---: | ---: |
+| 50 témoins sains | 71 % | 92 % |
+| 208 autres patients symptomatiques | 71 % | 61 % |
 
-Trois signaux différents se retrouvent donc écrasés dans un seul chiffre : l’intégrité de la muqueuse intestinale, l’activation des neutrophiles au moment du prélèvement, et le statut en cuivre. Aucun des trois n’est la capacité à dégrader l’histamine d’un repas. C’est mon inférence, mais elle découle directement des trois publications ci-dessus.
+La deuxième comparaison se rapproche de la question posée en consultation. L’écart de spécificité illustre l’effet du choix des témoins. Ces valeurs mesurent l’accord avec une définition clinique interne, sans référence diagnostique indépendante.
 
-| Mesure | Ce qu’elle capte réellement | Ce qui l’invalide comme test d’intolérance |
-| --- | --- | --- |
-| DAO sérique, activité ou ELISA | Libération par les neutrophiles pendant la coagulation, masse d’entérocytes, statut en cuivre | 44 % de la population générale sous la normale sans symptôme ; sensibilité 50 à 71 % selon les séries |
-| DAO post-héparine | Masse d’entérocytes fonctionnels | Bon marqueur d’atrophie villositaire, jamais validé pour l’histamine ; demande une injection d’héparine |
-| Histamine plasmatique | L’histamine au moment du prélèvement | Demi-vie de quelques minutes, libération artefactuelle par les basophiles du tube |
-| Histamine fécale | Production colique, surtout bactérienne | Aucune différence entre patients et témoins dans la seule série comparée ([Schink, Erlangen, 2018](https://pubmed.ncbi.nlm.nih.gov/30552302/)) |
-| Méthylhistamine urinaire | Activité de la voie HNMT, intégrée sur plusieurs heures | Très peu de données, environ 32 patients publiés |
-| Capacité totale de dégradation, test THAK | Présentée comme la capacité globale du sérum | Brevet européen, auteurs employés par le fabricant, aucune réplication indépendante ([Frost, 2025](https://pubmed.ncbi.nlm.nih.gov/39993492/)) |
-| Génotype AOC1 | Quatre variants fréquents | Voir [la section sur la génétique](05-genetique.md) : mêmes fréquences chez les malades et dans la population |
+En Suède, [van Odijk et coll. (2023)](https://pubmed.ncbi.nlm.nih.gov/37447214/) trouvent 44 % des 1 051 adultes sous le seuil de normalité proposé, sans association détectée avec les symptômes déclarés après des aliments riches en histamine. Cela ne signifie pas que tous ces adultes étaient asymptomatiques.
 
-La conséquence pratique est brève. Demander « quel est mon taux de DAO » est la mauvaise question, et une valeur basse ne devrait jamais à elle seule déclencher un régime ou un complément.
+## Trois mesures différentes
+
+- **Quantité de protéine.** Avec leur ELISA, [Boehm et coll. (2017)](https://pubmed.ncbi.nlm.nih.gov/28041932/) rapportent des concentrations de l’ordre de 0,5 à 1,5 ng/mL hors grossesse. Les ng/mL ne se convertissent pas directement en unités d’activité enzymatique.
+- **Sérum ou plasma.** Les neutrophiles peuvent libérer de la DAO pendant la coagulation. Les concentrations augmentent avec le temps dans le sérum, contrairement au plasma EDTA ou citraté dans cette [étude de 2020](https://pubmed.ncbi.nlm.nih.gov/32997559/).
+- **Activité après héparine.** Chez 25 patients cœliaques non traités, la moyenne après stimulation était de 1,53 U/mL contre 5,85 chez 18 témoins sains. Les valeurs de base distinguaient mal les groupes ([Corazza et coll., 1988](https://pubmed.ncbi.nlm.nih.gov/3134178/)). Ce protocole étudie l’atteinte muqueuse.
+
+## Autres marqueurs explorés
+
+| Mesure | Limite principale |
+| --- | --- |
+| Histamine plasmatique | La concentration évolue rapidement et dépend du moment du prélèvement. |
+| Histamine fécale | [Schink et coll. (2018)](https://pubmed.ncbi.nlm.nih.gov/30552302/) ne trouvent pas de différence significative entre les groupes. |
+| 1-méthylhistamine urinaire | Valeur plus basse chez [32 patientes comparées à 55 témoins](https://pmc.ncbi.nlm.nih.gov/articles/PMC9597364/). Les groupes diffèrent en âge et en répartition par sexe. La moyenne publiée varie entre résultats et discussion. Aucun seuil diagnostique validé dans cette étude. |
+| Capacité totale de dégradation (THAK) | [Étude d’un test breveté](https://pubmed.ncbi.nlm.nih.gov/39993492/). Une validation indépendante en situation diagnostique reste nécessaire. |
+| Génotype *AOC1* | [Variants fréquents chez les témoins](05-genetique.md). La présence d’un variant ne mesure pas l’activité intestinale. |
+
+Pour replacer ces mesures dans le bilan clinique, voir [la fiche diagnostic](../synthese-clinique/03-diagnostic.md).
 
 ---
 
-Précédent : [Le résultat qui casse le modèle](03-resultat-qui-casse-le-modele.md)\
-Suivant : [La génétique : quatre variants qui n’en sont pas](05-genetique.md)\
+Précédent : [Ce que montre la souris sans DAO](03-resultat-qui-casse-le-modele.md)\
+Suivant : [Génétique d’AOC1 et limites des panels](05-genetique.md)\
 [Sommaire](../README.md)

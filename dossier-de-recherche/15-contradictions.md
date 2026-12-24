@@ -1,8 +1,8 @@
 # Les contradictions que je n’arrive pas à lever
 
-Dossier de recherche, partie 15 sur 24. État au 23 décembre 2026. [Retour au sommaire](../README.md)
+Dossier de recherche, partie 15 sur 24. Révision ciblée du 24 décembre 2026. [Retour au sommaire](../README.md)
 
-> Rédigé par Claude, une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
+> Rédigé avec une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
 
 Quatre, et je les laisse ouvertes plutôt que de les arbitrer artificiellement.
 
@@ -10,9 +10,9 @@ La première. La triade hEDS-POTS-SAMA est traitée comme un fait par un panel d
 
 La deuxième. L’histamine est un moteur nécessaire des urticaires inductibles, et pourtant la corrélation entre son taux et la sévérité des symptômes est mauvaise, et les anti-H1 sont d’efficacité variable. Soit le dosage mesure mal, soit l’histamine agit en compagnie d’autres médiateurs qui portent une part du tableau. L’IL-33 offre une explication partielle — la sensibilité varie, pas seulement la quantité — mais elle n’a jamais été testée dans ce phénotype.
 
-La troisième. L’histamine produite à l’effort est bénéfique : elle pilote la resynthèse du glycogène et la réponse à l’entraînement, et la bloquer a un coût mesuré chez l’humain. Une personne très symptomatique qui prend des antihistaminiques au long cours paie donc quelque chose, et personne n’a quantifié ce quelque chose dans cette population.
+La troisième concerne l’exercice. Certaines expériences associent le blocage de récepteurs de l’histamine à des changements de récupération musculaire. Leur portée chez des patients sous traitement au long cours reste inconnue. Elles ne justifient pas une modification du traitement.
 
-La quatrième, la plus gênante. L’axe entier de ce document repose sur l’idée que la source endogène compte, et aucune des études citées ne l’a mesurée chez des patients étiquetés « intolérants à l’histamine ». Les mécanismes sont établis, chacun dans son propre champ — urticaire chronique, intestin irritable, céphalées, cachexie, muscle. Leur transposition à ce phénotype est mon raisonnement, pas un résultat publié. Ce qui le réfuterait : une cohorte d’intolérance à l’histamine chez qui la tryptase, la méthylhistamine urinaire, la charge en gènes HDC bactériens et le génotype HNMT seraient tous normaux.
+La quatrième concerne la source endogène. Les travaux cités sur l’urticaire, l’intestin irritable, la céphalée ou le muscle ne permettent pas d’en quantifier la contribution aux symptômes après un repas. Des valeurs normales de plusieurs marqueurs exploratoires n’excluraient pas toutes les voies possibles. L’enjeu est de préciser pour chaque hypothèse quel écart mesurable on attend.
 
 ---
 

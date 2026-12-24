@@ -1,12 +1,12 @@
 # Alimentation : où est vraiment l’histamine
 
-Synthèse clinique, partie 5 sur 8. État au 22 décembre 2026. [Retour au sommaire](../README.md)
+Synthèse clinique, partie 5 sur 8. Mise à jour du 24 décembre 2026. [Retour au sommaire](../README.md)
 
-> Rédigé par Claude, une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
+> Document rédigé avec l’aide d’IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
 
-L’histamine se trouve surtout dans les aliments fermentés, affinés ou mal conservés, et dans quelques légumes. Une [équipe de Barcelone](https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338) a comparé les listes de 10 publications : les seuls aliments que toutes excluent sont les aliments fermentés, par exemple les saucissons secs, les fromages affinés, le vin et la bière. Pour tout le reste, la moitié des listes au plus s’accordent.
+L’histamine peut s’accumuler dans des aliments fermentés, affinés ou mal conservés. Certains légumes en contiennent aussi. Une [équipe de Barcelone](https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338) a comparé les listes de dix publications. Seuls des aliments fermentés, comme les saucissons secs, les fromages affinés, le vin et la bière, en étaient systématiquement exclus. Pour la majorité des aliments écartés, cinq listes au plus sur dix recommandaient l’éviction.
 
-Les teneurs moyennes les plus fortes sont celles du soja fermenté, de la choucroute et de l’aubergine. Histamine en mg par kg ou par litre, produits vendus en Espagne ([Sánchez-Pérez et al., Nutrients, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338)).
+Dans les échantillons vendus en Espagne ci-dessous, les teneurs moyennes les plus élevées ont été relevées pour le soja fermenté, la choucroute et l’aubergine. Les concentrations s’expriment en mg par kg ou par litre pour les boissons ([Sánchez-Pérez et al., Nutrients, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338)).
 
 | Aliment | Moyenne | Maximum | Échantillons |
 | --- | ---: | ---: | ---: |
@@ -24,20 +24,22 @@ Les teneurs moyennes les plus fortes sont celles du soja fermenté, de la choucr
 | Bière | 1,23 | 21,60 | 176 |
 | Poisson blanc frais | 1,14 | 36,55 | 31 |
 
-Les maximums comptent autant que les moyennes : deux fromages ou deux conserves de poisson peuvent différer du tout au tout.
+**Comment lire ce tableau ?** Une concentration ne dit pas quelle quantité une personne a ingérée. Par exemple, 30 g de fromage à la teneur moyenne du tableau apportent environ 1 mg d’histamine (0,030 kg × 33,10 mg/kg). Au maximum observé, la même portion en apporterait près de 12 mg. Ces valeurs illustrent la variabilité des échantillons. Elles ne définissent ni une portion sûre ni une liste d’interdits.
 
 ## Aliments souvent interdits sans histamine détectée
 
-La même étude n’a pas détecté d’histamine dans la viande fraîche, le lait, le yaourt, les œufs, les agrumes, la banane, l’ananas, la fraise, le kiwi, l’avocat, les noix, le chocolat ni le thé. Certains, comme les agrumes, la banane et les noix, contiennent de la putrescine. Elle [ralentit la DAO en laboratoire](https://pubmed.ncbi.nlm.nih.gov/35694170/), mais l’effet dans un repas reste mal connu. Ces aliments se testent un par un, plutôt que de les supprimer tous d’office.
+Dans les échantillons analysés, les auteurs n’ont pas détecté d’histamine dans la viande fraîche, le lait, le yaourt, les œufs, les agrumes, la banane, l’ananas, la fraise, le kiwi, l’avocat, les fruits à coque, le chocolat ni le thé. Les résultats ne valent que pour les produits testés, parfois très peu nombreux (5 yaourts, par exemple). Les agrumes, la banane et les fruits à coque contiennent de la putrescine. Elle [ralentit la dégradation de l’histamine par la DAO en laboratoire](https://pubmed.ncbi.nlm.nih.gov/35694170/), mais l’effet dans un repas reste mal connu. Ces données seules ne justifient pas de supprimer ces aliments. Ne réintroduisez pas seul un aliment suspect d’allergie ou de réaction sévère.
 
 ## Conservation et cuisson
 
-- Le froid compte beaucoup. Du [thon volontairement contaminé](https://pmc.ncbi.nlm.nih.gov/articles/PMC9778485/) atteint 68 mg/kg après 6 jours à 4 °C, et 2 721 mg/kg à 12 °C. Dans la même expérience, le thon **non** contaminé n’a jamais formé d’histamine, même devenu moisi : ce sont les bactéries qui en fabriquent, pas le temps qui passe. Un poisson avarié n’est donc pas forcément chargé en histamine, et un poisson d’apparence correcte peut l’être.
+- La chaîne du froid limite la formation d’histamine. Dans une [expérience sur du thon](https://pmc.ncbi.nlm.nih.gov/articles/PMC9778485/), au sixième jour, les échantillons volontairement contaminés atteignaient 68 mg/kg à 4 °C et 2 721 mg/kg à 12 °C. Ces durées expérimentales ne sont pas des conseils de conservation.
 - La cuisson ne détruit pas l’histamine déjà formée, selon la même étude.
 - Une [étude coréenne](https://pmc.ncbi.nlm.nih.gov/articles/PMC5705351) trouve plus d’histamine après friture ou gril, et peu de changement à l’eau. Elle porte sur peu d’échantillons.
-- L’alcool peut aggraver les symptômes même quand la boisson contient peu d’histamine, car il gêne sa dégradation.
+- L’alcool pourrait gêner la dégradation de l’histamine selon la [recommandation de 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827).
 
-En pratique : acheter très frais, garder au froid, cuisiner vite et congeler les restes sans attendre.
+Respectez la chaîne du froid et les consignes de conservation. Ne comptez pas sur la cuisson pour rendre consommable un poisson mal conservé.
+
+**Si plusieurs personnes tombent malades après le même poisson**, une [intoxication à l’histamine](https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827) est possible même sans antécédent d’intolérance. Demandez rapidement un avis médical. En France, en cas de gêne respiratoire, de gonflement du visage ou de la gorge, ou de malaise, appelez immédiatement le 15 ou le 112.
 
 ---
 

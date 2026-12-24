@@ -4,7 +4,7 @@ Synthèse clinique, partie 8 sur 8. État au 22 décembre 2026. [Retour au somma
 
 > Rédigé par Claude, une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
 
-Cette revue rapide suit la [méthode de recherche](../methode-de-recherche.md). Elle repère les travaux principaux, sans garantir l’exhaustivité.
+Ce journal décrit la recherche initiale. La [méthode proposée](../methode-de-recherche.md) n’a été appliquée qu’en partie. Cette revue narrative ne garantit pas l’exhaustivité. Voir aussi la [relecture du 24 décembre](../revue/2026-12-24-relecture.md).
 
 - PubMed, 22 décembre 2026 : 300 références sur l’histamine alimentaire et l’intolérance, triées sur le titre ; 38 répondaient au filtre « essai », 27 n’étaient pas en anglais.
 - ClinicalTrials.gov, Europe PMC et OpenAlex, même jour. OpenAlex compte environ 365 travaux qui citent l’expression en titre ou en résumé, dont 303 en anglais, 30 en allemand, 14 en tchèque et 3 en français.

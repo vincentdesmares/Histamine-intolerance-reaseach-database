@@ -1,8 +1,8 @@
 # L’autre source d’histamine : les bactéries
 
-Dossier de recherche, partie 7 sur 24. État au 23 décembre 2026. [Retour au sommaire](../README.md)
+Dossier de recherche, partie 7 sur 24. Révision ciblée du 24 décembre 2026. [Retour au sommaire](../README.md)
 
-> Rédigé par Claude, une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
+> Rédigé avec une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
 
 L’histamine de l’intestin ne vient pas que de l’assiette. Des bactéries porteuses d’une histidine décarboxylase en fabriquent sur place, à partir de l’histidine de n’importe quel repas protéiné. La question cesse alors d’être « combien d’histamine ai-je mangé » pour devenir « combien mon intestin en produit-il ».
 
@@ -24,10 +24,10 @@ Ce cadre explique quelque chose que le modèle enzymatique explique mal : pourqu
 
 Autrement dit, et c’est une hypothèse que je formule explicitement comme telle : l’effet du régime pourrait venir surtout de ce qu’il retire aux bactéries, et non de l’histamine qu’il retire au repas.
 
-Un essai qui pourrait trancher a été mené à Hohenheim, 54 patients, un mélange de six probiotiques contre placebo, en quadruple aveugle, avec le score de sévérité de l’intestin irritable comme critère principal ([NCT07397962](https://clinicaltrials.gov/study/NCT07397962)). Il s’est terminé le 25 juillet 2025. Au 22 décembre 2026, aucun résultat n’est déposé sur le registre ni publié.
+À Hohenheim, [NCT07397962](https://clinicaltrials.gov/study/NCT07397962) a comparé un mélange de six probiotiques au placebo chez 54 participants. L’étude s’est terminée le 25 juillet 2025. Au 24 décembre 2026, le registre n’affiche pas de résultats et la recherche ciblée n’a pas identifié de publication correspondante. Un effet clinique éventuel ne suffirait pas à isoler le rôle de l’histamine bactérienne.
 
 ---
 
-Précédent : [Co-facteurs : le cuivre oui, la vitamine B6 non](06-cofacteurs.md)\
+Précédent : [DAO, cuivre et vitamines B6 et C](06-cofacteurs.md)\
 Suivant : [Ce que le corps fabrique lui-même](08-production-endogene-hdc.md)\
 [Sommaire](../README.md)

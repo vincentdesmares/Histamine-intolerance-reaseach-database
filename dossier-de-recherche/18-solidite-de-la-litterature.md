@@ -1,8 +1,8 @@
 # Pourquoi la littérature paraît plus solide qu’elle ne l’est
 
-Dossier de recherche, partie 18 sur 24. État au 23 décembre 2026. [Retour au sommaire](../README.md)
+Dossier de recherche, partie 18 sur 24. Révision ciblée du 24 décembre 2026. [Retour au sommaire](../README.md)
 
-> Rédigé par Claude, une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
+> Rédigé avec une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
 
 Quand on lit les revues récentes, l’intolérance à l’histamine a l’air d’un sujet balisé : une enzyme, un test, un régime, un complément. Quand on remonte aux sources primaires, quatre mécanismes d’amplification apparaissent, et ils sont tous vérifiables.
 
@@ -16,7 +16,7 @@ Le premier est structurel. Les mêmes acteurs produisent la preuve, le test diag
 | Frost Diagnostika | Test THAK, brevet européen | Deux auteurs employés signent l’[article qui valide le test](https://pubmed.ncbi.nlm.nih.gov/39993492/) |
 | Institut international du déficit en DAO, Barcelone | Diagnostic et conseil | Présent au comité scientifique ou à la signature de la majorité des travaux espagnols cités ici |
 
-Ce n’est pas une accusation de fraude. C’est une observation de structure : dans ce champ, presque personne n’est indépendant, et les déclarations de liens d’intérêts sont d’ailleurs correctement faites dans les articles. Le problème n’est pas la dissimulation, c’est l’absence de contre-poids.
+Ces liens appellent une lecture attentive du choix des critères, de l’analyse et des déclarations d’intérêts. Le financement seul ne permet pas de conclure au sens d’un biais.
 
 Le deuxième mécanisme est l’inflation par citation, et j’en ai un exemple vérifiable de bout en bout. Un essai de 2023 a testé la DAO contre placebo chez 100 femmes fibromyalgiques pendant 8 semaines. Son texte dit, mot pour mot : les patientes sous DAO se sentaient mieux, mais l’effet n’a pas suffi à produire de différence significative de moyenne entre le groupe traité et le groupe placebo ([Okutan, 2023](https://pubmed.ncbi.nlm.nih.gov/37892588/)).
 
@@ -24,16 +24,26 @@ Une revue narrative de 2026 rapporte le même essai ainsi : score de catastrophi
 
 La même revue écrit que 74,5 % des fibromyalgiques portent des variants de déficit en DAO contre 66 % en population générale, alors que l’article source conclut explicitement que les fréquences alléliques et génotypiques ne diffèrent pas de la population européenne.
 
-Le troisième mécanisme est un critère de jugement qui ne peut rien démontrer. L’essai Sciotec de 2017 avait pour objectif principal l’augmentation de l’activité DAO sérique après prise orale de DAO. L’étude cinétique d’AB Biotek de 2024 a monté les doses de 4,2 à 67,2 mg jusqu’à « normalisation » de la DAO sérique ([NCT07006558](https://clinicaltrials.gov/study/NCT07006558)).
+Le troisième risque est de confondre critère biologique et bénéfice clinique. L’[étude Sciotec](https://clinicaltrials.gov/study/NCT03298568) et l’[étude cinétique d’AB Biotek](https://clinicaltrials.gov/study/NCT07006558) se sont intéressées à l’activité de la DAO dans le sérum.
 
-Or une glycoprotéine de cette taille, avalée pour agir dans la lumière intestinale, ne devrait pas faire monter l’enzyme sérique ; et si elle le faisait, cela signifierait qu’elle passe intacte dans le sang, soit l’inverse du mécanisme revendiqué. Dans les deux cas le critère ne mesure pas un bénéfice clinique. C’est ma lecture mécanistique, pas une critique publiée.
+Même si l’activité sérique change, cela ne dit pas si les douleurs diminuent. Il faut comparer les critères enregistrés à ceux du rapport publié, leur calendrier et les effectifs effectivement analysés.
 
-Le quatrième est le plus banal : les essais terminés qui ne sortent jamais. L’essai autrichien de provocation aux amines sous DAO (72 participants) est terminé depuis avril 2015 sans publication. L’essai Sciotec est terminé depuis décembre 2017 sans résultat déposé. L’essai probiotique de Hohenheim est terminé depuis juillet 2025, sans résultat. Le dépistage de 200 nouveau-nés est terminé depuis juin 2024, sans résultat.
+## Retrouver les articles derrière les registres
 
-Quatre essais terminés et muets, dont trois portés par des fabricants, cela déplace l’estimation globale vers le bas, pas vers le haut. Et pour finir sur le produit lui-même, une revue de l’université de Hohenheim signale un complément du commerce dépourvu de toute activité DAO mesurable ([Kettner, 2022](https://pubmed.ncbi.nlm.nih.gov/36208352/)).
+Une fiche sans résultats tabulés peut correspondre à un article publié. La recherche par identifiant a corrigé plusieurs attributions du dossier le 24 décembre 2026.
+
+| Registre | Ce que l’article permet de vérifier |
+| --- | --- |
+| [NCT03298568](https://clinicaltrials.gov/study/NCT03298568) | [Schnedl, 2019](https://pubmed.ncbi.nlm.nih.gov/31807350/) décrit 28 patients, contre 30 inscrits au registre. L’étude ouverte sans groupe témoin ne permet pas d’isoler l’effet de la DAO orale. |
+| [NCT06710366](https://clinicaltrials.gov/study/NCT06710366) | [Fortes Marin et coll.](https://pmc.ncbi.nlm.nih.gov/articles/PMC11855045/) ont génotypé 200 nouveau-nés. Il s’agit d’une observation génétique, sans traitement ni mesure du bénéfice clinique. |
+| [NCT07027943](https://clinicaltrials.gov/study/NCT07027943) | [Ferrer-Garcia et coll.](https://pubmed.ncbi.nlm.nih.gov/41437955/) décrivent 101 participants souffrant d’insomnie pour 108 inscrits. La baisse du score ISI était comparable dans les deux groupes. |
+
+Pour la [provocation aux amines](https://clinicaltrials.gov/study/NCT02418221) et les [probiotiques de Hohenheim](https://clinicaltrials.gov/study/NCT07397962), la recherche ciblée n’a pas retrouvé d’article de résultats. L’absence de lien repéré ne donne ni l’ampleur ni le sens d’un éventuel biais de publication. Les [tableaux actualisables](../annexes/tableaux-donnees.md) séparent le dépôt de résultats et les publications identifiées.
+
+Enfin, la composition des produits mérite une vérification propre à chaque étude. Une [revue de Hohenheim](https://pubmed.ncbi.nlm.nih.gov/36208352/) signale un complément sans activité mesurable.
 
 ---
 
 Précédent : [Les diagnostics voisins qui expliqueraient une partie des cas](17-diagnostics-voisins.md)\
-Suivant : [Les six hypothèses encore debout](19-hypotheses.md)\
+Suivant : [Six hypothèses à départager](19-hypotheses.md)\
 [Sommaire](../README.md)

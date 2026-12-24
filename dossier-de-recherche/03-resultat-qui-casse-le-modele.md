@@ -1,23 +1,24 @@
-# Le résultat qui casse le modèle
+# Ce que montre la souris sans DAO
 
-Dossier de recherche, partie 3 sur 24. État au 23 décembre 2026. [Retour au sommaire](../README.md)
+Dossier de recherche, partie 3 sur 24. Révision ciblée du 24 décembre 2026. [Retour au sommaire](../README.md)
 
-> Rédigé par Claude, une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
+> Rédigé avec une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
 
-En 2022, l’équipe de pharmacologie clinique de Vienne a fait l’expérience que personne n’avait faite : supprimer complètement le gène de la DAO chez la souris, puis donner de l’histamine ([Karer, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC8989821/)). Si le modèle était juste, ces souris devaient être les plus sensibles de toutes.
+[Karer et coll. (Vienne, 2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8989821/) posent deux questions distinctes. Les confondre conduit à prêter à l’enzyme prise par voie orale un effet que l’expérience ne teste pas.
 
-Elles ne le sont pas. Ni la température corporelle centrale, ni l’histamine plasmatique ne diffèrent des souris normales après histamine orale ou sous-cutanée. Les auteurs ont poussé plus loin en ajoutant deux inhibiteurs de la HNMT, puis une insuffisance rénale aiguë pour bloquer l’élimination urinaire : toujours aucune différence.
+| Question | Ce que les chercheurs ont comparé | Résultat |
+| --- | --- | --- |
+| La suppression du gène de la DAO rend-elle ces souris plus sensibles ? | Animaux avec et sans DAO, après exposition aiguë à l’histamine (figures 2 à 4) | Aucune différence significative de baisse de température entre génotypes après exposition orale ou sous-cutanée. L’inhibition de la HNMT est exploratoire. |
+| Un apport de DAO dans le sang modifie-t-il la réponse ? | DAO humaine recombinante **intraveineuse** ou solution témoin avant histamine **sous-cutanée** (figure 5) | Baisse de 63 % de l’aire sous la courbe de perte de température, de 88 % du score clinique et de 81 % de l’aire sous la courbe de l’histamine plasmatique. |
 
-Leur conclusion est une phrase qu’il faut lire deux fois. L’inactivation de l’histamine exogène n’est pilotée ni par la dégradation enzymatique, ni par la filtration rénale.
+L’aire sous la courbe résume une exposition au cours du temps. Sa diminution ne renseigne pas directement sur la hauteur du pic. Les auteurs décrivent aussi une hausse de l’histamine circulante en cas d’atteinte rénale sans aggravation parallèle de l’hypothermie. Ces deux mesures ne sont donc pas interchangeables.
 
-Et pourtant, dans la même expérience, injecter de la DAO humaine recombinante marche très bien : la perte de température chute de 63 %, le score clinique de 88 %, l’aire sous la courbe de l’histaminémie de 81 %.
+**Interprétation.** Une enzyme ajoutée en excès dans le sang peut modifier l’exposition même si l’absence de l’enzyme naturelle ne produit pas d’écart détectable dans ce modèle. La captation tissulaire est une explication possible parmi d’autres. L’étude ne démontre ni l’équivalence entre génotypes, ni la fréquence d’un déficit causal chez l’humain, ni l’efficacité d’un complément oral.
 
-Cette asymétrie est le point le plus intéressant de tout le dossier. Enlever la DAO ne fait rien, en ajouter beaucoup fait beaucoup. L’interprétation mécanistique, et c’est mon inférence, est que l’organisme neutralise l’histamine ingérée surtout par distribution, séquestration et liaison tissulaire, et non en la détruisant ; un excès d’enzyme circulante court-circuite ce système, mais son absence est absorbée par la redondance.
-
-Trois réserves honnêtes avant d’en faire trop. La souris n’est pas l’homme, et son profil d’amine oxydases diffère du nôtre. L’expérience teste une dose aiguë d’histamine pure, pas une exposition répétée par les repas. Et les auteurs sont inventeurs d’un brevet sur la DAO recombinante, ce qui les pousse plutôt à valoriser l’enzyme qu’à la démolir, donc le résultat négatif va contre leur intérêt et en devient plus crédible.
+Les effectifs sont petits (deux à quatre animaux par groupe et par temps pour l’histaminémie de la figure 5c). La sensibilité de la souris à l’histamine diffère de celle d’autres espèces. Une exposition aiguë ne reproduit pas des repas répétés. Des auteurs déclarent un brevet lié à la DAO recombinante. Cette déclaration mérite d’être signalée sans présumer du sens du biais.
 
 ---
 
 Précédent : [Le mécanisme supposé, pièce par pièce](02-mecanisme-suppose.md)\
-Suivant : [Pourquoi le dosage sanguin de la DAO ne peut pas marcher](04-dosage-sanguin-dao.md)\
+Suivant : [Que mesure le dosage sanguin de la DAO ?](04-dosage-sanguin-dao.md)\
 [Sommaire](../README.md)
