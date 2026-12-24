@@ -1,38 +1,54 @@
-# Guide d'installation et d'utilisation de l'outillage
+# Maintenir et vérifier la base
 
-Cet outillage s'ajoute directement à la racine du dépôt **sans déplacer aucun fichier Markdown existant** (tous les liens GitHub restent intacts).
+Python 3.10 ou plus récent et Make suffisent pour travailler hors ligne. Les tests de GitHub Actions utilisent Python 3.12. Depuis la racine du dépôt, vérifier un clone sans réécrire les fichiers.
 
-## Installation rapide (30 secondes)
-1. Décompresser l'archive directement à la racine de ton clone Git local.
-2. Vérifier tout de suite que tout tourne (zéro dépendance externe requise pour les scripts Python) :
-   ```bash
-   python3 scripts/extract_sources.py
-   python3 scripts/sync_tables.py
-   python3 scripts/check_repo.py --strict
-   ```
-3. *(Optionnel — pour prévisualiser le site documentaire localement)* :
-   ```bash
-   pip install -r requirements-dev.txt
-   mkdocs serve
-   ```
-4. *(Optionnel — GitHub Pages)* : dans les réglages GitHub du dépôt (`Settings → Pages → Source`), sélectionner **GitHub Actions**. Le workflow `.github/workflows/deploy-docs.yml` publiera le site automatiquement à chaque `git push` sur `main`.
+```bash
+make check
+make test
+make quantifier
+```
 
-## Commandes disponibles (`Makefile`)
-| Commande | Action |
+## De la source à la fiche
+
+| Commande | Effet |
 | --- | --- |
-| `make all` | Extrait les sources, synchronise les tableaux Markdown et lance l'audit complet |
-| `make check` | Audite liens internes/ancres, chaînes Précédent/Suivant, avertissements et schémas CSV |
-| `make extract` | Régénère `data/sources_extraites.csv`, `data/references.bib` et `annexes/index-sources.md` |
-| `make sync` | Convertit `data/*.csv` vers `annexes/tableaux-donnees.md` et tout bloc `<!-- BEGIN:AUTO_TABLE:... -->` |
-| `make trials` | Interroge l'API ClinicalTrials.gov v2 pour détecter tout changement sur les essais NCT suivis |
-| `make trials-update` | Met à jour `data/essais-cliniques.csv` depuis ClinicalTrials.gov puis régénère les tableaux |
-| `make urls` | Vérifie la disponibilité HTTP des 280+ URLs externes (détection des 404/410) |
-| `make docs-serve` | Lance l'aperçu local du site MkDocs Material sur `http://127.0.0.1:8000` |
+| `make check` | Contrôle les fiches et CSV, les annexes, la bibliographie, le registre des affirmations et les liens vers les conclusions. Échoue si les fichiers générés sont obsolètes. |
+| `make test` | Lance les tests hors ligne, avec des réponses simulées pour les API. |
+| `make all` | Régénère les tableaux, les références et le registre, puis lance les contrôles. Les conclusions et les verdicts restent manuels. |
+| `make sync` | Régénère les [tableaux](annexes/tableaux-donnees.md) et les blocs délimités par les marqueurs ci-dessous. |
+| `make extract` | Reconstruit [l’inventaire](data/sources_extraites.csv), [l’index](annexes/index-sources.md) et [le BibTeX](data/references.bib) à partir des liens et du cache local. |
+| `make registre` | Actualise les identifiants et emplacements des lignes sourcées de la revue. |
+| `make couverture` | Distingue concordances, autres verdicts, lignes sans vérification et anciens identifiants. |
+| `make quantifier` | Reproduit les calculs des fiches [5](dossier-de-recherche/05-genetique.md) et [21](dossier-de-recherche/21-experience-proposee.md). |
 
-## Inclusion automatique d'un tableau CSV dans une fiche
-Dans n'importe quelle fiche `.md` (par exemple `synthese-clinique/07-essais-en-cours.md`), il suffit d'insérer :
+Le registre repère les lignes qui contiennent un lien externe. Un chiffre sans lien sur sa propre ligne, par exemple dans une cellule sous un paragraphe sourcé, peut lui échapper. L’inventaire compte les URL distinctes. Plusieurs liens peuvent mener à la même étude. Le BibTeX réunit les liens dont la notice a le même PMID. Les autres URL conservent une entrée générique. Il faut encore repérer manuellement les publications multiples sur une même cohorte.
+
+## Actualisations nécessitant le réseau
+
+- `make pubmed` résout les identifiants PMC dans NCBI ESummary puis récupère les notices PubMed par lots avec EFetch. Le [cache](data/pubmed.csv) contient uniquement des métadonnées. L’année vient du numéro de la revue quand elle est disponible. La publication en ligne peut être antérieure. Certains documents de PMC n’ont pas de PMID.
+- `make trials` compare le [tableau des études enregistrées](data/essais-cliniques.csv) à ClinicalTrials.gov v2 sans le modifier. `make trials-update` écrit seulement si toutes les fiches NCT ont été consultées avec succès. Les dates et les effectifs sont marqués `ACTUAL` ou `ESTIMATED`. La date de fin est celle de l’étude entière. Les colonnes `resultats_registre` et `publication` remplacent l’ancien champ ambigu `resultats_publies`. La première reflète le dépôt au registre. La seconde porte une URL d’article de résultats confirmé manuellement. Un champ vide signifie que le lien reste à établir.
+- Le premier jour du mois, `.github/workflows/watch-trials.yml` signale les changements des NCT suivis. La vérification d’ISRCTN, la recherche de nouveaux essais, l’identification des publications et la mise à jour des textes restent manuelles. Les erreurs de consultation font échouer la veille.
+- `make urls` teste la disponibilité HTTP. Une réponse HTTP valide ne démontre ni l’accès au texte, ni l’accord avec l’affirmation.
+
+## Tableaux intégrés
+
+Pour inclure un tableau dans une fiche, ajouter ce bloc et lancer `make all`. Les noms possibles sont `essais-cliniques`, `etudes` et `medicaments`.
+
 ```markdown
 <!-- BEGIN:AUTO_TABLE:essais-cliniques -->
 <!-- END:AUTO_TABLE:essais-cliniques -->
 ```
-Puis de lancer `make sync` (noms supportés : `essais-cliniques`, `etudes`, `medicaments`).
+
+## Site documentaire
+
+```bash
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements-dev.txt
+make docs-build
+make docs-serve
+```
+
+Le site est construit dans `site/`. La navigation de `mkdocs.yml` sélectionne les pages et `extra.downloads` les fichiers téléchargeables. Le script `scripts/docs.py` conserve les chemins relatifs. Les articles téléchargés pour vérification restent hors publication.
+
+Les demandes de fusion déclenchent une construction stricte du site. La publication est réservée à `main` et suppose que GitHub Actions est la source sélectionnée dans les paramètres Pages.

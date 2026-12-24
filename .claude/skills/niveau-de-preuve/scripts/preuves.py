@@ -29,27 +29,54 @@ CERTITUDES = ["très faible", "tres faible", "faible", "modérée", "moderee", "
 def lire(chemin: str) -> list:
     if not os.path.exists(chemin):
         return []
-    with open(chemin, encoding="utf-8") as f:
-        return [l for l in csv.DictReader(f, delimiter="\t") if any(v.strip() for v in l.values() if v)]
+    with open(chemin, encoding="utf-8", newline="") as f:
+        reader = csv.DictReader(f, delimiter="\t")
+        lignes = []
+        for ligne in reader:
+            if None in ligne or None in ligne.values():
+                raise ValueError(f"{chemin}:{reader.line_num} : nombre de colonnes incorrect.")
+            if any(v.strip() for v in ligne.values()):
+                lignes.append(ligne)
+        return lignes
 
 
 def normalise(v: str) -> str:
     return (v or "").strip().lower()
 
 
-def controler(racine: str) -> list:
-    etudes = lire(os.path.join(racine, "revue", "etudes.tsv"))
-    concl = lire(os.path.join(racine, "revue", "conclusions.tsv"))
-    registre = lire(os.path.join(racine, "revue", "registre.tsv"))
-    refus = []
+def references(texte: str) -> set:
+    # Répéter une référence ne constitue pas un deuxième appui indépendant.
+    return set((texte or "").replace(",", " ").split())
 
-    if not etudes:
-        refus.append("revue/etudes.tsv absent ou vide : aucune fiche d'étude à contrôler.")
-    if not concl:
-        refus.append("revue/conclusions.tsv absent ou vide : aucune conclusion à contrôler.")
+
+def controler(racine: str) -> list:
+    refus = []
+    tables = {}
+    for nom in ("etudes", "conclusions", "registre"):
+        chemin = os.path.join(racine, "revue", nom + ".tsv")
+        try:
+            lignes = lire(chemin)
+        except (ValueError, csv.Error) as erreur:
+            refus.append(str(erreur))
+            continue
+        if not lignes:
+            refus.append(f"revue/{nom}.tsv absent ou vide.")
+            continue
+        vus = set()
+        for numero, ligne in enumerate(lignes, 2):
+            ident = (ligne.get("id") or "").strip()
+            if not ident:
+                refus.append(f"revue/{nom}.tsv:{numero} : identifiant vide.")
+            elif ident in vus and nom != "registre":
+                refus.append(f"revue/{nom}.tsv:{numero} : identifiant en double ({ident}).")
+            ligne["id"] = ident
+            vus.add(ident)
+        tables[nom] = lignes
     if refus:
         return refus
 
+    etudes, concl, registre = tables["etudes"], tables["conclusions"], tables["registre"]
+    ids_registre = {ligne["id"] for ligne in registre}
     par_id = {e["id"]: e for e in etudes}
 
     for e in etudes:
@@ -61,15 +88,18 @@ def controler(racine: str) -> list:
     affirmations_citees = set()
     for c in concl:
         cid = c["id"]
-        refs = [r.strip() for r in (c.get("etudes") or "").replace(",", " ").split() if r.strip()]
+        refs = sorted(references(c.get("etudes")))
         if not refs:
             refus.append(f"{cid} : conclusion sans aucune étude citée.")
         for r in refs:
             if r not in par_id:
                 refus.append(f"{cid} : cite l'étude {r}, absente de revue/etudes.tsv.")
-        affirmations_citees |= {
-            a.strip() for a in (c.get("affirmations") or "").replace(",", " ").split() if a.strip()
-        }
+        affirmations = references(c.get("affirmations"))
+        if not affirmations:
+            refus.append(f"{cid} : conclusion sans aucune affirmation citée.")
+        for ident in sorted(affirmations - ids_registre):
+            refus.append(f"{cid} : affirmation {ident} absente de revue/registre.tsv.")
+        affirmations_citees.update(affirmations)
 
         cert = normalise(c.get("certitude"))
         if cert and cert not in CERTITUDES:

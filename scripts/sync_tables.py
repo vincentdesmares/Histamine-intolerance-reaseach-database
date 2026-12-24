@@ -25,7 +25,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EXCLUDED_DIRS = {".git", ".github", "site", "node_modules", "__pycache__", ".venv", "venv"}
+EXCLUDED_DIRS = {".git", ".github", "site", "_site", "node_modules", "__pycache__", ".venv", "venv"}
 
 
 def esc(val: str) -> str:
@@ -46,56 +46,58 @@ def link_fiches(fiches_str: str, prefix: str = "../") -> str:
 
 def render_essais(rows: list[dict[str, str]], link_prefix: str = "../") -> str:
     lines = [
-        "| Registre | Étude | Pays | Statut | Promoteur | n | Fin estimée | Résultats | Fiches |",
-        "| --- | --- | --- | --- | --- | ---: | --- | --- | --- |",
+        "| Registre | Étude | Statut | Effectif | Fin de l’étude | Résultats au registre | Publication | Vérifié le | Fiches |",
+        "| --- | --- | --- | ---: | --- | --- | --- | --- | --- |",
     ]
     for r in rows:
-        reg = esc(r["nct_ou_registre"])
-        url = (r.get("url") or "").strip()
-        reg_cell = f"[{reg}]({url})" if url else reg
+        number = esc(r["effectif"]) + (" prévus" if r["type_effectif"] == "ESTIMATED" else " inclus")
+        end = esc(r["date_fin"]) + (" (prévue)" if r["type_fin"] == "ESTIMATED" else "")
+        article = f"[Article]({r['publication']})" if r["publication"] else "—"
         lines.append(
-            f"| {reg_cell} | {esc(r['titre_court'])} | {esc(r['pays'])} | "
-            f"`{esc(r['statut'])}` | {esc(r['promoteur'])} | {esc(r['effectif_cible']) or '—'} | "
-            f"{esc(r['date_fin_estimee']) or '—'} | {esc(r['resultats_publies'])} | "
-            f"{link_fiches(r['fiches_liees'], link_prefix)} |"
+            f"| [{r['nct_ou_registre']}]({r['url']}) | {esc(r['titre_court'])} ({esc(r['pays'])}) | "
+            f"`{esc(r['statut'])}` | {number} | {end} | {esc(r['resultats_registre'])} | "
+            f"{article} | {r['derniere_verification']} | {link_fiches(r['fiches_liees'], link_prefix)} |"
         )
     return "\n".join(lines)
 
 
+def source(identifier: str) -> str:
+    if identifier.startswith("PMID:"):
+        url = f"https://pubmed.ncbi.nlm.nih.gov/{identifier[5:]}/"
+    elif identifier.startswith("PMC"):
+        url = f"https://pmc.ncbi.nlm.nih.gov/articles/{identifier}/"
+    elif identifier.startswith("DOI:"):
+        url = f"https://doi.org/{identifier[4:]}"
+    else:
+        return esc(identifier)
+    return f"[{identifier}]({url})"
+
+
 def render_etudes(rows: list[dict[str, str]], link_prefix: str = "../") -> str:
     lines = [
-        "| Année | Étude | Identifiant | Voie | Cohorte | Résultat clé | Niveau de preuve | Fiches |",
-        "| ---: | --- | --- | --- | --- | --- | --- | --- |",
+        "| Publication | Population | Plan et effectif | Résultat clé | Limites | Fiches |",
+        "| --- | --- | --- | --- | --- | --- |",
     ]
-    for r in sorted(rows, key=lambda x: x.get("annee", ""), reverse=True):
-        ident = esc(r["identifiant"])
-        if ident.startswith("PMID:"):
-            ident_cell = f"[{ident}](https://pubmed.ncbi.nlm.nih.gov/{ident[5:]}/)"
-        elif ident.startswith("PMC"):
-            ident_cell = f"[{ident}](https://pmc.ncbi.nlm.nih.gov/articles/{ident}/)"
-        elif ident.startswith("DOI:"):
-            ident_cell = f"[{ident}](https://doi.org/{ident[4:]})"
-        else:
-            ident_cell = ident
+    for r in sorted(rows, key=lambda x: x["annee"], reverse=True):
         lines.append(
-            f"| {esc(r['annee'])} | {esc(r['premier_auteur'])} ({esc(r['pays'])}) | {ident_cell} | "
-            f"{esc(r['voie_etudiee'])} | {esc(r['taille_cohorte'])} | {esc(r['resultat_cle'])} | "
-            f"`{esc(r['niveau_preuve'])}` | {link_fiches(r['fiches_liees'], link_prefix)} |"
+            f"| {esc(r['premier_auteur'])} ({r['annee']}), {source(r['identifiant'])} | "
+            f"{esc(r['population'])} | {esc(r['type_etude'])}, {esc(r['taille_cohorte'])} | "
+            f"{esc(r['resultat_cle'])} | {esc(r['limites_majeures'])} | "
+            f"{link_fiches(r['fiches_liees'], link_prefix)} |"
         )
     return "\n".join(lines)
 
 
 def render_medicaments(rows: list[dict[str, str]]) -> str:
     lines = [
-        "| Molécule | Classe | Mécanisme | Cible | IC50/Ki (µM) | Conc. plasma (µM) | Conc. luminale est. (µM) | Clinique humaine | Verdict |",
-        "| --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+        "| Substance | Modèle ou population | Observation | Limite | Sources |",
+        "| --- | --- | --- | --- | --- |",
     ]
     for r in rows:
+        links = ", ".join(source(ref) for ref in r["sources"].split(";"))
         lines.append(
-            f"| **{esc(r['molecule'])}** | {esc(r['classe'])} | {esc(r['mecanisme_suppose'])} | "
-            f"{esc(r['cible'])} | {esc(r['ic50_ou_ki_uM'])} | {esc(r['conc_plasmatique_libre_uM'])} | "
-            f"{esc(r['conc_luminale_estimee_uM'])} | {esc(r['cas_cliniques_humains'])} | "
-            f"`{esc(r['verdict_preuve'])}` |"
+            f"| **{esc(r['molecule'])}** | {esc(r['modele_source'])} | {esc(r['observation'])} | "
+            f"{esc(r['limite'])} | {links} |"
         )
     return "\n".join(lines)
 
@@ -106,36 +108,40 @@ def build_dashboard(root: Path) -> str:
     meds = read_csv(root / "data" / "medicaments.csv")
 
     statut_counts = Counter(r["statut"] for r in essais)
-    preuve_counts = Counter(r["niveau_preuve"] for r in etudes)
-
+    linked = sum(bool(r["publication"]) for r in essais)
     lines = [
-        "# Tableaux de données structurées",
+        "# Études, registres et données pharmacologiques",
         "",
-        "> Généré automatiquement depuis `data/*.csv` par `scripts/sync_tables.py`. Pour modifier une ligne, éditer le fichier CSV correspondant puis relancer `make sync`.",
+        "> Cette sélection documentaire ne remplace pas un avis médical. Ne modifiez aucun traitement sur cette base.",
         "",
-        "## Vue synthétique",
+        f"- [Études clés](../data/etudes.csv) — {len(etudes)} publications avec résultats et limites.",
+        f"- [Registres](../data/essais-cliniques.csv) — {len(essais)} études suivies, dont {linked} avec un article de résultats identifié.",
+        f"- [Pharmacologie](../data/medicaments.csv) — {len(meds)} observations avec leurs sources.",
         "",
-        f"- **Essais cliniques suivis (`data/essais-cliniques.csv`)** : {len(essais)} essais "
-        f"({', '.join(f'`{k}` : {v}' for k, v in statut_counts.most_common())})",
-        f"- **Études clés structurées (`data/etudes.csv`)** : {len(etudes)} études "
-        f"({', '.join(f'`{k}` : {v}' for k, v in sorted(preuve_counts.items()))})",
-        f"- **Audit pharmacologique (`data/medicaments.csv`)** : {len(meds)} molécules/classes",
+        "Ces ensembles se recoupent. Pour les actualiser, modifier les CSV puis lancer `make sync`.",
         "",
-        "---",
+        "## 1. Études clés",
         "",
-        "## 1. Essais cliniques suivis",
+        "Les expériences animales, les études sur d’autres maladies et les essais chez les patients répondent "
+        "à des questions différentes. Le plan de l’étude ne suffit pas à fixer la certitude d’une conclusion. "
+        "Voir les [motifs de la revue](../revue/conclusions.tsv).",
         "",
-        render_essais(essais, link_prefix="../"),
+        render_etudes(etudes),
         "",
-        "---",
+        "## 2. Registres et publications",
         "",
-        "## 2. Études clés par niveau de preuve",
+        "L’effectif et la date de fin sont ceux du registre. Un tiret signifie qu’aucun lien avec un article "
+        "de résultats n’a été établi ici. L’absence de résultats déposés au registre n’exclut pas une publication. "
+        "Les rapprochements avec les articles sont manuels. [Méthode](../synthese-clinique/07-essais-en-cours.md)",
         "",
-        render_etudes(etudes, link_prefix="../"),
+        " · ".join(f"`{k}` {v}" for k, v in statut_counts.most_common()),
         "",
-        "---",
+        render_essais(essais),
         "",
-        "## 3. Audit pharmacologique (DAO, HNMT, MRGPRX2, barrière)",
+        "## 3. Données pharmacologiques",
+        "",
+        "Une inhibition mesurée en laboratoire ne prédit pas la survenue d’une réaction. L’EC50 désigne la "
+        "concentration qui produit la moitié de l’effet maximal dans le modèle étudié. Les unités dépendent de la source.",
         "",
         render_medicaments(meds),
         "",

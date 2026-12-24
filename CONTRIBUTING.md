@@ -1,22 +1,21 @@
-# Contribuer et maintenir la base de recherche
+# Contribuer à la base de recherche
 
-## Règles éditoriales
-1. **Séparer systématiquement** ce qui est *établi* (essai humain contrôlé ou réplication solide), *inféré* (extrapolation mécanistique) et *hypothèse*.
-2. **Lien direct vers la source primaire** (PubMed, PMC, DOI ou registre ClinicalTrials/ISRCTN) plutôt que des articles de vulgarisation.
-3. **Conserver l'avertissement médical** en haut de chaque fiche de `dossier-de-recherche/` et `synthese-clinique/`.
-4. **Renseigner les données structurées** dans `data/*.csv` dès qu'un essai clinique, une étude clé ou un médicament est ajouté.
+## Corriger ou ajouter une étude
 
-## Workflow recommandé avant chaque commit
+1. Citer la publication primaire sur la ligne de l’affirmation. Distinguer les résultats mesurés, l’interprétation et les hypothèses. Préciser le groupe comparateur, les effectifs inclus et analysés, le critère et ses limites. Conserver l’avertissement médical dans chaque fiche.
+2. Pour une étude clé, compléter [les études](data/etudes.csv). La colonne historique `niveau_preuve` code la famille de dispositif. Le champ `type_etude` précise le plan réel. Les lettres ne donnent pas la certitude d’une conclusion. Séparer par des points-virgules les chemins des fiches liées.
+3. Pour un essai enregistré, compléter [les registres](data/essais-cliniques.csv). Vérifier que l’article porte bien sur le même essai. Distinguer un protocole, un communiqué et un article de résultats. Pour un médicament, préciser le modèle, la mesure, la limite et les identifiants des [sources](data/medicaments.csv). Ne pas transformer une concentration expérimentale en conseil de prise.
+4. Si un PMID ou un PMCID est nouveau, lancer `make pubmed` avec accès réseau. Lancer ensuite `make all`. Un changement de texte peut invalider une référence dans [les conclusions](revue/conclusions.tsv). Vérifier le sens de la nouvelle phrase et mettre à jour les liens vers les études et les nouveaux identifiants du [registre](revue/registre.tsv).
+5. Pour une nouvelle conclusion clinique, documenter le risque de biais et la portée de lecture dans [les fiches de revue](revue/etudes.tsv). Consigner les limites et la certitude dans les conclusions. Ne pas transférer un ancien verdict à une nouvelle phrase. Voir [la procédure de revue](revue/README.md).
+6. Relancer les contrôles et examiner les différences. Ne jamais déposer de dossiers médicaux, de journaux de symptômes personnels ou de copies intégrales d’articles.
+
 ```bash
 make all
+make test
+make couverture
+git diff --check
 ```
-Cette commande exécute successivement :
-1. `python3 scripts/extract_sources.py` — met à jour `data/sources_extraites.csv`, `data/references.bib` et `annexes/index-sources.md`.
-2. `python3 scripts/sync_tables.py` — met à jour `annexes/tableaux-donnees.md` et tous les blocs `AUTO_TABLE`.
-3. `python3 scripts/check_repo.py --strict` — vérifie les liens internes, la numérotation séquentielle et les schémas CSV.
 
-## Ajouter une nouvelle fiche
-1. Copier `templates/fiche-modele.md` dans `dossier-de-recherche/` ou `synthese-clinique/` en respectant la numérotation `NN-slug.md`.
-2. Mettre à jour le lien `Suivant :` de la fiche précédente et le compteur `partie X sur N`.
-3. Ajouter l'entrée dans `mkdocs.yml` (`nav:`) et dans `README.md`.
-4. Lancer `make all` pour vérifier que tout est cohérent.
+## Ajouter une fiche
+
+Utiliser le [modèle](templates/fiche-modele.md) et le nom `NN-slug.md`. Mettre à jour la numérotation de la série, les liens de navigation, le [sommaire](README.md) et la section `nav` de `mkdocs.yml`. Pour un téléchargement public, compléter `extra.downloads`. Vérifier le rendu avec `make docs-build` après [installation de MkDocs](OUTILLAGE.md).
