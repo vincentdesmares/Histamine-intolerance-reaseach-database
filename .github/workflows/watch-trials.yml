@@ -1,0 +1,40 @@
+name: Veille mensuelle ClinicalTrials.gov
+
+on:
+  schedule:
+    # Le 1er de chaque mois à 08h00 UTC
+    - cron: "0 8 1 * *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  watch-nct:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Interroger ClinicalTrials.gov API v2
+        run: python3 scripts/check_trials.py --markdown-diff diff-essais.md
+      - name: Ouvrir une issue si un essai a évolué
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const diff = fs.existsSync('diff-essais.md') ? fs.readFileSync('diff-essais.md', 'utf8').trim() : '';
+            if (!diff) {
+              console.log('Aucun changement détecté.');
+              return;
+            }
+            const today = new Date().toISOString().slice(0, 10);
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `[Veille essais] Mise à jour détectée sur ClinicalTrials.gov (${today})`,
+              body: diff + "\n\nPour appliquer automatiquement : `make trials-update` puis commit.",
+              labels: ["veille-essais"]
+            });

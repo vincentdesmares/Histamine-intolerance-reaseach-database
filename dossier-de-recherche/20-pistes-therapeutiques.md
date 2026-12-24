@@ -24,6 +24,6 @@ Enfin, ce que j’abandonnerais sans regret : la vitamine B6 présentée comme c
 
 ---
 
-Précédent : [Les quatre hypothèses encore debout](19-hypotheses.md)\
+Précédent : [Les six hypothèses encore debout](19-hypotheses.md)\
 Suivant : [L’expérience que je ferais](21-experience-proposee.md)\
 [Sommaire](../README.md)

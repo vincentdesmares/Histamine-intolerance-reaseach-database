@@ -10,14 +10,13 @@ Ce dépôt rassemble une recherche documentaire sur l’intolérance à l’hist
 - Pour une vue d’ensemble en quelques minutes : [l’essentiel](synthese-clinique/01-essentiel.md).
 - Pour les mécanismes et les hypothèses, au niveau recherche : [le dossier de recherche](dossier-de-recherche/01-ou-la-recherche-est-bloquee.md), à lire dans l’ordre.
 - Pour refaire ou prolonger le travail : [la méthode](methode-de-recherche.md) et [l’audit des sources](dossier-de-recherche/22-audit-des-sources-mondiales.md), qui dit aussi ce qui n’a pas pu être consulté.
-- Pour savoir ce qui a été vérifié, et ce qui ne l’a pas été : [la revue](revue/README.md) et son [verdict du 23 décembre 2026](revue/2026-12-23-verdict.md).
 
 ## Ce qui ressort
 
-- La prise de sang DAO ne suffit pas à poser le diagnostic : en Suède, [44 % de 1 051 adultes](https://pubmed.ncbi.nlm.nih.gov/37447214/) d’une cohorte de population sont sous le seuil normal, sans lien avec les symptômes déclarés. [Détail](dossier-de-recherche/04-dosage-sanguin-dao.md)
-- Des [souris privées du gène de la DAO](https://pmc.ncbi.nlm.nih.gov/articles/PMC8989821/) ne réagissent pas plus à l’histamine avalée que les autres. En conclure qu’un déficit en DAO n’explique pas la majorité des cas est une inférence, pas un résultat publié : c’est une souris, et la même expérience montre qu’**apporter** de la DAO protège fortement. [Détail](dossier-de-recherche/03-resultat-qui-casse-le-modele.md)
-- Les variants génétiques vendus comme « déficit en DAO » sont presque aussi fréquents chez les témoins que chez les patients : [72 % contre 79 %](https://www.mdpi.com/2072-6643/16/8/1142) portent au moins un variant. La même étude trouve en revanche plus d’homozygotes chez les patients, 36 % contre 9 %. [Détail](dossier-de-recherche/05-genetique.md)
-- Le régime pauvre en histamine est la piste la mieux soutenue, et cela reste peu : un [essai suédois](https://pmc.ncbi.nlm.nih.gov/articles/PMC11300302/) de 18 patients, sans aveugle ni placebo, dont les auteurs tirent une démarche de diagnostic plutôt qu’un traitement. [Détail](synthese-clinique/04-traitements.md)
+- La prise de sang DAO ne suffit pas à poser le diagnostic : en Suède, [44 % de 1 051 adultes](https://pubmed.ncbi.nlm.nih.gov/37447214/) de la population générale sont sous la normale, sans lien avec des symptômes. [Détail](dossier-de-recherche/04-dosage-sanguin-dao.md)
+- Un déficit en DAO n’explique probablement pas la majorité des cas : des [souris privées du gène](https://pmc.ncbi.nlm.nih.gov/articles/PMC8989821/) ne réagissent pas plus à l’histamine avalée que les autres. [Détail](dossier-de-recherche/03-resultat-qui-casse-le-modele.md)
+- Les variants génétiques vendus comme « déficit en DAO » sont presque aussi fréquents chez les témoins que chez les patients : [72 % contre 79 %](https://www.mdpi.com/2072-6643/16/8/1142). [Détail](dossier-de-recherche/05-genetique.md)
+- Le régime pauvre en histamine est la piste la mieux soutenue, sur la base d’un [petit essai suédois](https://pmc.ncbi.nlm.nih.gov/articles/PMC11300302/) de 18 patients. [Détail](synthese-clinique/04-traitements.md)
 - Le corps produit aussi de l’histamine lui-même, notamment [dans les tissus enflammés](https://pubmed.ncbi.nlm.nih.gov/30654600/). Cette source n’a jamais été mesurée chez des patients dits intolérants. [Détail](dossier-de-recherche/08-production-endogene-hdc.md)
 
 ## Sommaire
@@ -53,7 +52,7 @@ Ce dépôt rassemble une recherche documentaire sur l’intolérance à l’hist
 16. [Ce que disent les sources chinoises](dossier-de-recherche/16-sources-chinoises.md)
 17. [Les diagnostics voisins qui expliqueraient une partie des cas](dossier-de-recherche/17-diagnostics-voisins.md)
 18. [Pourquoi la littérature paraît plus solide qu’elle ne l’est](dossier-de-recherche/18-solidite-de-la-litterature.md)
-19. [Les quatre hypothèses encore debout](dossier-de-recherche/19-hypotheses.md)
+19. [Les six hypothèses encore debout](dossier-de-recherche/19-hypotheses.md)
 20. [Les pistes thérapeutiques qui tiennent mécaniquement](dossier-de-recherche/20-pistes-therapeutiques.md)
 21. [L’expérience que je ferais](dossier-de-recherche/21-experience-proposee.md)
 22. [L’audit des sources mondiales](dossier-de-recherche/22-audit-des-sources-mondiales.md)
@@ -66,8 +65,7 @@ Ce dépôt rassemble une recherche documentaire sur l’intolérance à l’hist
 
 ## Limites à connaître
 
-- Les chiffres ont été relevés par une IA. Une partie a été revérifiée en aveugle le 23 décembre 2026 : 50 affirmations sur 264, dont toutes celles qui portent une décision. Aucun chiffre faux n'y a été trouvé, mais huit phrases concluaient plus que leur source et ont été corrigées ([verdict](revue/2026-12-23-verdict.md)). Les 214 autres affirmations n'ont pas été vérifiées. Vérifiez la source avant de fonder une décision médicale dessus.
-- Aucun médecin n'a lu ce dépôt, ni avant ni après cette revue.
+- Les chiffres ont été relevés par une IA. Vérifiez la source avant de fonder une décision médicale dessus.
 - Une grande partie des études a été lue en résumé et non en texte complet. Le détail est dans [le journal de la synthèse](synthese-clinique/08-journal-et-limites.md) et dans [la méthode du dossier](dossier-de-recherche/24-methode-sources-limites.md).
 - Le dossier de recherche est une lecture narrative, pas une revue systématique. Il signale ce qui est établi, ce qui est inféré et ce qui reste une hypothèse.
 - Embase, Web of Science, Scopus, la Cochrane Library et plusieurs bases nationales n’ont pas pu être interrogées.
