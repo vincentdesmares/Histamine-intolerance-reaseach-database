@@ -1,4 +1,4 @@
-name: Déploiement MkDocs (GitHub Pages)
+name: Vérification du site GitHub Pages
 
 on:
   push:
@@ -21,27 +21,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Installer MkDocs Material
+      - name: Installer les dépendances du site
         run: pip install -r requirements-dev.txt
       - name: Valider les fichiers qui seront publiés
         run: make check
-      - name: Construire le site statique
-        run: mkdocs build --strict --site-dir _site
-      - uses: actions/upload-pages-artifact@v3
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        with:
-          path: _site
-
-  deploy:
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Vérifier les liens et la copie publique dans docs/
+        run: make docs-check
+      - name: Vérifier le JavaScript
+        run: node --check explorer/atlas.js

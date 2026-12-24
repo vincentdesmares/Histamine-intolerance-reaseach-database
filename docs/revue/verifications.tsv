@@ -1,0 +1,146 @@
+id	date	passe	verdict	ou
+A-87faccec	2026-12-23	A	concordant	README.md:16
+A-212907df	2026-12-23	A (qualitatif, non chiffré)	concordant	README.md:17
+A-1f56f9d8	2026-12-23	A	surinterprété	README.md:18
+A-8bcb22cd	2026-12-23	A	surinterprété	README.md:19
+A-0b97c2cb	2026-12-23	A (qualitatif, non chiffré)	concordant	README.md:20
+A-6d62d450	2026-12-23	A (qualitatif, non chiffré)	concordant	dossier-de-recherche/04-dosage-sanguin-dao.md:7
+A-b7857975	2026-12-23	A (qualitatif, non chiffré)	concordant	dossier-de-recherche/05-genetique.md:24
+A-a56224b9	2026-12-23	A (qualitatif, non chiffré)	concordant	dossier-de-recherche/06-cofacteurs.md:19
+A-64d0cb32	2026-12-23	A (qualitatif, non chiffré)	concordant	dossier-de-recherche/08-production-endogene-hdc.md:23
+A-2037c7e3	2026-12-23	A (qualitatif, non chiffré)	concordant	dossier-de-recherche/08-production-endogene-hdc.md:31
+A-3cd8827f	2026-12-23	A	concordant	dossier-de-recherche/10-hnmt.md:25
+A-66affab2	2026-12-23	A	concordant	dossier-de-recherche/11-terrains.md:13
+A-b8c2ed36	2026-12-23	A (qualitatif, non chiffré)	concordant	dossier-de-recherche/13-voie-par-voie.md:16
+A-de486668	2026-12-23	A	non soutenu	dossier-de-recherche/13-voie-par-voie.md:23
+A-c4f823af	2026-12-23	A	hors portée	dossier-de-recherche/13-voie-par-voie.md:24
+A-dcbfcdd9	2026-12-23	A	concordant	dossier-de-recherche/22-audit-des-sources-mondiales.md:48
+A-b592474d	2026-12-23	A	concordant	dossier-de-recherche/22-audit-des-sources-mondiales.md:50
+A-281d0375	2026-12-23	A (qualitatif, non chiffré)	concordant	methode-de-recherche.md:106
+A-f3664081	2026-12-23	A (qualitatif, non chiffré)	concordant	methode-de-recherche.md:148
+A-f239544b	2026-12-23	A (qualitatif, non chiffré)	concordant	methode-de-recherche.md:224
+A-3d51390b	2026-12-23	A	hors portée	methode-de-recherche.md:65
+A-cb05dc0c	2026-12-23	A	concordant	synthese-clinique/01-essentiel.md:10
+A-7803b526	2026-12-23	A (qualitatif, non chiffré)	surinterprété	synthese-clinique/01-essentiel.md:11
+A-a8e2f6a6	2026-12-23	A	concordant	synthese-clinique/01-essentiel.md:13
+A-61ee2fff	2026-12-23	A	inaccessible	synthese-clinique/01-essentiel.md:9
+A-01537819	2026-12-23	A (qualitatif, non chiffré)	concordant	synthese-clinique/02-page-pour-le-medecin.md:24
+A-84a80231	2026-12-23	A	concordant	synthese-clinique/02-page-pour-le-medecin.md:25
+A-d6d14485	2026-12-23	A	surinterprété	synthese-clinique/02-page-pour-le-medecin.md:26
+A-5392532f	2026-12-23	A (qualitatif, non chiffré)	concordant	synthese-clinique/02-page-pour-le-medecin.md:31
+A-5aeba8bb	2026-12-23	A	concordant	synthese-clinique/02-page-pour-le-medecin.md:7
+A-e12b79e2	2026-12-23	A	surinterprété	synthese-clinique/03-diagnostic.md:15
+A-5bf34d89	2026-12-23	A	concordant	synthese-clinique/03-diagnostic.md:18
+A-38fb527a	2026-12-23	A	inaccessible	synthese-clinique/03-diagnostic.md:40
+A-b2cfef6a	2026-12-23	A	surinterprété	synthese-clinique/04-traitements.md:13
+A-b771ef5c	2026-12-23	A	concordant	synthese-clinique/04-traitements.md:17
+A-c3a3da8d	2026-12-23	A	concordant	synthese-clinique/04-traitements.md:18
+A-cce92e53	2026-12-23	A	surinterprété	synthese-clinique/04-traitements.md:19
+A-7f98b4bc	2026-12-23	A	surinterprété	synthese-clinique/04-traitements.md:30
+A-8db88f4b	2026-12-23	A	surinterprété	synthese-clinique/04-traitements.md:31
+A-504cf7a3	2026-12-23	A	écart de financement	synthese-clinique/04-traitements.md:34
+A-b93160ff	2026-12-23	A	surinterprété	synthese-clinique/04-traitements.md:42
+A-ad549a9b	2026-12-23	A (qualitatif, non chiffré)	concordant	synthese-clinique/05-alimentation.md:31
+A-3336b427	2026-12-23	A	concordant	synthese-clinique/05-alimentation.md:35
+A-2da1e559	2026-12-23	A (qualitatif, non chiffré)	concordant	synthese-clinique/05-alimentation.md:37
+A-a2ceac28	2026-12-23	A	surinterprété	synthese-clinique/05-alimentation.md:7
+A-08d0c66e	2026-12-23	A	hors portée	synthese-clinique/06-travaux-par-pays.md:11
+A-daef95c6	2026-12-23	A	concordant	synthese-clinique/06-travaux-par-pays.md:15
+A-376513c7	2026-12-23	A (qualitatif, non chiffré)	concordant	synthese-clinique/06-travaux-par-pays.md:20
+A-659ffebc	2026-12-23	A	concordant	synthese-clinique/06-travaux-par-pays.md:27
+A-49663c9b	2026-12-23	A	concordant	synthese-clinique/07-essais-en-cours.md:11
+A-dcd1d120	2026-12-24	A+B	concordant	README.md:16
+A-af0cb3f7	2026-12-24	A+B	concordant	README.md:17
+A-20a0340b	2026-12-24	A+B	concordant	synthese-clinique/01-essentiel.md:14
+A-aaf5f788	2026-12-24	A+B	concordant	README.md:18
+A-8f5d4d8b	2026-12-24	A+B	concordant	README.md:19
+A-411dea33	2026-12-24	A+B	concordant	README.md:20
+A-73fc2dd4	2026-12-24	A+B	concordant	synthese-clinique/01-essentiel.md:9
+A-08eca229	2026-12-24	A+B	concordant	synthese-clinique/01-essentiel.md:13
+A-6f67b290	2026-12-24	A+B	concordant	synthese-clinique/01-essentiel.md:15
+A-d16e519d	2026-12-24	A+B	concordant	synthese-clinique/01-essentiel.md:17
+A-0a0b9dcf	2026-12-24	A+B	concordant	synthese-clinique/02-page-pour-le-medecin.md:23
+A-d3e299f6	2026-12-24	A+B	concordant	synthese-clinique/02-page-pour-le-medecin.md:36
+A-bce6e35c	2026-12-24	A+B	concordant	synthese-clinique/02-page-pour-le-medecin.md:37
+A-7fc98243	2026-12-24	A+B	concordant	synthese-clinique/02-page-pour-le-medecin.md:38
+A-ff560282	2026-12-24	A+B	concordant	synthese-clinique/02-page-pour-le-medecin.md:43
+A-65a2fa4f	2026-12-24	lecture directe des résumés PubMed	concordant	dossier-de-recherche/06-cofacteurs.md:11
+A-ba9054ff	2026-12-24	lecture directe des résumés PubMed	concordant	dossier-de-recherche/06-cofacteurs.md:13
+A-f3ee980a	2026-12-24	lecture directe des résumés PubMed	concordant	dossier-de-recherche/06-cofacteurs.md:19
+A-ec08027d	2026-12-24	lecture directe des résumés PubMed	concordant	dossier-de-recherche/06-cofacteurs.md:21
+A-87527a15	2026-12-24	B	concordant	synthese-clinique/03-diagnostic.md:17
+A-e4f4b0c1	2026-12-24	B	concordant	synthese-clinique/03-diagnostic.md:21
+A-74c5052b	2026-12-24	B	concordant	synthese-clinique/03-diagnostic.md:34
+A-4a2db073	2026-12-24	B	concordant	synthese-clinique/04-traitements.md:15
+A-ea9ef697	2026-12-24	B	concordant	dossier-de-recherche/04-dosage-sanguin-dao.md:34
+A-93edcd73	2026-12-24	B	concordant	dossier-de-recherche/21-experience-proposee.md:13
+A-7eab836f	2026-12-24	B	concordant	dossier-de-recherche/21-experience-proposee.md:14
+A-9c017967	2026-12-24	B	concordant	dossier-de-recherche/21-experience-proposee.md:15
+A-5fe0b837	2026-12-24	B	concordant	dossier-de-recherche/22-audit-des-sources-mondiales.md:17
+A-0565b6c1	2026-12-24	lecture directe	concordant	synthese-clinique/03-diagnostic.md:7
+A-0964badc	2026-12-24	lecture directe	concordant	synthese-clinique/03-diagnostic.md:11
+A-ab4e4a07	2026-12-24	lecture directe	concordant	synthese-clinique/03-diagnostic.md:15
+A-b52d5060	2026-12-24	lecture directe	concordant	synthese-clinique/03-diagnostic.md:16
+A-e2807c61	2026-12-24	lecture directe	concordant	synthese-clinique/03-diagnostic.md:18
+A-531314f5	2026-12-24	lecture directe	concordant	synthese-clinique/03-diagnostic.md:19
+A-a745015b	2026-12-24	lecture directe	concordant	synthese-clinique/03-diagnostic.md:20
+A-027eaccb	2026-12-24	lecture directe	concordant	synthese-clinique/03-diagnostic.md:23
+A-0e5f7183	2026-12-24	lecture directe	concordant	synthese-clinique/03-diagnostic.md:25
+A-f5d4b32c	2026-12-24	lecture directe	concordant	synthese-clinique/03-diagnostic.md:31
+A-aaec083d	2026-12-24	lecture directe	concordant	synthese-clinique/03-diagnostic.md:32
+A-cff3ebec	2026-12-24	lecture directe	concordant	synthese-clinique/03-diagnostic.md:33
+A-5d3e80b4	2026-12-24	lecture directe	concordant	synthese-clinique/03-diagnostic.md:35
+A-4f3b91c4	2026-12-24	lecture directe	concordant	synthese-clinique/03-diagnostic.md:36
+A-8c20afc9	2026-12-24	lecture directe	concordant	synthese-clinique/03-diagnostic.md:42
+A-9ee1bb31	2026-12-24	lecture directe	concordant	synthese-clinique/03-diagnostic.md:44
+A-93bcfa0d	2026-12-24	lecture directe	concordant	synthese-clinique/04-traitements.md:11
+A-5a39061d	2026-12-24	lecture directe	concordant	synthese-clinique/04-traitements.md:16
+A-59d4e3e2	2026-12-24	lecture directe	concordant	synthese-clinique/04-traitements.md:17
+A-5423f616	2026-12-24	lecture directe	concordant	synthese-clinique/04-traitements.md:18
+A-94924b84	2026-12-24	lecture directe	concordant	synthese-clinique/04-traitements.md:19
+A-f76983b7	2026-12-24	lecture directe	concordant	synthese-clinique/04-traitements.md:20
+A-648a2915	2026-12-24	lecture directe	concordant	synthese-clinique/04-traitements.md:21
+A-8bfc8e2f	2026-12-24	lecture directe	concordant	synthese-clinique/04-traitements.md:22
+A-296e55fb	2026-12-24	lecture directe	concordant	synthese-clinique/04-traitements.md:26
+A-9257b022	2026-12-24	lecture directe	concordant	synthese-clinique/04-traitements.md:57
+A-42a6dbd9	2026-12-24	lecture directe	concordant	synthese-clinique/04-traitements.md:58
+A-2b93539c	2026-12-24	lecture directe	concordant	synthese-clinique/04-traitements.md:59
+A-0b149de8	2026-12-24	lecture directe	concordant	synthese-clinique/04-traitements.md:63
+A-4b429498	2026-12-24	lecture directe	concordant	synthese-clinique/05-alimentation.md:7
+A-007d05e5	2026-12-24	lecture directe	concordant	synthese-clinique/05-alimentation.md:9
+A-5792b13b	2026-12-24	lecture directe	concordant	synthese-clinique/05-alimentation.md:27
+A-542c0401	2026-12-24	lecture directe	concordant	synthese-clinique/05-alimentation.md:29
+A-af5d7156	2026-12-24	lecture directe	concordant	synthese-clinique/05-alimentation.md:33
+A-9f8c98e4	2026-12-24	lecture directe	concordant	synthese-clinique/05-alimentation.md:35
+A-52291335	2026-12-24	lecture directe	concordant	synthese-clinique/05-alimentation.md:37
+A-4684baec	2026-12-24	lecture directe	concordant	synthese-clinique/05-alimentation.md:41
+A-ac34d633	2026-12-24	lecture directe	concordant	synthese-clinique/05-alimentation.md:42
+A-c1f727fe	2026-12-24	lecture directe	concordant	synthese-clinique/05-alimentation.md:43
+A-046a5be5	2026-12-24	lecture directe	concordant	synthese-clinique/05-alimentation.md:44
+A-a411ad52	2026-12-24	lecture directe	concordant	synthese-clinique/05-alimentation.md:46
+A-4c307078	2026-12-24	lecture directe	concordant	synthese-clinique/05-alimentation.md:48
+A-7662398c	2026-12-24	lecture directe	concordant	synthese-clinique/05-alimentation.md:50
+A-6620f398	2026-12-24	A+B	concordant	README.md:16
+A-7e6c7689	2026-12-24	A+B	concordant	synthese-clinique/01-essentiel.md:14
+A-2f2625d6	2026-12-24	B	concordant	dossier-de-recherche/01-ou-la-recherche-est-bloquee.md:10
+A-ed844cbd	2026-12-24	B	concordant	dossier-de-recherche/04-dosage-sanguin-dao.md:20
+A-2428bb98	2026-12-24	A+B	concordant	synthese-clinique/01-essentiel.md:17
+A-7a613bb1	2026-12-24	A+B	concordant	synthese-clinique/04-traitements.md:36
+A-6bee43c5	2026-12-24	A+B	concordant	synthese-clinique/04-traitements.md:37
+A-0022f93b	2026-12-24	A+B	concordant	synthese-clinique/04-traitements.md:38
+A-073eccdc	2026-12-24	A+B	concordant	synthese-clinique/04-traitements.md:39
+A-44f28154	2026-12-24	A+B	concordant	synthese-clinique/04-traitements.md:45
+A-39288ba0	2026-12-24	A+B	concordant	synthese-clinique/04-traitements.md:46
+A-af629655	2026-12-24	A+B	concordant	synthese-clinique/04-traitements.md:47
+A-cf607619	2026-12-24	A+B	concordant	synthese-clinique/04-traitements.md:48
+A-a5f0d558	2026-12-24	A+B	concordant	synthese-clinique/04-traitements.md:49
+A-80b1d81b	2026-12-24	lecture directe	concordant	synthese-clinique/04-traitements.md:53
+A-70b69782	2026-12-24	B	concordant	synthese-clinique/07-essais-en-cours.md:32
+A-2afd265f	2026-12-24	B	concordant	dossier-de-recherche/22-audit-des-sources-mondiales.md:72
+A-f4497f09	2026-12-24	B	concordant	synthese-clinique/07-essais-en-cours.md:34
+A-c1fa538c	2026-12-24	B	concordant	dossier-de-recherche/18-solidite-de-la-litterature.md:21
+A-2a0c3b00	2026-12-24	lecture directe	concordant	dossier-de-recherche/18-solidite-de-la-litterature.md:23
+A-a6deb888	2026-12-24	lecture directe	concordant	dossier-de-recherche/18-solidite-de-la-litterature.md:41
+A-d638c299	2026-12-24	lecture directe	concordant	dossier-de-recherche/18-solidite-de-la-litterature.md:43
+A-fb8536db	2026-12-24	lecture directe	concordant	dossier-de-recherche/19-hypotheses.md:61
+A-10835a87	2026-12-24	lecture directe	concordant	dossier-de-recherche/18-solidite-de-la-litterature.md:37

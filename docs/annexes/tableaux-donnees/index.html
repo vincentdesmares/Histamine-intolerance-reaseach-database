@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Études, registres et données pharmacologiques · Atlas Histamine</title>
+  <meta name="description" content="Études clés, suivi des essais enregistrés et données sur les médicaments, avec les fichiers CSV à télécharger.">
+  <meta name="theme-color" content="#faf9f3">
+  <meta property="og:image" content="https://vincentdesmares.github.io/Histamine-intolerance-reaseach-database/tomate.webp">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Études, registres et données pharmacologiques · Atlas Histamine">
+<link rel="canonical" href="https://vincentdesmares.github.io/Histamine-intolerance-reaseach-database/annexes/tableaux-donnees/">
+  <link rel="icon" type="image/svg+xml" href="../../atlas.svg">
+  <link rel="preload" href="../../fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../atlas.css">
+  <script src="../../atlas.js" defer></script>
+</head>
+<body>
+
+
+<svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.5"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 5.5h18M3 12h18M3 18.5h18"/></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M5 21V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v17l-7-4.9z"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M6 18 19 5M6 5h13v13"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 4v15c3 0 7 0 10 2 3-2 7-2 10-2V4c-3 0-7 0-10 2v15"/></symbol>
+  <symbol id="i-trial" viewBox="0 0 24 24"><path d="M8 3h8m-6 0v7l-6 9q-.8 2 2 2h12q2.8 0 2-2l-6-9V3M7 15h10"/></symbol>
+  <symbol id="i-article" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7l-5-5v5h5M9 12h6m-6 4h6"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v.4"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.1.8-.25.8-.56v-2.15c-3.26.7-3.95-1.37-3.95-1.37-.52-1.35-1.3-1.7-1.3-1.7-1.06-.72.08-.7.08-.7 1.18.08 1.8 1.2 1.8 1.2 1.04 1.81 2.74 1.3 3.42.99.1-.77.41-1.3.74-1.59-2.6-.3-5.34-1.31-5.34-5.79 0-1.28.46-2.32 1.2-3.14-.12-.3-.52-1.5.11-3.11 0 0 .99-.32 3.22 1.18a11.1 11.1 0 0 1 5.87 0c2.23-1.5 3.21-1.18 3.21-1.18.64 1.61.24 2.81.12 3.11.74.82 1.19 1.86 1.19 3.14 0 4.49-2.74 5.48-5.35 5.77.42.37.79 1.08.79 2.18v3.16c0 .31.22.67.81.55A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+</svg>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="../../"><img alt="" src="../../atlas.svg" width="39" height="39">Atlas Histamine</a>
+    <nav id="nav" aria-label="Navigation principale">
+      <a href="../../" data-nav="explorer">Explorer</a>
+      <a href="../../#etudes" data-nav="etudes">Études</a>
+      <a href="../../#essais" data-nav="essais">Essais cliniques</a>
+      <a href="../../#conclusions" data-nav="conclusions">Conclusions</a>
+    </nav>
+    <div class="tools">
+<a href="../../#recherche" aria-label="Rechercher"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></a>
+      <a href="../../#favoris" data-nav="favoris" aria-label="Mes favoris" class="saved"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg><span>Favoris</span><small hidden id="amount"></small></a>
+      <a href="https://github.com/vincentdesmares/Histamine-intolerance-reaseach-database" class="github" aria-label="Dépôt GitHub" title="Dépôt GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
+      <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="contenu" tabindex="-1">
+
+  <div class="wrap reading">
+    <div class="path">
+      <a href="../../">Explorer</a><span> / </span><a href="../../#fiches">Données</a>
+      <button class="save" data-save="annexes/tableaux-donnees.md" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg><span>Ajouter aux favoris</span></button>
+    </div>
+    <div class="columns">
+      <aside>
+
+
+        <details open><summary>Sur cette page</summary>
+<a href="#1-etudes-cles">1. Études clés</a><a href="#2-registres-et-publications">2. Registres et publications</a><a href="#3-donnees-pharmacologiques">3. Données pharmacologiques</a>
+        </details>
+
+        <a class="back" href="../../#fiches">← Toutes les fiches</a>
+      </aside>
+      <article class="prose"><h1 id="etudes-registres-et-donnees-pharmacologiques">Études, registres et données pharmacologiques<a class="headerlink" href="#etudes-registres-et-donnees-pharmacologiques" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p>Cette sélection documentaire ne remplace pas un avis médical. Ne modifiez aucun traitement sur cette base.</p>
+</blockquote>
+<ul>
+<li><a href="../../data/etudes.csv">Études clés</a> — 27 publications avec résultats et limites.</li>
+<li><a href="../../data/essais-cliniques.csv">Registres</a> — 18 études suivies, dont 7 avec un article de résultats. Le tableau distingue aussi 1 prépublication.</li>
+<li><a href="../../data/medicaments.csv">Pharmacologie</a> — 15 observations avec leurs sources.</li>
+</ul>
+<p>Ces ensembles se recoupent. Pour les actualiser, modifier les CSV puis lancer <code>make sync</code>.</p>
+<h2 id="1-etudes-cles">1. Études clés<a class="headerlink" href="#1-etudes-cles" title="Permanent link">&para;</a></h2>
+<p>Les expériences animales, les études sur d’autres maladies et les essais chez les patients répondent à des questions différentes. Le plan de l’étude ne suffit pas à fixer la certitude d’une conclusion. Voir les <a href="../../revue/conclusions.tsv">motifs de la revue</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Publication</th>
+<th>Population</th>
+<th>Plan et effectif</th>
+<th>Résultat clé</th>
+<th>Limites</th>
+<th>Fiches</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pellesi (2026), <a href="https://pubmed.ncbi.nlm.nih.gov/42627518/">PMID:42627518</a></td>
+<td>Mastocytes humains</td>
+<td>Réanalyse d’atlas cellulaires, Plusieurs jeux de données</td>
+<td>MRGPRX2 exprimé et NK1R pratiquement indétectable dans les mastocytes conjonctifs étudiés.</td>
+<td>Expression et réponse à un traitement sont deux questions distinctes.</td>
+<td><a href="../../dossier-de-recherche/09-degranulation-sans-ige/">09-degranulation-sans-ige</a></td>
+</tr>
+<tr>
+<td>Ferrer-Garcia (2026), <a href="https://pubmed.ncbi.nlm.nih.gov/41437955/">PMID:41437955</a></td>
+<td>Insomnie et variants AOC1</td>
+<td>Essai randomisé en double aveugle, 101 sur 108</td>
+<td>Pas de différence significative sur la proportion de participants gagnant au moins un point d’ISI à J28.</td>
+<td>Analyse selon le protocole. Population indirecte.</td>
+<td><a href="../../synthese-clinique/04-traitements/">04-traitements</a>, <a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a>, <a href="../../dossier-de-recherche/18-solidite-de-la-litterature/">18-solidite-de-la-litterature</a></td>
+</tr>
+<tr>
+<td>Decraecker (2025), <a href="https://pubmed.ncbi.nlm.nih.gov/39988359/">PMID:39988359</a></td>
+<td>Intestin irritable et témoins</td>
+<td>Tissus humains ex vivo, Selon expérience</td>
+<td>Dégranulation accrue dans les biopsies de patients malgré des fréquences cellulaires comparables.</td>
+<td>Pas de démonstration clinique d’intolérance alimentaire.</td>
+<td><a href="../../dossier-de-recherche/09-degranulation-sans-ige/">09-degranulation-sans-ige</a>, <a href="../../dossier-de-recherche/19-hypotheses/">19-hypotheses</a></td>
+</tr>
+<tr>
+<td>Aguilar-Rodea (2025), <a href="https://pubmed.ncbi.nlm.nih.gov/41007841/">PMID:41007841</a></td>
+<td>Volontaires dont familles</td>
+<td>Étude transversale, 112</td>
+<td>78,57 % avec au moins un allèle à risque. Symptômes variables à génotype identique.</td>
+<td>Questionnaire, participants apparentés et sélection de volontaires.</td>
+<td><a href="../../dossier-de-recherche/05-genetique/">05-genetique</a></td>
+</tr>
+<tr>
+<td>Fortes Marin (2025), <a href="https://pubmed.ncbi.nlm.nih.gov/40004469/">PMID:40004469</a></td>
+<td>Nouveau-nés en bonne santé</td>
+<td>Cohorte observationnelle, 200</td>
+<td>132 porteurs d’au moins un variant.</td>
+<td>Aucune mesure de déficit fonctionnel ou de symptômes futurs.</td>
+<td><a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a>, <a href="../../dossier-de-recherche/05-genetique/">05-genetique</a>, <a href="../../dossier-de-recherche/18-solidite-de-la-litterature/">18-solidite-de-la-litterature</a></td>
+</tr>
+<tr>
+<td>Keskinel (2025), <a href="https://pubmed.ncbi.nlm.nih.gov/41211484/">PMID:41211484</a></td>
+<td>Femmes avec palpitations et autres symptômes</td>
+<td>Série de cas, 5</td>
+<td>Amélioration rapportée sous régime et DAO.</td>
+<td>Pas de score standardisé ni de groupe témoin. Discordance de seuil au cas 2.</td>
+<td><a href="../../synthese-clinique/04-traitements/">04-traitements</a>, <a href="../../dossier-de-recherche/22-audit-des-sources-mondiales/">22-audit-des-sources-mondiales</a></td>
+</tr>
+<tr>
+<td>Duelo (2024), <a href="https://pubmed.ncbi.nlm.nih.gov/38674832/">PMID:38674832</a></td>
+<td>Patients symptomatiques et témoins</td>
+<td>Étude pilote cas-témoins, 100 + 100</td>
+<td>Au moins un variant chez 79 % des patients et 72 % des témoins. Signal d’homozygotie à vérifier.</td>
+<td>Groupes différents. Les tableaux 3 et 4 suggèrent un double comptage.</td>
+<td><a href="../../synthese-clinique/03-diagnostic/">03-diagnostic</a>, <a href="../../dossier-de-recherche/05-genetique/">05-genetique</a></td>
+</tr>
+<tr>
+<td>Rentzos (2024), <a href="https://pubmed.ncbi.nlm.nih.gov/38769188/">PMID:38769188</a></td>
+<td>Patients suivis en allergologie</td>
+<td>Essai croisé randomisé, 18 sur 20</td>
+<td>Scores digestifs et cutanés moindres sous régime pauvre en histamine. Pas de différence significative de DAO.</td>
+<td>Deux retraits. Régimes connus, sans intervalle entre les périodes.</td>
+<td><a href="../../synthese-clinique/01-essentiel/">01-essentiel</a>, <a href="../../synthese-clinique/04-traitements/">04-traitements</a>, <a href="../../synthese-clinique/03-diagnostic/">03-diagnostic</a></td>
+</tr>
+<tr>
+<td>Decraecker (2024), <a href="https://pubmed.ncbi.nlm.nih.gov/38191268/">PMID:38191268</a></td>
+<td>Intestin irritable sans constipation</td>
+<td>Essai randomisé en double aveugle, 202 randomisés</td>
+<td>Réponse composite chez 12/92 sous ébastine et 4/87 sous placebo (p = 0,047).</td>
+<td>Dénominateurs variables. Écarts entre registre et article. Autre indication.</td>
+<td><a href="../../dossier-de-recherche/22-audit-des-sources-mondiales/">22-audit-des-sources-mondiales</a></td>
+</tr>
+<tr>
+<td>van Odijk (2023), <a href="https://pubmed.ncbi.nlm.nih.gov/37447214/">PMID:37447214</a></td>
+<td>Adultes de la West Sweden Asthma Study</td>
+<td>Enquête transversale en population, 1 051</td>
+<td>44 % sous 10 U/mL. Médiane comparable selon la présence globale de symptômes, mais signal respiratoire sous 3 U/mL.</td>
+<td>Symptômes déclarés. Dénominateur de certaines analyses alimentaires incertain.</td>
+<td><a href="../../synthese-clinique/01-essentiel/">01-essentiel</a>, <a href="../../synthese-clinique/03-diagnostic/">03-diagnostic</a>, <a href="../../dossier-de-recherche/04-dosage-sanguin-dao/">04-dosage-sanguin-dao</a></td>
+</tr>
+<tr>
+<td>Bent (2023), <a href="https://pubmed.ncbi.nlm.nih.gov/37648152/">PMID:37648152</a></td>
+<td>Patients suspects</td>
+<td>Provocation contre placebo en simple aveugle, 59</td>
+<td>37 réactions sous placebo. Quatre cas plausibles et cinq possibles.</td>
+<td>Ordre non précisé dans le résumé. Le hasard reste possible.</td>
+<td><a href="../../synthese-clinique/01-essentiel/">01-essentiel</a>, <a href="../../synthese-clinique/03-diagnostic/">03-diagnostic</a>, <a href="../../dossier-de-recherche/21-experience-proposee/">21-experience-proposee</a></td>
+</tr>
+<tr>
+<td>Arih (2023), <a href="https://pubmed.ncbi.nlm.nih.gov/37836530/">PMID:37836530</a></td>
+<td>Symptomatiques classés cliniquement et témoins</td>
+<td>Série diagnostique rétrospective, 41 + 208 + 50</td>
+<td>92 % face aux témoins sains, 61 % face aux autres patients. Sensibilité de 71 %.</td>
+<td>Définition clinique incluant la réponse au traitement.</td>
+<td><a href="../../synthese-clinique/03-diagnostic/">03-diagnostic</a>, <a href="../../dossier-de-recherche/04-dosage-sanguin-dao/">04-dosage-sanguin-dao</a></td>
+</tr>
+<tr>
+<td>Okutan (2023), <a href="https://pubmed.ncbi.nlm.nih.gov/37892588/">PMID:37892588</a></td>
+<td>Femmes avec fibromyalgie</td>
+<td>Essai randomisé en double aveugle, 100 randomisées</td>
+<td>Amélioration dans les deux groupes sans différence significative entre eux.</td>
+<td>Nombreuses comparaisons, traitement habituel maintenu et effectifs finaux incomplets.</td>
+<td><a href="../../synthese-clinique/04-traitements/">04-traitements</a>, <a href="../../dossier-de-recherche/18-solidite-de-la-litterature/">18-solidite-de-la-litterature</a></td>
+</tr>
+<tr>
+<td>Karer (2022), <a href="https://pubmed.ncbi.nlm.nih.gov/35303133/">PMID:35303133</a></td>
+<td>Souris sans DAO et témoins</td>
+<td>Modèle animal, Selon expérience</td>
+<td>Pas de différence significative de baisse de température après histamine orale.</td>
+<td>Exposition aiguë. L’expérience d’apport de DAO utilise une injection.</td>
+<td><a href="../../dossier-de-recherche/01-ou-la-recherche-est-bloquee/">01-ou-la-recherche-est-bloquee</a>, <a href="../../dossier-de-recherche/03-resultat-qui-casse-le-modele/">03-resultat-qui-casse-le-modele</a></td>
+</tr>
+<tr>
+<td>Sánchez-Pérez (2022), <a href="https://pubmed.ncbi.nlm.nih.gov/36313101/">PMID:36313101</a></td>
+<td>Femmes symptomatiques et témoins</td>
+<td>Étude pilote cas-témoins, 32 + 55</td>
+<td>Concentration moyenne plus basse chez les patientes.</td>
+<td>Âge et sexe différents. Valeur discordante entre résultats et discussion.</td>
+<td><a href="../../synthese-clinique/03-diagnostic/">03-diagnostic</a>, <a href="../../dossier-de-recherche/04-dosage-sanguin-dao/">04-dosage-sanguin-dao</a></td>
+</tr>
+<tr>
+<td>Chollet (2022), <a href="https://pubmed.ncbi.nlm.nih.gov/34174297/">PMID:34174297</a></td>
+<td>Biobanque et consultation spécialisée</td>
+<td>Étude observationnelle, Non précisé dans le résumé</td>
+<td>Trait dans 7,5 % des échantillons aléatoires. Pas de différence de symptômes détectée entre porteurs et témoins.</td>
+<td>Populations distinctes. Pas de validation comme test alimentaire.</td>
+<td><a href="../../dossier-de-recherche/11-terrains/">11-terrains</a></td>
+</tr>
+<tr>
+<td>Sánchez-Pérez (2022), <a href="https://pubmed.ncbi.nlm.nih.gov/36337620/">PMID:36337620</a></td>
+<td>Femmes avec symptômes attribués à l’histamine</td>
+<td>Série prospective, 5</td>
+<td>Amélioration rapportée chez les cinq femmes sur neuf mois de suivi.</td>
+<td>Régime et DAO simultanés. Pas de comparaison clinique.</td>
+<td><a href="../../synthese-clinique/04-traitements/">04-traitements</a></td>
+</tr>
+<tr>
+<td>Sánchez-Pérez (2021), <a href="https://pubmed.ncbi.nlm.nih.gov/33919293/">PMID:33919293</a></td>
+<td>Listes d’éviction</td>
+<td>Revue critique de régimes, 10 publications</td>
+<td>Les auteurs attribuent à la teneur en histamine l’exclusion de 32 % des catégories d’aliments écartées.</td>
+<td>Composition alimentaire et tolérance individuelle diffèrent.</td>
+<td><a href="../../synthese-clinique/01-essentiel/">01-essentiel</a>, <a href="../../synthese-clinique/05-alimentation/">05-alimentation</a></td>
+</tr>
+<tr>
+<td>Reese (2021), <a href="https://pubmed.ncbi.nlm.nih.gov/34651098/">PMID:34651098</a></td>
+<td>Suspicion de réaction à l’histamine ingérée</td>
+<td>Recommandation de sociétés savantes, Sans objet</td>
+<td>Recherche des autres causes, puis adaptation alimentaire limitée et individualisée.</td>
+<td>Document de consensus. Vérifier les mises à jour.</td>
+<td><a href="../../synthese-clinique/01-essentiel/">01-essentiel</a>, <a href="../../synthese-clinique/02-page-pour-le-medecin/">02-page-pour-le-medecin</a>, <a href="../../dossier-de-recherche/17-diagnostics-voisins/">17-diagnostics-voisins</a>, <a href="../../synthese-clinique/05-alimentation/">05-alimentation</a></td>
+</tr>
+<tr>
+<td>Robey (2020), <a href="https://pubmed.ncbi.nlm.nih.gov/32553831/">PMID:32553831</a></td>
+<td>Cohorte britannique non sélectionnée</td>
+<td>Cohorte de naissance, 432 échantillons</td>
+<td>Duplication chez 5 % des échantillons.</td>
+<td>Fréquence du trait, sans attribution de symptômes alimentaires.</td>
+<td><a href="../../dossier-de-recherche/11-terrains/">11-terrains</a></td>
+</tr>
+<tr>
+<td>Schnedl (2019), <a href="https://pubmed.ncbi.nlm.nih.gov/31807350/">PMID:31807350</a></td>
+<td>Patients symptomatiques</td>
+<td>Étude ouverte avant-après, 28 sur 30</td>
+<td>Score moyen de 19,6 à 6,6 en 4 semaines, puis 12,5 après arrêt. Pas de variation significative de DAO sérique sous traitement.</td>
+<td>Pas de placebo. Symptômes en critère secondaire. Deux exclusions.</td>
+<td><a href="../../synthese-clinique/04-traitements/">04-traitements</a>, <a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a>, <a href="../../dossier-de-recherche/18-solidite-de-la-litterature/">18-solidite-de-la-litterature</a></td>
+</tr>
+<tr>
+<td>Izquierdo-Casas (2019), <a href="https://pubmed.ncbi.nlm.nih.gov/29475774/">PMID:29475774</a></td>
+<td>Migraine épisodique et DAO basse</td>
+<td>Essai randomisé en double aveugle, 100 randomisés</td>
+<td>Baisse dans les deux bras sans différence significative entre groupes selon les auteurs.</td>
+<td>Nombre analysé absent du résumé. Enregistrement postérieur à la fin de l’essai.</td>
+<td><a href="../../synthese-clinique/04-traitements/">04-traitements</a></td>
+</tr>
+<tr>
+<td>Yacoub (2018), <a href="https://pubmed.ncbi.nlm.nih.gov/29698966/">PMID:29698966</a></td>
+<td>Urticaire chronique spontanée</td>
+<td>Essai croisé randomisé en double aveugle, 20 sur 22</td>
+<td>Pas de différence significative entre traitements dans l’ensemble du groupe.</td>
+<td>Signal dans un sous-groupe de cinq personnes. Prise d’antihistaminiques variable.</td>
+<td><a href="../../synthese-clinique/04-traitements/">04-traitements</a></td>
+</tr>
+<tr>
+<td>Manzotti (2016), <a href="https://pubmed.ncbi.nlm.nih.gov/26574488/">PMID:26574488</a></td>
+<td>Patients symptomatiques en allergologie</td>
+<td>Série rétrospective, 14</td>
+<td>13 sur 14 rapportent un bénéfice.</td>
+<td>Pas de témoin pour le traitement. Régime et durée de prise variables.</td>
+<td><a href="../../synthese-clinique/04-traitements/">04-traitements</a></td>
+</tr>
+<tr>
+<td>McNeil (2015), <a href="https://pubmed.ncbi.nlm.nih.gov/25517090/">PMID:25517090</a></td>
+<td>Mastocytes et souris</td>
+<td>Modèle animal et cellulaire, Plusieurs expériences</td>
+<td>Rôle du récepteur murin Mrgprb2 dans la réponse à des sécrétagogues basiques.</td>
+<td>Pharmacologie murine et humaine différentes.</td>
+<td><a href="../../dossier-de-recherche/09-degranulation-sans-ige/">09-degranulation-sans-ige</a></td>
+</tr>
+<tr>
+<td>Komericki (2011), <a href="https://pubmed.ncbi.nlm.nih.gov/21165702/">PMID:21165702</a></td>
+<td>Patients réactifs en ouvert</td>
+<td>Essai croisé randomisé en double aveugle, 39</td>
+<td>Reproductibilité individuelle médiocre. Score total inférieur sous DAO (p = 0,014).</td>
+<td>Sélection préalable et bénéfice durable inconnu.</td>
+<td><a href="../../synthese-clinique/04-traitements/">04-traitements</a>, <a href="../../dossier-de-recherche/21-experience-proposee/">21-experience-proposee</a>, <a href="../../synthese-clinique/03-diagnostic/">03-diagnostic</a></td>
+</tr>
+<tr>
+<td>Wöhrl (2004), <a href="https://pubmed.ncbi.nlm.nih.gov/15603203/">PMID:15603203</a></td>
+<td>Volontaires saines</td>
+<td>Essai croisé randomisé en double aveugle, 10</td>
+<td>Cinq réactions sous histamine et aucune sous placebo. Quatre réactions tardives.</td>
+<td>Très petit effectif. Suivi sanguin plus court que le suivi clinique.</td>
+<td><a href="../../synthese-clinique/03-diagnostic/">03-diagnostic</a>, <a href="../../dossier-de-recherche/21-experience-proposee/">21-experience-proposee</a>, <a href="../../dossier-de-recherche/22-audit-des-sources-mondiales/">22-audit-des-sources-mondiales</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-registres-et-publications">2. Registres et publications<a class="headerlink" href="#2-registres-et-publications" title="Permanent link">&para;</a></h2>
+<p>L’effectif et la date de fin sont ceux du registre. Pour ISRCTN, « Article lié » signale un renvoi bibliographique. Un tiret signifie qu’aucun rapport de résultats n’a été identifié ici. L’absence de résultats déposés au registre n’exclut pas une publication. Les rapprochements avec les articles sont manuels. <a href="../../synthese-clinique/07-essais-en-cours/">Méthode</a></p>
+<p><code>COMPLETED</code> 13 · <code>RECRUITING</code> 3 · <code>NOT_YET_RECRUITING</code> 1 · <code>UNKNOWN</code> 1</p>
+<table>
+<thead>
+<tr>
+<th>Registre</th>
+<th>Étude</th>
+<th>Statut</th>
+<th style="text-align: right;">Effectif</th>
+<th>Fin de l’étude</th>
+<th>Résultats au registre</th>
+<th>Publication</th>
+<th>Vérifié le</th>
+<th>Fiches</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.isrctn.com/pdf/ISRCTN64888465">ISRCTN64888465</a></td>
+<td>Régime pauvre en histamine et DAO (animale ou végétale) (Espagne)</td>
+<td><code>RECRUITING</code></td>
+<td style="text-align: right;">300 prévus</td>
+<td>2027-06-07 (prévue)</td>
+<td>Non</td>
+<td>—</td>
+<td>2026-12-24</td>
+<td><a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a>, <a href="../../dossier-de-recherche/18-solidite-de-la-litterature/">18-solidite-de-la-litterature</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT07934953">NCT07934953</a></td>
+<td>DAO avant provocation orale à l’histamine (essai croisé) (Espagne)</td>
+<td><code>RECRUITING</code></td>
+<td style="text-align: right;">60 prévus</td>
+<td>2027-06 (prévue)</td>
+<td>Non</td>
+<td>—</td>
+<td>2026-12-24</td>
+<td><a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a>, <a href="../../dossier-de-recherche/18-solidite-de-la-litterature/">18-solidite-de-la-litterature</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT07835776">NCT07835776</a></td>
+<td>DAO orale et symptômes digestifs (États-Unis)</td>
+<td><code>NOT_YET_RECRUITING</code></td>
+<td style="text-align: right;">550 prévus</td>
+<td>2027-10-08 (prévue)</td>
+<td>Non</td>
+<td>—</td>
+<td>2026-12-24</td>
+<td><a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT07765979">NCT07765979</a></td>
+<td>Régime méditerranéen ou pauvre en histamine (urticaire chez l’adolescent) (Turquie)</td>
+<td><code>RECRUITING</code></td>
+<td style="text-align: right;">63 prévus</td>
+<td>2027-01-15 (prévue)</td>
+<td>Non</td>
+<td>—</td>
+<td>2026-12-24</td>
+<td><a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT07397962">NCT07397962</a></td>
+<td>Probiotiques et intolérance à l’histamine (Hohenheim) (Allemagne)</td>
+<td><code>COMPLETED</code></td>
+<td style="text-align: right;">54 inclus</td>
+<td>2025-07-25</td>
+<td>Non</td>
+<td>—</td>
+<td>2026-12-24</td>
+<td><a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a>, <a href="../../dossier-de-recherche/07-bacteries/">07-bacteries</a>, <a href="../../synthese-clinique/04-traitements/">04-traitements</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT06139744">NCT06139744</a></td>
+<td>DAO orale dans le syndrome de l’intestin irritable (Nankin) (Chine)</td>
+<td><code>UNKNOWN</code></td>
+<td style="text-align: right;">150 prévus</td>
+<td>2024-11 (prévue)</td>
+<td>Non</td>
+<td>—</td>
+<td>2026-12-24</td>
+<td><a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT02418221">NCT02418221</a></td>
+<td>DAO avant provocation par des amines biogènes (Autriche)</td>
+<td><code>COMPLETED</code></td>
+<td style="text-align: right;">72 inclus</td>
+<td>2015-04</td>
+<td>Non</td>
+<td>—</td>
+<td>2026-12-24</td>
+<td><a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a>, <a href="../../dossier-de-recherche/18-solidite-de-la-litterature/">18-solidite-de-la-litterature</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT03298568">NCT03298568</a></td>
+<td>DAOsin et activité de la DAO sérique (Autriche)</td>
+<td><code>COMPLETED</code></td>
+<td style="text-align: right;">30 inclus</td>
+<td>2018-04-16</td>
+<td>Non</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/31807350/">Article</a></td>
+<td>2026-12-24</td>
+<td><a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a>, <a href="../../dossier-de-recherche/18-solidite-de-la-litterature/">18-solidite-de-la-litterature</a>, <a href="../../synthese-clinique/04-traitements/">04-traitements</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT06873516">NCT06873516</a></td>
+<td>EVO756 et urticaire chronique spontanée (États-Unis / Canada / Japon)</td>
+<td><code>COMPLETED</code></td>
+<td style="text-align: right;">182 inclus</td>
+<td>2026-06-05</td>
+<td>Non</td>
+<td>—</td>
+<td>2026-12-24</td>
+<td><a href="../../dossier-de-recherche/09-degranulation-sans-ige/">09-degranulation-sans-ige</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT06603220">NCT06603220</a></td>
+<td>EVO756 et urticaire chronique inductible (États-Unis)</td>
+<td><code>COMPLETED</code></td>
+<td style="text-align: right;">30 inclus</td>
+<td>2025-05-08</td>
+<td>Oui</td>
+<td>—</td>
+<td>2026-12-24</td>
+<td><a href="../../dossier-de-recherche/09-degranulation-sans-ige/">09-degranulation-sans-ige</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT07006558">NCT07006558</a></td>
+<td>Cinétique de doses croissantes de DAO (Espagne)</td>
+<td><code>COMPLETED</code></td>
+<td style="text-align: right;">15 inclus</td>
+<td>2024-08-05</td>
+<td>Non</td>
+<td>—</td>
+<td>2026-12-24</td>
+<td><a href="../../dossier-de-recherche/18-solidite-de-la-litterature/">18-solidite-de-la-litterature</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT07027943">NCT07027943</a></td>
+<td>DAO orale et symptômes d’insomnie (Espagne)</td>
+<td><code>COMPLETED</code></td>
+<td style="text-align: right;">108 inclus</td>
+<td>2024-12-18</td>
+<td>Non</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/41437955/">Article</a></td>
+<td>2026-12-24</td>
+<td><a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a>, <a href="../../dossier-de-recherche/18-solidite-de-la-litterature/">18-solidite-de-la-litterature</a>, <a href="../../synthese-clinique/04-traitements/">04-traitements</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT06710366">NCT06710366</a></td>
+<td>Variants du gène AOC1 chez des nouveau-nés (Espagne)</td>
+<td><code>COMPLETED</code></td>
+<td style="text-align: right;">200 inclus</td>
+<td>2024-06-26</td>
+<td>Non</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/40004469/">Article</a></td>
+<td>2026-12-24</td>
+<td><a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a>, <a href="../../dossier-de-recherche/18-solidite-de-la-litterature/">18-solidite-de-la-litterature</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT01908465">NCT01908465</a></td>
+<td>Ébastine dans le syndrome de l’intestin irritable (Belgique / Pays-Bas)</td>
+<td><code>COMPLETED</code></td>
+<td style="text-align: right;">200 inclus</td>
+<td>2022-11-02</td>
+<td>Non</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/38191268/">Article</a></td>
+<td>2026-12-24</td>
+<td><a href="../../dossier-de-recherche/22-audit-des-sources-mondiales/">22-audit-des-sources-mondiales</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT02293343">NCT02293343</a></td>
+<td>Variations de l’histamine et de la DAO au cours de la journée (Allemagne)</td>
+<td><code>COMPLETED</code></td>
+<td style="text-align: right;">65 inclus</td>
+<td>2017-05</td>
+<td>Non</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/29154390/">Article</a></td>
+<td>2026-12-24</td>
+<td><a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a>, <a href="../../synthese-clinique/03-diagnostic/">03-diagnostic</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT05676346">NCT05676346</a></td>
+<td>Variants du gène AOC1 et symptômes du bas appareil urinaire (Espagne)</td>
+<td><code>COMPLETED</code></td>
+<td style="text-align: right;">100 inclus</td>
+<td>2023-01-24</td>
+<td>Non</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/37959335/">Article</a></td>
+<td>2026-12-24</td>
+<td><a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT06715163">NCT06715163</a></td>
+<td>Tolérance de la DAO à dose unique chez des volontaires sains (Espagne)</td>
+<td><code>COMPLETED</code></td>
+<td style="text-align: right;">43 inclus</td>
+<td>2024-07-29</td>
+<td>Non</td>
+<td><a href="https://www.medrxiv.org/content/10.1101/2024.12.05.24318468v1">Prépublication</a></td>
+<td>2026-12-24</td>
+<td><a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a>, <a href="../../dossier-de-recherche/22-audit-des-sources-mondiales/">22-audit-des-sources-mondiales</a></td>
+</tr>
+<tr>
+<td><a href="https://www.isrctn.com/pdf/ISRCTN10091019">ISRCTN10091019</a></td>
+<td>DAO orale et migraine épisodique (Espagne)</td>
+<td><code>COMPLETED</code></td>
+<td style="text-align: right;">Non indiqué</td>
+<td>2013-01-01</td>
+<td>Article lié</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/29475774/">Article</a></td>
+<td>2026-12-24</td>
+<td><a href="../../synthese-clinique/04-traitements/">04-traitements</a>, <a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="3-donnees-pharmacologiques">3. Données pharmacologiques<a class="headerlink" href="#3-donnees-pharmacologiques" title="Permanent link">&para;</a></h2>
+<p>Une inhibition mesurée en laboratoire ne prédit pas la survenue d’une réaction. L’EC50 désigne la concentration qui produit la moitié de l’effet maximal dans le modèle étudié. Les unités dépendent de la source.</p>
+<table>
+<thead>
+<tr>
+<th>Substance</th>
+<th>Modèle ou population</th>
+<th>Observation</th>
+<th>Limite</th>
+<th>Sources</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Chloroquine</strong></td>
+<td>DAO humaine purifiée, in vitro</td>
+<td>Inhibition de &gt; 90 % dans cet essai</td>
+<td>Résumé de congrès. Aucune prédiction individuelle.</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4127955/">PMC4127955</a></td>
+</tr>
+<tr>
+<td><strong>Acide clavulanique</strong></td>
+<td>DAO humaine purifiée, in vitro</td>
+<td>Inhibition de &gt; 90 % dans cet essai</td>
+<td>Résumé de congrès. Aucune prédiction individuelle.</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4127955/">PMC4127955</a></td>
+</tr>
+<tr>
+<td><strong>Cimétidine</strong></td>
+<td>DAO humaine purifiée, in vitro</td>
+<td>Inhibition de environ 50 % dans cet essai</td>
+<td>Résumé de congrès. Aucune prédiction individuelle.</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4127955/">PMC4127955</a></td>
+</tr>
+<tr>
+<td><strong>Vérapamil</strong></td>
+<td>DAO humaine purifiée, in vitro</td>
+<td>Inhibition de environ 50 % dans cet essai</td>
+<td>Résumé de congrès. Aucune prédiction individuelle.</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4127955/">PMC4127955</a></td>
+</tr>
+<tr>
+<td><strong>Isoniazide</strong></td>
+<td>DAO humaine purifiée, in vitro</td>
+<td>Inhibition de &gt; 20 % dans cet essai</td>
+<td>Une série décrit aussi huit intoxications après du poisson, sans isoler le rôle du médicament.</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4127955/">PMC4127955</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/16357449/">PMID:16357449</a></td>
+</tr>
+<tr>
+<td><strong>Métamizole</strong></td>
+<td>DAO humaine purifiée, in vitro</td>
+<td>Inhibition de &gt; 20 % dans cet essai</td>
+<td>Résumé de congrès. Aucune prédiction individuelle.</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4127955/">PMC4127955</a></td>
+</tr>
+<tr>
+<td><strong>Acétylcystéine</strong></td>
+<td>DAO humaine purifiée, in vitro</td>
+<td>Inhibition de &gt; 20 % dans cet essai</td>
+<td>Résumé de congrès. Aucune prédiction individuelle.</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4127955/">PMC4127955</a></td>
+</tr>
+<tr>
+<td><strong>Amitriptyline</strong></td>
+<td>DAO humaine purifiée, in vitro</td>
+<td>Inhibition de &gt; 20 % dans cet essai</td>
+<td>Résumé de congrès. Aucune prédiction individuelle.</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4127955/">PMC4127955</a></td>
+</tr>
+<tr>
+<td><strong>Morphine</strong></td>
+<td>Activation de MRGPRX2, revue, tableau 1</td>
+<td>EC50 rapportée de 4,5 à 7 µmol/L</td>
+<td>Dépend du modèle. Ce n’est ni une concentration à viser ni un seuil de réaction clinique.</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/34421893/">PMID:34421893</a></td>
+</tr>
+<tr>
+<td><strong>Vancomycine</strong></td>
+<td>Activation de MRGPRX2, revue, tableau 1</td>
+<td>EC50 rapportée de environ 60 µg/mL</td>
+<td>Dépend du modèle. Ce n’est ni une concentration à viser ni un seuil de réaction clinique.</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/34421893/">PMID:34421893</a></td>
+</tr>
+<tr>
+<td><strong>Ciprofloxacine</strong></td>
+<td>Activation de MRGPRX2, revue, tableau 1</td>
+<td>EC50 rapportée de 6,8 µg/mL</td>
+<td>Dépend du modèle. Ce n’est ni une concentration à viser ni un seuil de réaction clinique.</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/34421893/">PMID:34421893</a></td>
+</tr>
+<tr>
+<td><strong>Rocuronium</strong></td>
+<td>Activation de MRGPRX2, revue, tableau 1</td>
+<td>EC50 rapportée de 261 µg/mL</td>
+<td>Dépend du modèle. Ce n’est ni une concentration à viser ni un seuil de réaction clinique.</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/34421893/">PMID:34421893</a></td>
+</tr>
+<tr>
+<td><strong>Indométacine (AINS)</strong></td>
+<td>23 volontaires sains</td>
+<td>Augmentation de la perméabilité intestinale</td>
+<td>Aucune conclusion sur une intolérance, ni sur tous les AINS.</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/29897814/">PMID:29897814</a></td>
+</tr>
+<tr>
+<td><strong>Vin rouge (exposition alimentaire)</strong></td>
+<td>Personnes ayant mal toléré le vin</td>
+<td>Symptômes chez 22 des 28 patients</td>
+<td>Les effets de l’alcool et des autres composés ne sont pas séparés.</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/8005453/">PMID:8005453</a></td>
+</tr>
+<tr>
+<td><strong>Amodiaquine</strong></td>
+<td>Étude structurale de la HNMT</td>
+<td>Occupation du site de liaison de l’histamine et inhibition enzymatique</td>
+<td>Pas de test clinique dans cette indication.</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/16168438/">PMID:16168438</a></td>
+</tr>
+</tbody>
+</table></article>
+    </div>
+  </div>
+
+</main>
+<footer>
+  <div class="wrap">
+    <p><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>Synthèse rédigée avec l’aide de l’IA, sans validation médicale. Elle ne remplace pas une consultation.</span></p>
+    <div><a href="../../revue/">Méthode et limites</a><a href="./">Données</a><a href="https://github.com/vincentdesmares/Histamine-intolerance-reaseach-database"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a></div>
+  </div>
+</footer>
+</body>
+</html>

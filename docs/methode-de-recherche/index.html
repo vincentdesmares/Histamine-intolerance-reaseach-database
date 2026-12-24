@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Méthode de recherche médicale : étudier une pathologie et recouper les études · Atlas Histamine</title>
+  <meta name="description" content="Méthode proposée pour sélectionner les études et évaluer les preuves. Son application au dossier reste partielle.">
+  <meta name="theme-color" content="#faf9f3">
+  <meta property="og:image" content="https://vincentdesmares.github.io/Histamine-intolerance-reaseach-database/tomate.webp">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Méthode de recherche médicale : étudier une pathologie et recouper les études · Atlas Histamine">
+<link rel="canonical" href="https://vincentdesmares.github.io/Histamine-intolerance-reaseach-database/methode-de-recherche/">
+  <link rel="icon" type="image/svg+xml" href="../atlas.svg">
+  <link rel="preload" href="../fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../atlas.css">
+  <script src="../atlas.js" defer></script>
+</head>
+<body>
+
+
+<svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.5"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 5.5h18M3 12h18M3 18.5h18"/></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M5 21V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v17l-7-4.9z"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M6 18 19 5M6 5h13v13"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 4v15c3 0 7 0 10 2 3-2 7-2 10-2V4c-3 0-7 0-10 2v15"/></symbol>
+  <symbol id="i-trial" viewBox="0 0 24 24"><path d="M8 3h8m-6 0v7l-6 9q-.8 2 2 2h12q2.8 0 2-2l-6-9V3M7 15h10"/></symbol>
+  <symbol id="i-article" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7l-5-5v5h5M9 12h6m-6 4h6"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v.4"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.1.8-.25.8-.56v-2.15c-3.26.7-3.95-1.37-3.95-1.37-.52-1.35-1.3-1.7-1.3-1.7-1.06-.72.08-.7.08-.7 1.18.08 1.8 1.2 1.8 1.2 1.04 1.81 2.74 1.3 3.42.99.1-.77.41-1.3.74-1.59-2.6-.3-5.34-1.31-5.34-5.79 0-1.28.46-2.32 1.2-3.14-.12-.3-.52-1.5.11-3.11 0 0 .99-.32 3.22 1.18a11.1 11.1 0 0 1 5.87 0c2.23-1.5 3.21-1.18 3.21-1.18.64 1.61.24 2.81.12 3.11.74.82 1.19 1.86 1.19 3.14 0 4.49-2.74 5.48-5.35 5.77.42.37.79 1.08.79 2.18v3.16c0 .31.22.67.81.55A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+</svg>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="../"><img alt="" src="../atlas.svg" width="39" height="39">Atlas Histamine</a>
+    <nav id="nav" aria-label="Navigation principale">
+      <a href="../" data-nav="explorer">Explorer</a>
+      <a href="../#etudes" data-nav="etudes">Études</a>
+      <a href="../#essais" data-nav="essais">Essais cliniques</a>
+      <a href="../#conclusions" data-nav="conclusions">Conclusions</a>
+    </nav>
+    <div class="tools">
+<a href="../#recherche" aria-label="Rechercher"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></a>
+      <a href="../#favoris" data-nav="favoris" aria-label="Mes favoris" class="saved"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg><span>Favoris</span><small hidden id="amount"></small></a>
+      <a href="https://github.com/vincentdesmares/Histamine-intolerance-reaseach-database" class="github" aria-label="Dépôt GitHub" title="Dépôt GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
+      <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="contenu" tabindex="-1">
+
+  <div class="wrap reading">
+    <div class="path">
+      <a href="../">Explorer</a><span> / </span><a href="../#fiches">Méthode</a>
+      <button class="save" data-save="methode-de-recherche.md" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg><span>Ajouter aux favoris</span></button>
+    </div>
+    <div class="columns">
+      <aside>
+
+
+        <details open><summary>Sur cette page</summary>
+<a href="#vue-densemble">Vue d’ensemble</a><a href="#etape-1-definir-la-pathologie-et-poser-les-questions">Étape 1 : définir la pathologie et poser les questions</a><a href="#etape-2-ou-chercher">Étape 2 : où chercher</a><a href="#etape-3-comment-chercher">Étape 3 : comment chercher</a><a href="#etape-4-trier-et-extraire">Étape 4 : trier et extraire</a><a href="#etape-5-evaluer-chaque-etude">Étape 5 : évaluer chaque étude</a><a href="#etape-6-recouper-les-etudes">Étape 6 : recouper les études</a><a href="#etape-7-du-resultat-au-soin">Étape 7 : du résultat au soin</a><a href="#application-a-lhistamine">Application à l’histamine</a><a href="#ce-que-ce-dossier-na-pas-livre-de-cette-methode">Ce que ce dossier n&#39;a pas livré de cette méthode</a><a href="#limites-de-la-methode">Limites de la méthode</a>
+        </details>
+
+        <a class="back" href="../#fiches">← Toutes les fiches</a>
+      </aside>
+      <article class="prose"><h1 id="methode-de-recherche-medicale-etudier-une-pathologie-et-recouper-les-etudes">Méthode de recherche médicale : étudier une pathologie et recouper les études<a class="headerlink" href="#methode-de-recherche-medicale-etudier-une-pathologie-et-recouper-les-etudes" title="Permanent link">&para;</a></h1>
+<p>État au 22 décembre 2026. <a href="../guide/">Retour au sommaire</a></p>
+<blockquote>
+<p>Rédigé par Claude, une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.</p>
+</blockquote>
+<p>Cette méthode sert à répondre à une question médicale mal documentée : elle rassemble les études publiées dans toutes les langues accessibles, mesure leur fiabilité et en tire un dossier qu’un médecin peut utiliser. Elle suit les standards de Cochrane, l’organisme de référence des revues d’études médicales, dans leur version rapide.</p>
+<p><strong>Application à ce dépôt.</strong> Cette page décrit une méthode proposée. Son application a été partielle. Consulter les <a href="../revue/promesses.tsv">livrables et lacunes</a> et la <a href="../revue/2026-12-24-relecture/">relecture du 24 décembre</a> avant d’interpréter les niveaux de certitude.</p>
+<h2 id="vue-densemble">Vue d’ensemble<a class="headerlink" href="#vue-densemble" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Étape</th>
+<th>Ce qui en sort</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Définir la pathologie</td>
+<td>Questions et protocole daté</td>
+</tr>
+<tr>
+<td>2. Choisir les bases</td>
+<td>Liste des bases par langue</td>
+</tr>
+<tr>
+<td>3. Chercher dans chaque langue</td>
+<td>Journal de recherche</td>
+</tr>
+<tr>
+<td>4. Trier et extraire</td>
+<td>Fiches d’études, exclusions motivées</td>
+</tr>
+<tr>
+<td>5. Évaluer chaque étude</td>
+<td>Risque de biais par résultat</td>
+</tr>
+<tr>
+<td>6. Recouper les études</td>
+<td>Certitude de chaque conclusion</td>
+</tr>
+<tr>
+<td>7. Porter au médecin</td>
+<td>Dossier d’une page</td>
+</tr>
+</tbody>
+</table>
+<p>Le tri fait souvent découvrir de nouvelles études citées : on relance alors la recherche avant de passer à l’évaluation.</p>
+<h2 id="etape-1-definir-la-pathologie-et-poser-les-questions">Étape 1 : définir la pathologie et poser les questions<a class="headerlink" href="#etape-1-definir-la-pathologie-et-poser-les-questions" title="Permanent link">&para;</a></h2>
+<p>Une recherche échoue souvent parce que la maladie n’a pas de nom unique. Avant de chercher, il faut lister tous ses noms, puis découper « comment la soigner » en questions séparées, car chacune se prouve avec un type d’étude différent.</p>
+<ol>
+<li><strong>Lister les noms</strong> : terme courant, terme médical, anciens noms, sigles, et le nom utilisé par ceux qui contestent la maladie.</li>
+<li><strong>Écrire la définition de travail</strong> : symptômes, délai d’apparition, critères retenus, et ce qui l’exclut.</li>
+<li><strong>Lister les maladies qui lui ressemblent</strong>, pour ne pas mélanger leurs études avec les siennes.</li>
+<li><strong>Écrire chaque question au format PICO</strong> : patients, intervention, comparaison, résultat mesuré.</li>
+<li><strong>Figer ces choix dans un protocole daté</strong> avant de lire les résultats, pour ne pas trier les études selon ce qu’elles concluent.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Meilleure étude pour y répondre</th>
+<th>À défaut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Combien de personnes sont touchées ?</td>
+<td>Enquête locale récente sur un échantillon tiré au sort</td>
+<td>Échantillon non aléatoire, série de cas</td>
+</tr>
+<tr>
+<td>Ce test détecte-t-il la maladie ?</td>
+<td>Étude comparant le test à une référence fiable, en aveugle</td>
+<td>Étude cas-témoins</td>
+</tr>
+<tr>
+<td>Comment évolue-t-elle sans traitement ?</td>
+<td>Suivi de patients dès le début de la maladie</td>
+<td>Série de cas</td>
+</tr>
+<tr>
+<td>Ce traitement aide-t-il ?</td>
+<td>Revue systématique d’essais randomisés ou d’essais sur un seul patient (N-of-1)</td>
+<td>Essai randomisé isolé, puis cohorte comparative</td>
+</tr>
+<tr>
+<td>Est-il risqué ?</td>
+<td>Mêmes études, plus la surveillance après mise sur le marché</td>
+<td>Série de cas</td>
+</tr>
+<tr>
+<td>Quel est le mécanisme ?</td>
+<td>Études biologiques et génétiques</td>
+<td>Raisonnement seul : le niveau de preuve le plus bas pour décider d’un soin</td>
+</tr>
+</tbody>
+</table>
+<p>Les cinq premières lignes suivent la <a href="https://education.asht.org/sites/default/files/CEBM-Levels-of-Evidence-2.1.pdf">grille d’Oxford 2011</a>. Elle place les essais N-of-1 au plus haut niveau, ce qui compte ici : c’est une des façons les plus solides de savoir si un traitement marche pour une personne précise.</p>
+<h2 id="etape-2-ou-chercher">Étape 2 : où chercher<a class="headerlink" href="#etape-2-ou-chercher" title="Permanent link">&para;</a></h2>
+<p>Aucun moteur ne couvre tous les pays. La recherche commence par le socle mondial, puis passe par les bases de chaque langue, car une partie des études n’existe que là. Sur un sujet de médecine chinoise, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3816048">115 essais sur 119</a> ne se trouvaient que dans des bases chinoises. Sur un autre sujet, les mêmes bases <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4374381/">n’ont rien changé au résultat</a> : l’effort par langue se règle donc selon ce que rapporte un premier essai.</p>
+<h3 id="socle-mondial">Socle mondial<a class="headerlink" href="#socle-mondial" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Base</th>
+<th>Ce qu’elle apporte</th>
+<th>Accès</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PubMed</td>
+<td>Articles biomédicaux, surtout en anglais</td>
+<td>Gratuit</td>
+</tr>
+<tr>
+<td><a href="https://www.ebi.ac.uk/training/online/courses/europepmc-quick-tour/what-is-europe-pmc/">Europe PMC</a></td>
+<td>Tous les résumés de PubMed, plus des prépublications, des thèses et des brevets</td>
+<td>Gratuit</td>
+</tr>
+<tr>
+<td>CENTRAL (Cochrane)</td>
+<td>Essais cliniques, base <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04">obligatoire pour Cochrane</a> avec MEDLINE et Embase</td>
+<td>Recherche à confirmer ; la France n’est pas dans la <a href="https://cochranelibrary.com/help/access">liste des pays à accès national</a> au texte complet</td>
+</tr>
+<tr>
+<td>Embase</td>
+<td>Revues européennes et pharmacologie</td>
+<td>Abonnement, via une bibliothèque universitaire</td>
+</tr>
+<tr>
+<td><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5624441/">Epistemonikos</a></td>
+<td>Revues systématiques, interrogeable en 9 langues dont le français</td>
+<td>Gratuit</td>
+</tr>
+<tr>
+<td><a href="https://guides.lib.uw.edu/hsl/gim">Global Index Medicus</a> (OMS)</td>
+<td>Cinq index régionaux : Afrique, Méditerranée orientale, Asie du Sud-Est, Pacifique occidental, Amérique latine</td>
+<td>Gratuit</td>
+</tr>
+<tr>
+<td>ClinicalTrials.gov et <a href="https://www.who.int/tools/clinical-trials-registry-platform/network/data-providers">ICTRP</a> (OMS)</td>
+<td>Essais en cours ou jamais publiés ; ICTRP réunit 20 registres. Cochrane demande de les interroger séparément</td>
+<td>Gratuit</td>
+</tr>
+<tr>
+<td><a href="https://g-i-n.net/international-guidelines-library">Bibliothèque GIN</a></td>
+<td>Recommandations médicales de nombreux pays</td>
+<td>Gratuit</td>
+</tr>
+</tbody>
+</table>
+<h3 id="universites-et-theses">Universités et thèses<a class="headerlink" href="#universites-et-theses" title="Permanent link">&para;</a></h3>
+<p>Interroger chaque site d’université un par un est impossible. Des moteurs rassemblent leurs dépôts :</p>
+<ul>
+<li><a href="https://base.ub.uni-bielefeld.de/about_sources_english.html">BASE</a> : 394 millions de documents venant de 11 456 dépôts et éditeurs, au dernier relevé consulté (avril 2024).</li>
+<li>CORE et <a href="https://uwaterloo.ca/library/find-and-use-resources/theses-and-dissertations">OATD</a>, ce dernier pour les thèses de plus de 1 000 établissements.</li>
+<li><a href="https://bl.uk/collection/ethos">EThOS</a> : plus de 650 000 thèses britanniques, de nouveau en ligne depuis juillet 2026.</li>
+</ul>
+<p>Deux portails souvent cités ne servent plus. <a href="https://www.ucl.ac.uk/library/dart-europe-e-theses-portal-has-closed-down">DART-Europe</a> a fermé le 3 février 2025. Le moteur mondial de thèses NDLTD est <a href="https://groups.google.com/a/ndltd.org/d/msgid/etd/d6f304f1-f244-4fdf-a62e-7f21892fb7dcn%40ndltd.org">hors ligne pour refonte</a>, avec une version de test partielle.</p>
+<h3 id="bases-par-langue-et-par-region">Bases par langue et par région<a class="headerlink" href="#bases-par-langue-et-par-region" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Langue ou région</th>
+<th>Bases</th>
+<th>Accès et remarques</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Français</td>
+<td><a href="https://www.cismef.org/cismef/wp/wp-content/uploads/pdf/Kerdelhue2021.pdf">LiSSa</a>, theses.fr, DUMAS (thèses d’exercice de médecine), HAL</td>
+<td>Gratuit ; LiSSa compte plus de 1,3 million d’articles</td>
+</tr>
+<tr>
+<td>Allemand</td>
+<td><a href="https://www.zbmed.de/fileadmin/user_upload/Downloads/Flyer/LIVIVO_Flyer_Datenbanken_englisch_Online_12_2022.pdf">LIVIVO</a>, registre AWMF des recommandations</td>
+<td>LIVIVO traduit les termes clés d’une langue à l’autre</td>
+</tr>
+<tr>
+<td>Espagnol, portugais</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2584035">LILACS, SciELO, IBECS, Redalyc</a>, Dialnet, La Referencia, BDTD (thèses du Brésil)</td>
+<td>SciELO et Redalyc en accès libre</td>
+</tr>
+<tr>
+<td>Chinois</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4374381/">CNKI, Wanfang, VIP, SinoMed</a></td>
+<td>Résumés gratuits et texte payant, sauf SinoMed, sur abonnement (relevé de 2015)</td>
+</tr>
+<tr>
+<td>Japonais</td>
+<td>J-STAGE, CiNii Research, <a href="https://www.lib.u-tokyo.ac.jp/en/node/47386">Ichushi-Web</a></td>
+<td>Ichushi-Web demande un compte d’établissement</td>
+</tr>
+<tr>
+<td>Coréen</td>
+<td>KoreaMed, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2644266/table/T1">KMbase, RISS, KISS, DBpia</a></td>
+<td>Accès à confirmer</td>
+</tr>
+<tr>
+<td>Russe</td>
+<td><a href="https://cyberleninka.ru/">CyberLeninka</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8551945">eLIBRARY.RU</a></td>
+<td>CyberLeninka en accès libre</td>
+</tr>
+<tr>
+<td>Turc</td>
+<td><a href="https://trdizin.gov.tr/en/">TR Dizin</a>, DergiPark</td>
+<td>Articles consultables sur DergiPark</td>
+</tr>
+<tr>
+<td>Arabe, persan</td>
+<td>Index de la Méditerranée orientale (dans Global Index Medicus), SID pour l’Iran</td>
+<td>SID à confirmer</td>
+</tr>
+<tr>
+<td>Asie du Sud et du Sud-Est</td>
+<td><a href="https://www.lib.unb.ca/sites/default/files/media/documents/Databases%20covering%20research%20outputs%20from%20the%20global%20south%20AG%202024-05-03.pdf">Garuda, Vietnam Journals Online, PakMediNet</a> et les portails du Népal, du Bangladesh et du Sri Lanka</td>
+<td>Recherche gratuite</td>
+</tr>
+<tr>
+<td>Afrique</td>
+<td>African Index Medicus (dans Global Index Medicus), African Journals Online</td>
+<td>Recherche gratuite</td>
+</tr>
+<tr>
+<td>Autres langues d’Europe</td>
+<td>Pas de base nationale vérifiée ; passer par BASE, Europe PMC et une recherche web dans la langue</td>
+<td>À compléter si le premier essai donne des résultats</td>
+</tr>
+</tbody>
+</table>
+<p>OpenAlex, souvent présenté comme mondial, <a href="https://arxiv.org/pdf/2507.19302">indexe très mal le chinois</a>. Il ne remplace pas CNKI ou Wanfang.</p>
+<h2 id="etape-3-comment-chercher">Étape 3 : comment chercher<a class="headerlink" href="#etape-3-comment-chercher" title="Permanent link">&para;</a></h2>
+<p>La recherche doit pouvoir être refaite à l’identique par quelqu’un d’autre. Elle suit toujours le même ordre.</p>
+<ol>
+<li><strong>Chercher d’abord les recommandations et les revues systématiques</strong> (GIN, Epistemonikos). Elles donnent le vocabulaire et une première liste d’études.</li>
+<li><strong>Construire l’équation par blocs</strong> : les noms de la maladie reliés par OU, puis le mécanisme, puis le traitement ou le test, les blocs étant reliés par ET. Commencer avec le premier bloc seul si le sujet est rare.</li>
+<li><strong>Ajouter les mots-clés officiels</strong> de chaque base (MeSH dans PubMed) aux mots libres, sans compter sur eux seuls.</li>
+<li><strong>Traduire avec les mots des auteurs</strong>, pas mot à mot : prendre les termes dans les titres d’articles publiés dans la langue, et garder aussi les sigles anglais.</li>
+<li><strong>Ne poser aucun filtre de langue ni de statut d’essai</strong>, comme le <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04">demande Cochrane</a>.</li>
+<li><strong>Remonter et descendre les citations</strong> de chaque étude retenue, puis recommencer avec les nouvelles. C’est <a href="https://orca.cardiff.ac.uk/168882/1/bmj-2023-078384.full.pdf">recommandé pour les sujets difficiles à chercher</a>, jamais comme seule méthode.</li>
+<li><strong>Écrire aux auteurs</strong> quand un essai enregistré n’a pas de résultat publié. L’envoi se fait avec l’accord de la personne qui mène l’étude.</li>
+</ol>
+<p><strong>Quand s’arrêter dans une langue</strong> : quand la recherche retrouve toutes les études déjà connues dans cette langue et qu’un tour de citations n’apporte plus rien de nouveau.</p>
+<p><strong>Lire une langue qu’on ne parle pas</strong> : la traduction automatique suffit pour les chiffres. Un test sur neuf langues a donné <a href="https://www.fiercehealthcare.com/hospitals-health-systems/study-google-translate-accurate-enough-for-abstracting-data">près de 90 % d’accord</a> avec des lecteurs natifs, et moins bien sur les nuances. Les chiffres clés se revérifient donc dans le texte d’origine, et une conclusion qui repose sur une seule étude traduite est signalée comme telle.</p>
+<p><strong>Journal de recherche</strong>, une ligne par recherche, d’après la liste <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366">PRISMA-S</a> : base et plateforme, date, équation exacte, filtres, nombre de résultats, nombre gardé après doublons.</p>
+<h2 id="etape-4-trier-et-extraire">Étape 4 : trier et extraire<a class="headerlink" href="#etape-4-trier-et-extraire" title="Permanent link">&para;</a></h2>
+<p>Chaque étude trouvée finit dans une de trois listes : retenue, exclue avec une raison écrite, ou en attente (texte introuvable ou non traduit). Rien ne disparaît sans trace.</p>
+<ul>
+<li><strong>Deux lectures indépendantes</strong> du texte complet décident de l’inclusion. C’est <a href="https://www.cochrane.org/fr/authors/handbooks-and-manuals/mecir-manual/standards-conduct-new-cochrane-intervention-reviews-c1-c75/performing-review-c24-c75/selecting-studies-include-review-c39-c42">obligatoire chez Cochrane</a>. Quand Claude fait le tri, une personne relit au moins les études retenues et un échantillon des exclues.</li>
+<li><strong>Une étude compte une fois</strong>, même publiée dans trois articles ou deux langues.</li>
+<li><strong>Une étude aux résultats mal rapportés reste incluse</strong> et le défaut est noté. L’écarter fausserait le bilan.</li>
+<li><strong>Chaque étude retenue est cherchée dans la base Retraction Watch</strong>, <a href="https://crossref.org/documentation/retrieve-metadata/retraction-watch/">publiée par Crossref</a> et mise à jour chaque jour ouvré, pour écarter les articles rétractés.</li>
+</ul>
+<p><strong>Fiche par étude</strong> : référence et lien, pays et langue, type d’étude, nombre de patients, critères de diagnostic utilisés, intervention et comparaison, résultat chiffré avec sa marge d’erreur, effets indésirables, financement et liens d’intérêts, limites relevées, phrase d’origine citée pour chaque chiffre clé.</p>
+<h2 id="etape-5-evaluer-chaque-etude">Étape 5 : évaluer chaque étude<a class="headerlink" href="#etape-5-evaluer-chaque-etude" title="Permanent link">&para;</a></h2>
+<p>Une étude publiée peut être fausse ou biaisée. Chaque type d’étude a sa grille de contrôle, et on note le risque de biais pour chaque résultat, pas seulement pour l’article.</p>
+<table>
+<thead>
+<tr>
+<th>Type d’étude</th>
+<th>Grille</th>
+<th>Ce qu’on vérifie d’abord</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Essai randomisé</td>
+<td><a href="https://www.doi.org/10.1136/bmj.l4898">RoB 2</a></td>
+<td>Tirage au sort, aveugle, patients perdus de vue, résultats choisis après coup</td>
+</tr>
+<tr>
+<td>Étude comparative non randomisée</td>
+<td><a href="https://www.bristol.ac.uk/population-health-sciences/centres/beam-centre/barr/riskofbias/">ROBINS-I</a></td>
+<td>Différences entre les groupes au départ</td>
+</tr>
+<tr>
+<td>Effet d’une exposition (aliment, médicament)</td>
+<td><a href="https://www.bristol.ac.uk/population-health-sciences/centres/beam-centre/barr/riskofbias/">ROBINS-E</a></td>
+<td>Mesure de l’exposition, facteurs de confusion</td>
+</tr>
+<tr>
+<td>Test de diagnostic</td>
+<td><a href="https://www.bristol.ac.uk/population-health-sciences/projects/quadas/quadas-3/">QUADAS-3</a>, version de février 2026 qui succède à QUADAS-2</td>
+<td>Référence utilisée pour dire qui est malade</td>
+</tr>
+<tr>
+<td>Cas isolé, série de cas, étude de fréquence, revue systématique</td>
+<td><a href="https://jbi.global/critical-appraisal-tools">Grilles JBI</a></td>
+<td>Critères de diagnostic, sélection des patients</td>
+</tr>
+</tbody>
+</table>
+<p>Trois signaux d’alerte se notent à part, quel que soit le type d’étude : un financement par le vendeur du produit testé, un groupe de moins de 30 patients (seuil pratique choisi ici, pas une norme) et l’absence de groupe de comparaison.</p>
+<h2 id="etape-6-recouper-les-etudes">Étape 6 : recouper les études<a class="headerlink" href="#etape-6-recouper-les-etudes" title="Permanent link">&para;</a></h2>
+<p>Recouper, c’est regrouper les études qui répondent à la même question, puis dire à quel point on peut croire l’ensemble. Compter les études « pour » et « contre » selon leur significativité statistique est à proscrire : Cochrane avertit que cela <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-12">peut mener à la mauvaise conclusion</a>.</p>
+<ol>
+<li><strong>Regrouper</strong> par question PICO, puis par critère de diagnostic. Deux études qui définissent la maladie autrement ne parlent pas forcément des mêmes patients.</li>
+<li><strong>Combiner les chiffres</strong> par méta-analyse si patients, traitements et mesures sont comparables.</li>
+<li><strong>Sinon, résumer sans méta-analyse</strong> : étendue et médiane des effets, ou nombre d’études allant dans chaque sens, en suivant les neuf points de <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7190266/">SWiM</a>.</li>
+<li><strong>Expliquer les désaccords</strong> : dose, durée, critères de diagnostic, aveugle, financement. Un désaccord inexpliqué fait baisser la certitude.</li>
+<li><strong>Noter la certitude</strong> de chaque conclusion avec <a href="https://www.cochrane.org/zh-hant/authors/handbooks-and-manuals/handbook/current/chapter-14">GRADE</a>.</li>
+<li><strong>Tester la causalité</strong> quand il n’y a que des observations, avec les neuf points de vue de <a href="https://link.springer.com/article/10.1007/s10654-020-00703-7">Bradford Hill</a>, dont l’ordre dans le temps, l’effet de la dose et la constance entre études. Ce sont des repères, pas une liste à cocher.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Certitude GRADE</th>
+<th>Point de départ</th>
+<th>Ce qui la fait baisser</th>
+<th>Ce qui la fait monter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Élevée, modérée, faible ou très faible</td>
+<td>Élevée pour des essais randomisés, en général faible pour les autres études</td>
+<td>Biais, résultats incohérents, patients différents de ceux visés, imprécision, études négatives non publiées</td>
+<td>Effet très grand, effet qui suit la dose, biais qui auraient joué en sens inverse</td>
+</tr>
+</tbody>
+</table>
+<p>Pour parler à un médecin français, on donne aussi l’équivalent <a href="https://www.has-sante.fr/upload/docs/application/pdf/2013-06/etat_des_lieux_niveau_preuve_gradation.pdf">HAS</a> : grade A (preuve établie), B (présomption), C (faible niveau de preuve) ou accord d’experts.</p>
+<h2 id="etape-7-du-resultat-au-soin">Étape 7 : du résultat au soin<a class="headerlink" href="#etape-7-du-resultat-au-soin" title="Permanent link">&para;</a></h2>
+<p>Une revue d’études ne soigne personne directement. Elle donne à un médecin ce qui lui manque pour décider : les options, leur niveau de preuve et leurs risques.</p>
+<p><strong>Dossier pour le médecin</strong>, une page, avec les références derrière :</p>
+<ul>
+<li>les maladies à écarter d’abord, et l’examen qui écarte chacune ;</li>
+<li>les options de prise en charge, chacune avec sa certitude GRADE, son bénéfice chiffré et ses risques ;</li>
+<li>les examens sans valeur démontrée, pour éviter des frais inutiles ;</li>
+<li>les questions restées sans réponse et les essais qui recrutent.</li>
+</ul>
+<p><strong>Tester sur une seule personne</strong> : quand la preuve générale manque, un médecin peut organiser un <a href="https://www.bmj.com/content/350/bmj.h1793">essai N-of-1</a>. La personne alterne plusieurs fois traitement et placebo, dans un ordre tiré au sort et si possible en aveugle, avec des pauses entre les périodes. Il convient à une maladie stable et à un traitement dont l’effet apparaît et disparaît vite.</p>
+<p><strong>Limites de sécurité</strong> : ce travail ne pose pas de diagnostic et ne modifie aucun traitement. Un régime d’éviction long ou un test de provocation se fait avec un médecin ou un diététicien, jamais seul à partir de ce document.</p>
+<h2 id="application-a-lhistamine">Application à l’histamine<a class="headerlink" href="#application-a-lhistamine" title="Permanent link">&para;</a></h2>
+<p>Le premier problème est le nom. Les médecins ne classent pas ce trouble parmi les allergies : ils parlent d’intolérance à l’histamine, et une partie d’entre eux conteste même ce terme. Chercher « allergie à l’histamine » passe donc à côté de l’essentiel.</p>
+<h3 id="questions-a-traiter">Questions à traiter<a class="headerlink" href="#questions-a-traiter" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Existence et définition</strong> : en double aveugle, les personnes atteintes réagissent-elles à l’histamine avalée plus que des témoins ?</li>
+<li><strong>Diagnostic</strong> : que valent le dosage de la DAO (l’enzyme qui dégrade l’histamine), les tests génétiques, le test cutané et le test de provocation ?</li>
+<li><strong>Traitement</strong> : quel effet ont le régime pauvre en histamine, les compléments de DAO, les antihistaminiques et les autres options ?</li>
+<li><strong>Causes et facteurs aggravants</strong> : maladies digestives, médicaments, alcool, microbiote, génétique.</li>
+<li><strong>Aliments</strong> : quelles teneurs en histamine ont été mesurées, et comment varient-elles avec la conservation ?</li>
+<li><strong>Maladies à écarter</strong> : la <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827">recommandation germanophone de 2021</a> cite notamment la mastocytose, l’urticaire, la maladie cœliaque, l’intolérance au lactose, la malabsorption du fructose et les maladies inflammatoires de l’intestin.</li>
+</ol>
+<h3 id="termes-de-recherche">Termes de recherche<a class="headerlink" href="#termes-de-recherche" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Langue</th>
+<th>Termes</th>
+<th>D’où vient le terme</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anglais</td>
+<td>histamine intolerance, histaminosis, adverse reactions to ingested histamine, diamine oxidase deficiency</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827">Recommandation de 2021</a>, <a href="https://www.nogr.org/jour/article/download/2820/2420">revue russe de 2024</a></td>
+</tr>
+<tr>
+<td>Français</td>
+<td>intolérance à l’histamine, fausses allergies alimentaires de mécanisme histaminique</td>
+<td><a href="https://ouci.dntb.gov.ua/works/4MgVoZN9">Revue Française d’Allergologie, 2017</a></td>
+</tr>
+<tr>
+<td>Allemand</td>
+<td>Histaminunverträglichkeit, Histaminintoleranz</td>
+<td><a href="https://register.awmf.org/assets/guidelines/061-030l_S1_Vorgehen-bei-Verdacht-auf-Unvertraeglichkeit-gegenueber-oral-aufgenommenem-Histamin_2022-03.pdf">Registre AWMF 061-030</a></td>
+</tr>
+<tr>
+<td>Espagnol</td>
+<td>histaminosis, déficit de DAO, intolerancia a la histamina</td>
+<td><a href="https://dialnet.unirioja.es/descarga/articulo/6595863.pdf">Résumé de congrès, 2018</a></td>
+</tr>
+<tr>
+<td>Polonais</td>
+<td>nietolerancja histaminy</td>
+<td><a href="https://www.termedia.pl/Wytyczne-diagnostyki-i-postepowania-w-nietolerancji-histaminy,123,51503,0,0.html">Recommandations polonaises, 2023</a></td>
+</tr>
+<tr>
+<td>Russe</td>
+<td>непереносимость гистамина, гистаминоз, недостаточность диаминоксидазы</td>
+<td><a href="https://www.nogr.org/jour/article/download/2820/2420">Revue de 2024</a></td>
+</tr>
+<tr>
+<td>Turc</td>
+<td>histamin intoleransı</td>
+<td><a href="https://dergipark.org.tr/en/pub/igusabder/article/1377431">Revue de 2024</a></td>
+</tr>
+<tr>
+<td>Chinois</td>
+<td>组胺不耐受</td>
+<td>Traduction à confirmer</td>
+</tr>
+<tr>
+<td>Japonais</td>
+<td>ヒスタミン不耐症</td>
+<td>Traduction à confirmer</td>
+</tr>
+<tr>
+<td>Coréen</td>
+<td>히스타민 불내증</td>
+<td>Traduction à confirmer</td>
+</tr>
+<tr>
+<td>Arabe</td>
+<td>عدم تحمل الهيستامين</td>
+<td>Traduction à confirmer</td>
+</tr>
+<tr>
+<td>Persan</td>
+<td>عدم تحمل هیستامین</td>
+<td>Traduction à confirmer</td>
+</tr>
+<tr>
+<td>Portugais, italien</td>
+<td>intolerância à histamina ; intolleranza all’istamina</td>
+<td>Portugais confirmé par un <a href="https://doi.org/10.59290/978-65-6029-105-8.3">titre de 2024</a> ; italien à confirmer</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Piège du sigle DAO</strong> : il désigne aussi une autre enzyme, la D-amino-acide oxydase. Une <a href="https://pubmed.ncbi.nlm.nih.gov/32824107/">revue sur l’intolérance à l’histamine</a> est ainsi classée dans PubMed sous la mauvaise enzyme. Le mot-clé MeSH correct est <a href="https://meshb.nlm.nih.gov/record/ui?ui=D006631">Amine Oxidase (Copper-Containing)</a>, et il faut toujours y ajouter les mots libres.</p>
+<p>Équation de départ pour PubMed. Testée le 22 décembre 2026, elle donne 256 articles et retrouve les 8 articles de référence déjà repérés :</p>
+<div class="highlight"><pre><span></span><code>("histamine intolerance"[tiab] OR histaminosis[tiab]
+ OR "ingested histamine"[tiab] OR "dietary histamine"[tiab]
+ OR "low-histamine diet"[tiab] OR "diamine oxidase deficiency"[tiab]
+ OR ("Amine Oxidase (Copper-Containing)"[Mesh] AND "Food Intolerance"[Mesh]))
+</code></pre></div>
+<h3 id="ordre-de-travail">Ordre de travail<a class="headerlink" href="#ordre-de-travail" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Recommandations et revues.</strong> Comparer d’abord les textes allemand (2021) et polonais (2023) : le premier refuse le mot « intolérance » et juge le dosage sanguin de la DAO sans valeur diagnostique. Le registre AWMF classe la version de 2021 comme expirée ; sa mise à jour est <a href="https://www.awmf.org/aktuelles/awmf-aktuell/vorgehen-bei-verdacht-auf-unvertraeglichkeit-gegenueber-histamin-in-nahrungsmitteln-/-nahrungshistamin">annoncée depuis août 2026</a>, sans date de parution. Chercher la nouvelle version avant de citer l’ancienne.</li>
+<li><strong>Socle mondial</strong>, questions 1 à 3, avec l’équation ci-dessus.</li>
+<li><strong>Registres d’essais</strong>, pour les essais en cours ou jamais publiés.</li>
+<li><strong>Langues déjà productives</strong> au premier essai : allemand, espagnol, français, polonais, portugais, russe, turc.</li>
+<li><strong>Langues à confirmer</strong> : chinois, japonais, coréen, arabe, persan, italien. Ces termes ne donnent aucun titre dans OpenAlex : passer par les bases de chaque pays. Valider d’abord le terme sur un article publié dans la langue.</li>
+<li><strong>Thèses et dépôts d’universités</strong> avec BASE, CORE, OATD, theses.fr et DUMAS.</li>
+<li><strong>Citations</strong> des études retenues, puis questions 4 à 6.</li>
+<li><strong>Évaluation, recoupement et dossier pour le médecin.</strong></li>
+</ol>
+<p><strong>Livrables attendus</strong> : le journal de recherche, le tableau des études, une synthèse par question avec sa certitude, et le dossier d’une page.</p>
+<h2 id="ce-que-ce-dossier-na-pas-livre-de-cette-methode">Ce que ce dossier n'a pas livré de cette méthode<a class="headerlink" href="#ce-que-ce-dossier-na-pas-livre-de-cette-methode" title="Permanent link">&para;</a></h2>
+<p>Un lecteur accorde à un document le crédit de la méthode qu'il annonce. Celle-ci a été écrite en
+même temps que le dossier, et plusieurs de ses livrables n'existent pas. Le relevé complet, une
+ligne par promesse, est dans <a href="../revue/promesses.tsv">revue/promesses.tsv</a> ; l'essentiel :</p>
+<ul>
+<li><strong>Aucun protocole daté n'a été figé avant lecture des résultats.</strong> Le dossier a été écrit en
+  deux jours, les questions arrêtées en cours de route. Cette promesse-là ne peut pas être tenue
+  après coup : elle vaut pour le prochain dossier, pas pour celui-ci.</li>
+<li><strong>Le journal de recherche n'est pas au format PRISMA-S.</strong> Les bases, les dates et les langues
+  sont données en prose ; l'équation exacte de chaque recherche, le nombre de résultats et le
+  nombre gardé après doublons manquent, donc la recherche ne peut pas être refaite à l'identique.</li>
+<li><strong>Les grilles de risque de biais ne sont remplies sur aucune étude.</strong>
+  <a href="../revue/etudes.tsv">revue/etudes.tsv</a> nomme la grille attendue et le risque jugé pour les études
+  qui portent les conclusions les plus engageantes, ce qui n'est pas la même chose que d'avoir
+  rempli RoB 2 ou QUADAS-3.</li>
+<li><strong>Aucune liste d'exclusion motivée n'existe.</strong> On voit les études retenues, pas celles qui ont
+  été écartées ni pourquoi.</li>
+<li><strong>La première vérification en aveugle a eu lieu le 23 décembre 2026</strong>, et elle est partielle : 50
+  affirmations sur 264, par des agents et non par une personne
+  (<a href="../revue/2026-12-23-verdict/">verdict</a>). La relecture humaine que cette méthode exige reste à
+  faire.</li>
+</ul>
+<h2 id="limites-de-la-methode">Limites de la méthode<a class="headerlink" href="#limites-de-la-methode" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>« Toutes les langues et toutes les universités » reste un objectif, pas une garantie.</strong> Les bases payantes (Embase, Ichushi-Web, SinoMed) et beaucoup de textes complets demandent l’aide d’une bibliothèque universitaire.</li>
+<li><strong>Claude ne remplace pas les relecteurs.</strong> Les organismes de référence demandent <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12594113/">une supervision humaine et une déclaration de l’usage de l’IA</a>. Le rapport final dira quelles étapes ont été faites par IA et ce qu’une personne a relu.</li>
+<li><strong>C’est une revue rapide, pas une revue Cochrane complète.</strong> Elle suit les <a href="https://bmj.com/content/384/bmj-2023-076335">recommandations pour revues rapides</a>, dont celle d’associer des patients et des soignants au choix des questions.</li>
+<li><strong>Une absence d’étude n’est pas une preuve d’absence.</strong> Elle s’écrit « aucune étude trouvée dans telles bases, à telle date ».</li>
+</ul>
+<p>Les sources sont en lien dans le texte. Les bases sans lien ou marquées « à confirmer » n’ont pas été ouvertes pendant ce travail.</p></article>
+    </div>
+  </div>
+
+</main>
+<footer>
+  <div class="wrap">
+    <p><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>Synthèse rédigée avec l’aide de l’IA, sans validation médicale. Elle ne remplace pas une consultation.</span></p>
+    <div><a href="../revue/">Méthode et limites</a><a href="../annexes/tableaux-donnees/">Données</a><a href="https://github.com/vincentdesmares/Histamine-intolerance-reaseach-database"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a></div>
+  </div>
+</footer>
+</body>
+</html>

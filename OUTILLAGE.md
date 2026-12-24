@@ -40,16 +40,30 @@ Pour inclure un tableau dans une fiche, ajouter ce bloc et lancer `make all`. Le
 <!-- END:AUTO_TABLE:essais-cliniques -->
 ```
 
-## Site documentaire
+## Site public
+
+[Atlas Histamine](https://vincentdesmares.github.io/Histamine-intolerance-reaseach-database/) est un site statique. GitHub Pages publie le contenu **de la branche `main`, dossier `/docs`**. Le fichier `docs/.nojekyll` préserve les fichiers construits. La publication ne nécessite ni serveur applicatif ni jeton supplémentaire.
+
+Après un changement du contenu ou du thème, installer les dépendances dans un environnement virtuel et reconstruire la version publique.
 
 ```bash
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements-dev.txt
+make all
 make docs-build
+make docs-check
 make docs-serve
 ```
 
-Le site est construit dans `site/`. La navigation de `mkdocs.yml` sélectionne les pages et `extra.downloads` les fichiers téléchargeables. Le script `scripts/docs.py` conserve les chemins relatifs. Les articles téléchargés pour vérification restent hors publication.
+- `make docs-build` régénère entièrement `docs/`. Versionner ce dossier avec les sources à chaque mise à jour. Une modification directe du HTML généré serait écrasée au prochain passage.
+- `make docs-check` construit une seconde copie dans `_site/`, vérifie les liens, les ancres et les téléchargements, puis compare les fichiers à ceux de `docs/`. Le workflow GitHub applique ce contrôle aux demandes de fusion. GitHub Pages assure la publication après fusion.
+- `make docs-serve` lance un serveur de développement. Vérifier également l’affichage étroit, le retour arrière, les filtres et les favoris.
 
-Les demandes de fusion déclenchent une construction stricte du site. La publication est réservée à `main` et suppose que GitHub Actions est la source sélectionnée dans les paramètres Pages.
+### Contenu et confidentialité
+
+La navigation de `mkdocs.yml` sélectionne les pages et `extra.downloads` les fichiers téléchargeables. Le script `scripts/docs.py` conserve les chemins des fiches et publie le README sous `guide/`. Seules ces sources, le thème `explorer/` et les données de l’index public sont intégrés. Les copies d’articles restent hors publication.
+
+Le module `scripts/explorer.py` assemble les fiches et relie les conclusions à leurs études et aux sources du registre. Les sélections thématiques sont définies dans `explorer/atlas.js`. Les thèmes se recoupent. Le champ de recherche interroge cet index local sans transmettre les termes au serveur. Les favoris sont des identifiants stockés par le navigateur dans `localStorage`, sans compte ni synchronisation. Les liens externes renvoient à des sites tiers.
+
+Les polices DM Sans et Newsreader sont hébergées avec le site. Les licences OFL figurent dans `explorer/fonts/`. Les illustrations ont été générées pour cette interface. Elles servent à la navigation et ne constituent aucune recommandation alimentaire ou thérapeutique.

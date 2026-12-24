@@ -37,7 +37,7 @@ LINK_RE = re.compile(r"(!?)\[([^\]]*)\]\(([^)]+)\)")
 HEADING_RE = re.compile(r"^(#{1,6})\s+(.+?)\s*$", re.MULTILINE)
 PARTIE_RE = re.compile(r"partie\s+(\d+)\s+sur\s+(\d+)", re.IGNORECASE)
 
-EXCLUDED_DIRS = {".git", ".github", "site", "_site", "node_modules", "__pycache__", "templates", ".venv", "venv"}
+EXCLUDED_DIRS = {".git", ".github", "site", "_site", "docs", "node_modules", "__pycache__", "templates", ".venv", "venv"}
 
 CSV_SCHEMAS: Dict[str, dict] = {
     "data/essais-cliniques.csv": {

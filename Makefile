@@ -1,4 +1,4 @@
-.PHONY: all check test extract sync registre couverture quantifier pubmed recherche-dao trials trials-update urls docs-serve docs-build
+.PHONY: all check test extract sync registre couverture quantifier pubmed recherche-dao trials trials-update urls docs-serve docs-build docs-check
 
 PYTHON ?= python3
 MKDOCS ?= mkdocs
@@ -58,3 +58,8 @@ docs-serve:
 
 docs-build:
 	$(MKDOCS) build --strict
+	$(PYTHON) scripts/check_site.py docs
+
+docs-check:
+	$(MKDOCS) build --strict --site-dir _site
+	$(PYTHON) scripts/check_site.py _site --compare docs
