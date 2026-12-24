@@ -1,4 +1,4 @@
-"""Contrôles des calculs descriptifs à partir des deux publications."""
+"""Contrôles des calculs descriptifs à partir des publications."""
 
 import csv
 import io
@@ -59,3 +59,30 @@ class BentTests(unittest.TestCase):
         self.assertIn("443 personnes", sortie.getvalue())
         self.assertIn("en moyenne", sortie.getvalue())
         self.assertIn("Écart pour rs10156191", sortie.getvalue())
+
+
+class InsomnieTests(unittest.TestCase):
+    def test_strates_et_effectifs_arrondis(self):
+        for groupe, attendus in {"DAO": [17, 16], "placebo": [19, 18]}.items():
+            self.assertEqual([q.retrouver_effectif(*ligne) for ligne in q.ISI_J28[groupe]], attendus)
+
+    def test_pourcentage_impossible_ou_ambigu(self):
+        for n, taux in [(0, "0"), (10, "-1"), (8, "101"), (3, "25"), (500, "50")]:
+            with self.subTest(n=n, taux=taux), self.assertRaises(ValueError):
+                q.retrouver_effectif(n, taux)
+
+    def test_difference_et_perdus_de_vue(self):
+        bras, (ecart, bas, haut), (minimum, maximum) = q.insomnie()
+        self.assertEqual(bras, {"DAO": (33, 50), "placebo": (37, 51)})
+        self.assertAlmostEqual(ecart, 33 / 50 - 37 / 51)
+        self.assertAlmostEqual(bas, -0.23828024)
+        self.assertAlmostEqual(haut, 0.11222791)
+        scenarios = [(33 + a - 37 - b) / 54 for a in range(5) for b in range(4)]
+        self.assertEqual((minimum, maximum), (min(scenarios), max(scenarios)))
+
+    def test_inversion_des_groupes(self):
+        d, bas, haut = q.difference_proportions(1, 5, 0, 3)
+        inverse, b, h = q.difference_proportions(0, 3, 1, 5)
+        self.assertAlmostEqual(d, -inverse)
+        self.assertAlmostEqual(bas, -h)
+        self.assertAlmostEqual(haut, -b)

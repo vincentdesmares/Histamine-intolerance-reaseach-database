@@ -44,14 +44,14 @@ CSV_SCHEMAS: Dict[str, dict] = {
         "required": [
             "nct_ou_registre", "titre_court", "pays", "phase", "statut",
             "intervention", "comparateur", "promoteur", "effectif", "type_effectif",
-            "date_fin", "type_fin", "resultats_registre", "publication", "fiches_liees",
+            "date_fin", "type_fin", "resultats_registre", "publication", "prepublication", "fiches_liees",
             "derniere_verification", "url",
         ],
         "pk": "nct_ou_registre",
         "enums": {
-            "type_effectif": {"ACTUAL", "ESTIMATED"},
+            "type_effectif": {"ACTUAL", "ESTIMATED", "NON_RENSEIGNE"},
             "type_fin": {"ACTUAL", "ESTIMATED"},
-            "resultats_registre": {"Oui", "Non"},
+            "resultats_registre": {"Oui", "Non", "Article lié"},
             "statut": TRIAL_STATUSES,
         },
         "file_ref_col": "fiches_liees",
@@ -259,7 +259,11 @@ def run_audit(root: Path) -> dict:
                 if None in row or None in row.values():
                     errors.append(f"[CSV nombre de champs] {csv_rel}:{line_no}")
                     continue
-                required = set(schema["required"]) - {"publication", "doi", "pmcid", "auteurs", "type_publication"}
+                required = set(schema["required"]) - {"publication", "prepublication", "doi", "pmcid", "auteurs", "type_publication"}
+                if csv_rel == "data/essais-cliniques.csv" and row["type_effectif"] == "NON_RENSEIGNE":
+                    required.remove("effectif")
+                    if row["effectif"] or not row["nct_ou_registre"].startswith("ISRCTN"):
+                        errors.append(f"[Effectif incohérent] {csv_rel}:{line_no}")
                 if blanks := sorted(k for k in required if not row[k].strip()):
                     errors.append(f"[CSV champs vides] {csv_rel}:{line_no} : {blanks}")
                 pk_val = (row.get(schema["pk"]) or "").strip()
@@ -285,8 +289,17 @@ def run_audit(root: Path) -> dict:
                 if csv_rel == "data/essais-cliniques.csv":
                     if not re.fullmatch(r"(?:NCT|ISRCTN)\d{8}", pk_val) or not row["url"].endswith("/" + pk_val):
                         errors.append(f"[Registre incohérent] {csv_rel}:{line_no} : {pk_val}")
-                    if row["publication"] and not row["publication"].startswith("https://"):
-                        errors.append(f"[Publication invalide] {pk_val}")
+                    if row["type_effectif"] != "NON_RENSEIGNE" and not row["effectif"].isdigit():
+                        errors.append(f"[Effectif invalide] {pk_val}")
+                    if row["resultats_registre"] == "Article lié" and (
+                        not pk_val.startswith("ISRCTN") or not row["publication"]
+                    ):
+                        errors.append(f"[Lien de résultats incohérent] {pk_val}")
+                    if row["publication"] and row["publication"] == row["prepublication"]:
+                        errors.append(f"[Article et prépublication identiques] {pk_val}")
+                    for field in ("publication", "prepublication"):
+                        if row[field] and not row[field].startswith("https://"):
+                            errors.append(f"[Lien invalide] {pk_val} : {field}")
                 ref_col = schema.get("file_ref_col")
                 if ref_col:
                     refs = [r.strip() for r in (row.get(ref_col) or "").split(";") if r.strip()]

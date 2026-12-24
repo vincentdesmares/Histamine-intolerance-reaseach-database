@@ -29,6 +29,10 @@ ClinicalTrials.gov indique si des résultats ont été déposés sur sa platefor
 | [NCT07027943, Espagne](https://clinicaltrials.gov/study/NCT07027943), 108 inclus, fin en décembre 2024 | [Ferrer-Garcia et coll.](https://pmc.ncbi.nlm.nih.gov/articles/PMC12721298/) ont randomisé 108 personnes et en ont analysé 101 selon le protocole. La proportion de participants dont le score d’insomnie s’est amélioré d’au moins un point ne différait pas significativement entre les groupes. |
 | [NCT06710366, Espagne](https://clinicaltrials.gov/study/NCT06710366), 200 nouveau-nés, fin en juin 2024 | [Fortes Marin et coll., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11855045/) ont trouvé au moins un des quatre variants étudiés chez 132 nouveau-nés en bonne santé. Cette observation génétique ne permet pas de diagnostiquer une intolérance. |
 
+Une [prépublication sur la tolérance de la DAO](https://www.medrxiv.org/content/10.1101/2024.12.05.24318468v1) cite [NCT06715163](https://clinicaltrials.gov/study/NCT06715163). Le registre indique 43 personnes incluses. Le [texte de la prépublication](https://www.medrxiv.org/content/10.1101/2024.12.05.24318468v1.full) décrit 30 volontaires sains randomisés et suivis après une prise unique. Aucun événement grave n’est rapporté. L’écart d’effectif reste inexpliqué. Le registre a été rendu public en décembre 2024, après la fin de l’essai en juillet. Cette observation ne permet pas de conclure sur une prise prolongée.
+
+L’[essai de prévention de la migraine](https://www.isrctn.com/pdf/ISRCTN10091019) s’est terminé en janvier 2013. Il a été enregistré en décembre 2016. La fiche de registre renvoie à une publication sans indiquer d’effectif. Le [résumé de l’article](https://pubmed.ncbi.nlm.nih.gov/29475774/) donne 100 personnes randomisées. Le registre retient notamment les heures de céphalée **par mois**, tandis que le résumé rapporte la durée moyenne des crises. L’enregistrement tardif ne permet pas de vérifier quel critère avait été retenu avant les inclusions.
+
 Pour trois autres études, la recherche par identifiant exact dans [Europe PMC](https://europepmc.org/) le 24 décembre 2026 n’a retrouvé aucun article. Une publication qui omet le numéro de registre peut échapper à cette recherche. On ne peut en déduire le sens des résultats.
 
 - [NCT07397962, Hohenheim](https://clinicaltrials.gov/study/NCT07397962) a comparé un mélange de probiotiques au placebo chez 54 participants pendant quatre semaines. L’essai s’est terminé le 25 juillet 2025. La première mise en ligne de la fiche date du 9 février 2026, après la fin de l’essai.
@@ -43,6 +47,8 @@ Le 24 décembre 2026, la recherche de l’expression exacte `"histamine intolera
 - [NCT05676346](https://clinicaltrials.gov/study/NCT05676346), terminée le 24 janvier 2023, portait sur 100 personnes souffrant de troubles urinaires. [Ponce Díaz-Reixa et coll., 2023](https://pubmed.ncbi.nlm.nih.gov/37959335/) ont retrouvé au moins un allèle minoritaire parmi les quatre variants étudiés chez 88 % des participants. Sans groupe témoin, cette fréquence ne permet pas de dire si ces variants sont plus courants chez ces patients.
 
 Cette recherche ciblée peut manquer des études décrites sous un autre nom. Le tableau inclut aussi des études sur des maladies voisines repérées dans le dossier. L’effectif du registre correspond aux inclusions déclarées et peut différer de l’effectif analysé dans l’article.
+
+La [recherche complémentaire sur la DAO orale](../revue/dao-orale.md) a ajouté le suivi de la tolérance à dose unique et de la migraine. Les registres et les publications sont comptés séparément.
 
 ## Questions à garder ouvertes
 

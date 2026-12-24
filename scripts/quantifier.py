@@ -3,7 +3,8 @@
 
 import csv
 from collections import Counter
-from math import ceil, sqrt
+from decimal import Decimal, ROUND_HALF_UP
+from math import ceil, hypot, sqrt
 from pathlib import Path
 from statistics import NormalDist
 
@@ -68,6 +69,51 @@ def wilson(cas, total):
     return (centre - rayon) / denominateur, (centre + rayon) / denominateur
 
 
+# Ferrer-Garcia et al. (PMC12721298), tableau 4, ISI à J28.
+# Conserver la précision affichée et les deux schémas de prise.
+ISI_J28 = {"DAO": [(24, "70.8"), (26, "61.5")], "placebo": [(26, "73.1"), (25, "72")]}
+
+
+def retrouver_effectif(total, pourcentage):
+    """Retrouve l'unique effectif compatible avec un pourcentage publié arrondi."""
+    cible = Decimal(pourcentage)
+    if total < 1 or not 0 <= cible <= 100:
+        raise ValueError("Effectif ou pourcentage hors limites.")
+    compatibles = [
+        n for n in range(total + 1)
+        if (Decimal(100 * n) / total).quantize(cible, rounding=ROUND_HALF_UP) == cible
+    ]
+    if len(compatibles) != 1:
+        raise ValueError(f"{pourcentage} % sur {total} ne désigne pas un effectif unique.")
+    return compatibles[0]
+
+
+def difference_proportions(a, na, b, nb):
+    """Écart brut et IC à 95 % de Newcombe, méthode 10 (PMID 9595617)."""
+    la, ua = wilson(a, na)
+    lb, ub = wilson(b, nb)
+    pa, pb = a / na, b / nb
+    d = pa - pb
+    return d, d - hypot(pa - la, ub - pb), d + hypot(ua - pa, pb - lb)
+
+
+def insomnie():
+    # Deux groupes indépendants. La figure 1 donne 54 randomisés par groupe.
+    bras = {}
+    for nom, strates in ISI_J28.items():
+        cas = sum(retrouver_effectif(n, pct) for n, pct in strates)
+        total = sum(n for n, _ in strates)
+        bras[nom] = cas, total
+    a, na = bras["DAO"]
+    b, nb = bras["placebo"]
+    if (na, nb) != (50, 51):
+        raise ValueError("Discordance avec les effectifs analysés de la figure 1.")
+    ecart = difference_proportions(a, na, b, nb)
+    # Bornes descriptives parmi tous les randomisés, sans supposer un mécanisme de sortie.
+    extremes = (a - (b + 54 - nb)) / 54, ((a + 54 - na) - b) / 54
+    return bras, ecart, extremes
+
+
 def main():
     print("Duelo et al. (2024), PMC11054051, tableaux 3 et 4")
     with TABLEAU_4.open(encoding="utf-8", newline="") as fichier:
@@ -98,6 +144,15 @@ def main():
           "30 cas plausibles en moyenne. Cette projection ne garantit pas ce nombre de cas. "
           "La série ne mesure pas la prévalence en population générale. "
           "La puissance statistique reste à calculer.")
+
+    print("\nFerrer-Garcia et al. (2026), PMC12721298, insomnie, tableau 4 et figure 1")
+    bras, (d, bas, haut), (minimum, maximum) = insomnie()
+    for nom, (n, total) in bras.items():
+        print(f"{nom} — baisse d’au moins un point de l’ISI à J28, {n}/{total} ({100*n/total:.2f} %)".replace(".", ","))
+    print(f"DAO moins placebo en points de pourcentage, {100*d:.2f}, "
+          f"IC à 95 % de Newcombe [{100*bas:.2f} à {100*haut:.2f}]".replace(".", ","))
+    print(f"Scénarios extrêmes sur les 108 randomisés, de {100*minimum:.2f} à "
+          f"{100*maximum:.2f} points (hors incertitude d’échantillonnage)".replace(".", ","))
 
 
 if __name__ == "__main__":

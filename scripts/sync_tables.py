@@ -51,8 +51,14 @@ def render_essais(rows: list[dict[str, str]], link_prefix: str = "../") -> str:
     ]
     for r in rows:
         number = esc(r["effectif"]) + (" prévus" if r["type_effectif"] == "ESTIMATED" else " inclus")
+        if r["type_effectif"] == "NON_RENSEIGNE":
+            number = "Non indiqué"
         end = esc(r["date_fin"]) + (" (prévue)" if r["type_fin"] == "ESTIMATED" else "")
-        article = f"[Article]({r['publication']})" if r["publication"] else "—"
+        article = ", ".join(
+            f"[{label}]({r[key]})"
+            for key, label in (("publication", "Article"), ("prepublication", "Prépublication"))
+            if r.get(key)
+        ) or "—"
         lines.append(
             f"| [{r['nct_ou_registre']}]({r['url']}) | {esc(r['titre_court'])} ({esc(r['pays'])}) | "
             f"`{esc(r['statut'])}` | {number} | {end} | {esc(r['resultats_registre'])} | "
@@ -109,13 +115,14 @@ def build_dashboard(root: Path) -> str:
 
     statut_counts = Counter(r["statut"] for r in essais)
     linked = sum(bool(r["publication"]) for r in essais)
+    preprints = sum(bool(r["prepublication"]) for r in essais)
     lines = [
         "# Études, registres et données pharmacologiques",
         "",
         "> Cette sélection documentaire ne remplace pas un avis médical. Ne modifiez aucun traitement sur cette base.",
         "",
         f"- [Études clés](../data/etudes.csv) — {len(etudes)} publications avec résultats et limites.",
-        f"- [Registres](../data/essais-cliniques.csv) — {len(essais)} études suivies, dont {linked} avec un article de résultats identifié.",
+        f"- [Registres](../data/essais-cliniques.csv) — {len(essais)} études suivies, dont {linked} avec un article de résultats. Le tableau distingue aussi {preprints} prépublication{'s' if preprints != 1 else ''}.",
         f"- [Pharmacologie](../data/medicaments.csv) — {len(meds)} observations avec leurs sources.",
         "",
         "Ces ensembles se recoupent. Pour les actualiser, modifier les CSV puis lancer `make sync`.",
@@ -130,8 +137,8 @@ def build_dashboard(root: Path) -> str:
         "",
         "## 2. Registres et publications",
         "",
-        "L’effectif et la date de fin sont ceux du registre. Un tiret signifie qu’aucun lien avec un article "
-        "de résultats n’a été établi ici. L’absence de résultats déposés au registre n’exclut pas une publication. "
+        "L’effectif et la date de fin sont ceux du registre. Pour ISRCTN, « Article lié » signale un renvoi bibliographique. Un tiret signifie qu’aucun rapport "
+        "de résultats n’a été identifié ici. L’absence de résultats déposés au registre n’exclut pas une publication. "
         "Les rapprochements avec les articles sont manuels. [Méthode](../synthese-clinique/07-essais-en-cours.md)",
         "",
         " · ".join(f"`{k}` {v}" for k, v in statut_counts.most_common()),

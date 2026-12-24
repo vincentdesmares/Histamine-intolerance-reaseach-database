@@ -1,11 +1,16 @@
 # Revue du dossier
 
-Ce dossier porte la relecture du travail de recherche : ce qui a été vérifié, comment, par qui, et
-ce qui reste ouvert. Il existe parce qu'un dossier entièrement sourcé peut être faux — les liens
-tiennent, les identifiants existent, les auteurs sont les bons, et les phrases concluent plus que
-les études.
+Chaque contrôle porte sur une version précise du texte et sur les sources consultées. Il aide à repérer les chiffres inexacts et les conclusions qui dépassent ce que l’étude permet d’affirmer. La relecture a été faite avec des IA, sans validation médicale.
 
-La [relecture du 24 décembre](2026-12-24-relecture.md) actualise plusieurs conclusions du 23. Le verdict et les fiches du premier passage restent des archives datées. Les tableaux à la racine de ce dossier suivent la version courante.
+## Mise à jour du 24 décembre 2026
+
+La [revue sur la DAO orale](dao-orale.md) examine neuf publications retenues parmi 94 notices. Son [protocole](protocole-dao-orale.md) précise la population, le comparateur et le critère choisis avant cette nouvelle recherche. Les [requêtes](requetes-dao.json), le [journal de recherche](journal-de-recherche.tsv), les [décisions sur les publications](selection-dao.tsv) et le [tri des registres](registres-dao.tsv) permettent de suivre la sélection.
+
+À l’issue de cette mise à jour, **104 des 333 lignes comportant des liens externes** ont un verdict. Pour 102 lignes, la lecture concorde avec le texte. Deux lignes ont été classées hors portée. Il reste 229 lignes à examiner. Les 15 lignes prioritaires ainsi que les 57 lignes sourcées des fiches diagnostic (19), traitements (24) et alimentation (14) sont concordantes. Le registre ne recense pas toutes les phrases du dossier.
+
+Les [repères de lecture](lectures-cliniques.tsv) documentent les 67 contrôles ajoutés lors de cette passe. Chaque repère indique la partie consultée, parfois le résumé seul. Pour 12 lignes, deux lectures ont été confrontées, l’une avec les chiffres masqués et l’autre à partir des sources seules. Les autres contrôles reposent sur une lecture directe ou sur les sources seules. La colonne `passe` des [verdicts](verifications.tsv) distingue les méthodes.
+
+Le [premier bilan du 24 décembre](2026-12-24-relecture.md) conserve les chiffres de la version précédente. Les verdicts restent dans l’historique quand une phrase change. Pour connaître la couverture de la version courante, lancer `make couverture`.
 
 ## Ce qu'il y a dedans
 

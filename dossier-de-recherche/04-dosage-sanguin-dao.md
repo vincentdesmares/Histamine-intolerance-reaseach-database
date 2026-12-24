@@ -17,7 +17,9 @@ Dans l’[étude rétrospective d’Arih et coll. (2023)](https://pubmed.ncbi.nl
 
 La deuxième comparaison se rapproche de la question posée en consultation. L’écart de spécificité illustre l’effet du choix des témoins. Ces valeurs mesurent l’accord avec une définition clinique interne, sans référence diagnostique indépendante.
 
-En Suède, [van Odijk et coll. (2023)](https://pubmed.ncbi.nlm.nih.gov/37447214/) trouvent 44 % des 1 051 adultes sous le seuil de normalité proposé, sans association détectée avec les symptômes déclarés après des aliments riches en histamine. Cela ne signifie pas que tous ces adultes étaient asymptomatiques.
+En Suède, [van Odijk et coll. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10346277/) rapportent une activité inférieure à 10 U/mL chez 44 % des 1 051 adultes testés. Pour les symptômes attribués aux aliments riches en histamine, les médianes de DAO sont de 11,9 U/mL chez les personnes rapportant au moins un symptôme contre 11,2 chez les autres (tableau 4, p = 0,215). L’analyse des symptômes respiratoires pris séparément donne un autre résultat. Ces symptômes sont plus fréquents sous 3 U/mL qu’à partir de 10 U/mL (8,3 % contre 1,9 %, p = 0,03, section 3.4).
+
+Ces comparaisons posent deux questions différentes. La première compare les médianes selon la présence de symptômes. La seconde compare les fréquences d’un symptôme particulier selon deux classes d’activité. Cette dernière observation parmi plusieurs analyses reste à confirmer. Les méthodes annoncent 936 personnes pour l’analyse alimentaire, mais le dénominateur de certains pourcentages reste incertain. Aucun de ces résultats ne valide un seuil diagnostique individuel.
 
 ## Trois mesures différentes
 

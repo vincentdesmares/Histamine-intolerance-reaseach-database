@@ -32,6 +32,10 @@ extra:
     - revue/journal-de-recherche.tsv
     - revue/registre.tsv
     - revue/verifications.tsv
+    - revue/lectures-cliniques.tsv
+    - revue/selection-dao.tsv
+    - revue/registres-dao.tsv
+    - revue/requetes-dao.json
 validation:
   links:
     anchors: warn
@@ -121,6 +125,8 @@ nav:
   - Méthode: methode-de-recherche.md
   - Relecture:
       - Revue du dossier: revue/README.md
+      - DAO orale et symptômes après les repas: revue/dao-orale.md
+      - Protocole de la mise à jour DAO: revue/protocole-dao-orale.md
       - Relecture du 24 décembre 2026: revue/2026-12-24-relecture.md
       - Verdict du 23 décembre 2026: revue/2026-12-23-verdict.md
       - Vérification en aveugle: revue/verification/2026-12-23/adjudication.md

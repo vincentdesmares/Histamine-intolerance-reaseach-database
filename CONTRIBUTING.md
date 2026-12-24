@@ -16,6 +16,12 @@ make couverture
 git diff --check
 ```
 
+## Actualiser la recherche sur la DAO orale
+
+Lancer `make recherche-dao` pour identifier les nouvelles notices et celles qui ne ressortent plus. Consulter le [protocole](revue/protocole-dao-orale.md) avant de trier les résultats. Si la question ou les requêtes changent, dater la nouvelle version avant la recherche. Documenter les écarts dans le [journal](revue/journal-de-recherche.tsv) et conserver les décisions antérieures dans l’historique Git. La disparition d’une notice des résultats ne justifie pas à elle seule son exclusion.
+
+Pour chaque publication retenue, renseigner l’identifiant de l’étude de [data/etudes.csv](data/etudes.csv) dans la [sélection](revue/selection-dao.tsv). Pour les registres, préciser [l’origine de la fiche](revue/registres-dao.tsv) et séparer les prépublications des articles publiés. Lors d’une vérification, relier les [repères de lecture](revue/lectures-cliniques.tsv) aux [verdicts](revue/verifications.tsv) par l’identifiant de la phrase vérifiée.
+
 ## Ajouter une fiche
 
 Utiliser le [modèle](templates/fiche-modele.md) et le nom `NN-slug.md`. Mettre à jour la numérotation de la série, les liens de navigation, le [sommaire](README.md) et la section `nav` de `mkdocs.yml`. Pour un téléchargement public, compléter `extra.downloads`. Vérifier le rendu avec `make docs-build` après [installation de MkDocs](OUTILLAGE.md).
