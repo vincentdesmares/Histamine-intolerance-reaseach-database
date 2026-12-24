@@ -8,6 +8,7 @@ edit_uri: edit/main/
 # MkDocs exige un sous-dossier. Le hook conserve les chemins du dépôt et
 # ne publie que les pages de la navigation et les téléchargements ci-dessous.
 docs_dir: annexes
+site_dir: docs
 hooks:
   - scripts/docs.py
 watch:
@@ -17,6 +18,7 @@ watch:
   - dossier-de-recherche
   - revue
   - data
+  - explorer
 extra:
   downloads:
     - data/essais-cliniques.csv
@@ -42,37 +44,12 @@ validation:
     unrecognized_links: warn
 
 theme:
-  name: material
-  language: fr
-  font: false
-  palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: teal
-      accent: amber
-      toggle:
-        icon: material/brightness-7
-        name: Passer en mode sombre
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: teal
-      accent: amber
-      toggle:
-        icon: material/brightness-4
-        name: Passer en mode clair
-  features:
-    - navigation.tabs
-    - navigation.sections
-    - navigation.top
-    - navigation.footer
-    - search.suggest
-    - search.highlight
-    - content.code.copy
-    - toc.follow
+  name: null
+  custom_dir: explorer
+  static_templates:
+    - 404.html
 
-plugins:
-  - search:
-      lang: fr
+plugins: []
 
 markdown_extensions:
   - admonition
@@ -82,12 +59,15 @@ markdown_extensions:
   - pymdownx.details
   - pymdownx.escapeall:
       hardbreak: true
+  - pymdownx.highlight:
+      use_pygments: false
   - pymdownx.superfences
   - pymdownx.mark
   - attr_list
 
 nav:
-  - Accueil: README.md
+  - Accueil: accueil.md
+  - Guide: README.md
   - Synthèse clinique:
       - 01 — L’essentiel: synthese-clinique/01-essentiel.md
       - 02 — Page pour le médecin: synthese-clinique/02-page-pour-le-medecin.md

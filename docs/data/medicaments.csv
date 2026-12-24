@@ -1,0 +1,16 @@
+molecule,modele_source,observation,limite,sources
+Chloroquine,"DAO humaine purifiée, in vitro",Inhibition de > 90 % dans cet essai,Résumé de congrès. Aucune prédiction individuelle.,PMC4127955
+Acide clavulanique,"DAO humaine purifiée, in vitro",Inhibition de > 90 % dans cet essai,Résumé de congrès. Aucune prédiction individuelle.,PMC4127955
+Cimétidine,"DAO humaine purifiée, in vitro",Inhibition de environ 50 % dans cet essai,Résumé de congrès. Aucune prédiction individuelle.,PMC4127955
+Vérapamil,"DAO humaine purifiée, in vitro",Inhibition de environ 50 % dans cet essai,Résumé de congrès. Aucune prédiction individuelle.,PMC4127955
+Isoniazide,"DAO humaine purifiée, in vitro",Inhibition de > 20 % dans cet essai,"Une série décrit aussi huit intoxications après du poisson, sans isoler le rôle du médicament.",PMC4127955;PMID:16357449
+Métamizole,"DAO humaine purifiée, in vitro",Inhibition de > 20 % dans cet essai,Résumé de congrès. Aucune prédiction individuelle.,PMC4127955
+Acétylcystéine,"DAO humaine purifiée, in vitro",Inhibition de > 20 % dans cet essai,Résumé de congrès. Aucune prédiction individuelle.,PMC4127955
+Amitriptyline,"DAO humaine purifiée, in vitro",Inhibition de > 20 % dans cet essai,Résumé de congrès. Aucune prédiction individuelle.,PMC4127955
+Morphine,"Activation de MRGPRX2, revue, tableau 1","EC50 rapportée de 4,5 à 7 µmol/L",Dépend du modèle. Ce n’est ni une concentration à viser ni un seuil de réaction clinique.,PMID:34421893
+Vancomycine,"Activation de MRGPRX2, revue, tableau 1",EC50 rapportée de environ 60 µg/mL,Dépend du modèle. Ce n’est ni une concentration à viser ni un seuil de réaction clinique.,PMID:34421893
+Ciprofloxacine,"Activation de MRGPRX2, revue, tableau 1","EC50 rapportée de 6,8 µg/mL",Dépend du modèle. Ce n’est ni une concentration à viser ni un seuil de réaction clinique.,PMID:34421893
+Rocuronium,"Activation de MRGPRX2, revue, tableau 1",EC50 rapportée de 261 µg/mL,Dépend du modèle. Ce n’est ni une concentration à viser ni un seuil de réaction clinique.,PMID:34421893
+Indométacine (AINS),23 volontaires sains,Augmentation de la perméabilité intestinale,"Aucune conclusion sur une intolérance, ni sur tous les AINS.",PMID:29897814
+Vin rouge (exposition alimentaire),Personnes ayant mal toléré le vin,Symptômes chez 22 des 28 patients,Les effets de l’alcool et des autres composés ne sont pas séparés.,PMID:8005453
+Amodiaquine,Étude structurale de la HNMT,Occupation du site de liaison de l’histamine et inhibition enzymatique,Pas de test clinique dans cette indication.,PMID:16168438

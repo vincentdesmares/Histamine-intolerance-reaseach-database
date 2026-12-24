@@ -6,6 +6,8 @@ Quelles données permettent d’attribuer des symptômes après un repas à l’
 
 ## Par où commencer
 
+**[Explorer la base sur Atlas Histamine][atlas]** · Recherche, filtres et favoris
+
 - Pour comprendre les symptômes et préparer une consultation, lire [l’essentiel](synthese-clinique/01-essentiel.md) et [la page pour le médecin](synthese-clinique/02-page-pour-le-medecin.md).
 - Pour comparer les études, consulter [les résultats et leurs limites](annexes/tableaux-donnees.md) ou [l’index des sources](annexes/index-sources.md).
 - Pour explorer les mécanismes, partir des [six hypothèses](dossier-de-recherche/19-hypotheses.md) et du [projet d’étude](dossier-de-recherche/21-experience-proposee.md).
@@ -77,3 +79,5 @@ Les [études clés](data/etudes.csv), [registres et publications associées](dat
 - Une grande partie des études a été lue en résumé et non en texte complet. Le détail est dans [le journal de la synthèse](synthese-clinique/08-journal-et-limites.md) et dans [la méthode du dossier](dossier-de-recherche/24-methode-sources-limites.md).
 - Le dossier de recherche est une lecture narrative, pas une revue systématique. Il signale ce qui est établi, ce qui est inféré et ce qui reste une hypothèse.
 - Embase, Web of Science, Scopus, la Cochrane Library et plusieurs bases nationales n’ont pas pu être interrogées.
+
+[atlas]: https://vincentdesmares.github.io/Histamine-intolerance-reaseach-database/

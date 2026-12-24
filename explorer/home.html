@@ -1,0 +1,66 @@
+{% set data = config.extra.catalogue %}
+<div id="home">
+  <div class="hero">
+    <div class="wrap">
+      <div class="intro">
+        <p class="eyebrow">Base de recherche ouverte</p>
+        <h1>Intolérance à <em>l’histamine</em></h1>
+        <p class="lead">Découvrez ce que montrent les études sur les symptômes, le diagnostic et les traitements.</p>
+      </div>
+      <div class="plate" aria-hidden="true">
+        <img src="tomate.webp" width="1100" height="733" fetchpriority="high" alt="">
+        <svg class="formula" viewBox="0 0 218 90" fill="currentColor">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+            <path d="M25 51 35 21h25M37 27h22M76 29l8 24-30 22-21-15M76 52 54 68M84 53l33-19 34 19 24-14"/>
+          </g>
+          <text x="1" y="61">HN</text><text x="62" y="27">N</text><text x="177" y="40">NH₂</text>
+        </svg>
+        <span class="caption">Histamine <i></i> C₅H₉N₃</span>
+      </div>
+      <div id="search-slot">
+        <form class="search" role="search" id="search">
+          {{ icon('search') }}
+          <input type="search" autocomplete="off" aria-label="Rechercher dans la base" placeholder="Rechercher un aliment, une étude, un symptôme…" id="query">
+          <kbd aria-hidden="true">/</kbd>
+          <button type="button" aria-label="Effacer la recherche" id="clear" hidden>{{ icon('close') }}</button>
+        </form>
+      </div>
+      <div class="numbers">
+        <a href="#fiches">{{ icon('book') }} {{ data.articles|length }} fiches</a>
+        <a href="#etudes">{{ icon('article') }} {{ data.studies|length }} études</a>
+        <a href="#essais">{{ icon('trial') }} {{ data.trials|length }} essais cliniques</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap section" id="discover">
+    <div class="row">
+      <h2>Explorer par thème</h2><a href="#fiches">Toutes les fiches {{ icon('arrow') }}</a>
+    </div>
+    <div id="topics"></div>
+    <noscript><a href="guide/">Consulter le sommaire de toutes les fiches</a></noscript>
+  </div>
+  <div class="wrap section featured">
+    <div class="row">
+      <h2>Ce que disent les études</h2><a href="#conclusions">Toutes les conclusions {{ icon('arrow') }}</a>
+    </div>
+    <div id="highlights"></div>
+    <p class="muted">L’appréciation de la certitude reste provisoire. <a href="revue/">Comprendre la méthode</a></p>
+  </div>
+</div>
+<section class="wrap section" id="browse" hidden>
+  <a class="back" href="./">← Explorer</a>
+  <div class="row"><h1 id="heading"></h1><a id="download" hidden>Télécharger</a></div>
+  <p id="description"></p>
+  <div id="tools"><div id="search-area"></div><div id="filters"></div></div>
+  <div id="types" aria-label="Type de contenu"></div>
+  <p class="muted" id="count" role="status"></p>
+  <div id="results"></div>
+</section>
+<dialog aria-labelledby="modal-heading">
+  <div class="modal-top">
+    <div id="action"></div>
+    <button class="close" aria-label="Fermer">{{ icon('close') }}</button>
+  </div>
+  <div id="detail"></div>
+</dialog>
+<script id="data" type="application/json">{{ index_json|safe }}</script>

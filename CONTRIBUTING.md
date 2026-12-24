@@ -22,6 +22,10 @@ Lancer `make recherche-dao` pour identifier les nouvelles notices et celles qui 
 
 Pour chaque publication retenue, renseigner l’identifiant de l’étude de [data/etudes.csv](data/etudes.csv) dans la [sélection](revue/selection-dao.tsv). Pour les registres, préciser [l’origine de la fiche](revue/registres-dao.tsv) et séparer les prépublications des articles publiés. Lors d’une vérification, relier les [repères de lecture](revue/lectures-cliniques.tsv) aux [verdicts](revue/verifications.tsv) par l’identifiant de la phrase vérifiée.
 
+## Actualiser la version publique
+
+Pour tout changement de contenu ou du thème, exécuter `make docs-build`, puis `make docs-check` après [installation de MkDocs](OUTILLAGE.md). Inclure la version régénérée de `docs/` dans la même demande de fusion. GitHub Pages publie ce dossier sur `main`.
+
 ## Ajouter une fiche
 
-Utiliser le [modèle](templates/fiche-modele.md) et le nom `NN-slug.md`. Mettre à jour la numérotation de la série, les liens de navigation, le [sommaire](README.md) et la section `nav` de `mkdocs.yml`. Pour un téléchargement public, compléter `extra.downloads`. Vérifier le rendu avec `make docs-build` après [installation de MkDocs](OUTILLAGE.md).
+Utiliser le [modèle](templates/fiche-modele.md) et le nom `NN-slug.md`. Mettre à jour la numérotation de la série, les liens de navigation, le [sommaire](README.md) et la section `nav` de `mkdocs.yml`. Pour un téléchargement public, compléter `extra.downloads`. Vérifier son classement thématique dans `explorer/atlas.js`.

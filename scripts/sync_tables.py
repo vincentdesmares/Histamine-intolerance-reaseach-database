@@ -25,7 +25,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EXCLUDED_DIRS = {".git", ".github", "site", "_site", "node_modules", "__pycache__", ".venv", "venv"}
+EXCLUDED_DIRS = {".git", ".github", "site", "_site", "docs", "node_modules", "__pycache__", ".venv", "venv"}
 
 
 def esc(val: str) -> str:
