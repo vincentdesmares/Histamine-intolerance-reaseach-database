@@ -35,5 +35,5 @@ Quatre essais terminés et muets, dont trois portés par des fabricants, cela d�
 ---
 
 Précédent : [Les diagnostics voisins qui expliqueraient une partie des cas](17-diagnostics-voisins.md)\
-Suivant : [Les quatre hypothèses encore debout](19-hypotheses.md)\
+Suivant : [Les six hypothèses encore debout](19-hypotheses.md)\
 [Sommaire](../README.md)

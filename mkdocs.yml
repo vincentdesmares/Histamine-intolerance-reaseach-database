@@ -1,0 +1,107 @@
+site_name: Intolérance à l’histamine — Base de recherche
+site_description: Base documentaire critique sur les mécanismes, tests, traitements et essais cliniques de l’intolérance à l’histamine.
+site_url: https://vincentdesmares.github.io/histamine-intolerance-reaseach-database/
+repo_url: https://github.com/vincentdesmares/histamine-intolerance-reaseach-database
+repo_name: vincentdesmares/histamine-intolerance-reaseach-database
+edit_uri: edit/main/
+
+# Garde l'arborescence GitHub intacte sans déplacer aucun fichier Markdown
+docs_dir: .
+exclude_docs: |
+  scripts/
+  data/
+  templates/
+  .github/
+  OUTILLAGE.md
+  CONTRIBUTING.md
+  Makefile
+  requirements-dev.txt
+  *.py
+  *.csv
+  *.bib
+  *.json
+  *.yml
+  *.yaml
+
+theme:
+  name: material
+  language: fr
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Passer en mode sombre
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Passer en mode clair
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+plugins:
+  - search:
+      lang: fr
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.mark
+  - attr_list
+
+nav:
+  - Accueil: README.md
+  - Synthèse clinique:
+      - 01 — L’essentiel: synthese-clinique/01-essentiel.md
+      - 02 — Page pour le médecin: synthese-clinique/02-page-pour-le-medecin.md
+      - 03 — Diagnostic (valeur des tests): synthese-clinique/03-diagnostic.md
+      - 04 — Traitements: synthese-clinique/04-traitements.md
+      - 05 — Alimentation: synthese-clinique/05-alimentation.md
+      - 06 — Travaux par pays: synthese-clinique/06-travaux-par-pays.md
+      - 07 — Essais en cours: synthese-clinique/07-essais-en-cours.md
+      - 08 — Journal et limites: synthese-clinique/08-journal-et-limites.md
+  - Dossier de recherche:
+      - 01 — Où la recherche est bloquée: dossier-de-recherche/01-ou-la-recherche-est-bloquee.md
+      - 02 — Mécanisme supposé: dossier-de-recherche/02-mecanisme-suppose.md
+      - 03 — Le résultat qui casse le modèle: dossier-de-recherche/03-resultat-qui-casse-le-modele.md
+      - 04 — Dosage sanguin de la DAO: dossier-de-recherche/04-dosage-sanguin-dao.md
+      - 05 — Génétique: dossier-de-recherche/05-genetique.md
+      - 06 — Cofacteurs: dossier-de-recherche/06-cofacteurs.md
+      - 07 — Bactéries: dossier-de-recherche/07-bacteries.md
+      - 08 — Production endogène (HDC): dossier-de-recherche/08-production-endogene-hdc.md
+      - 09 — Dégranulation sans IgE (MRGPRX2): dossier-de-recherche/09-degranulation-sans-ige.md
+      - 10 — HNMT: dossier-de-recherche/10-hnmt.md
+      - 11 — Terrains: dossier-de-recherche/11-terrains.md
+      - 12 — Substrats: dossier-de-recherche/12-substrats.md
+      - 13 — Voie par voie: dossier-de-recherche/13-voie-par-voie.md
+      - 14 — En pratique: dossier-de-recherche/14-en-pratique.md
+      - 15 — Contradictions: dossier-de-recherche/15-contradictions.md
+      - 16 — Sources chinoises: dossier-de-recherche/16-sources-chinoises.md
+      - 17 — Diagnostics voisins: dossier-de-recherche/17-diagnostics-voisins.md
+      - 18 — Solidité de la littérature: dossier-de-recherche/18-solidite-de-la-litterature.md
+      - 19 — Hypothèses encore debout: dossier-de-recherche/19-hypotheses.md
+      - 20 — Pistes thérapeutiques: dossier-de-recherche/20-pistes-therapeutiques.md
+      - 21 — Expérience proposée: dossier-de-recherche/21-experience-proposee.md
+      - 22 — Audit des sources mondiales: dossier-de-recherche/22-audit-des-sources-mondiales.md
+      - 23 — Questions ouvertes: dossier-de-recherche/23-questions-ouvertes.md
+      - 24 — Méthode, sources et limites: dossier-de-recherche/24-methode-sources-limites.md
+  - Méthode: methode-de-recherche.md
+  - Base de données:
+      - Tableaux de données (CSV): annexes/tableaux-donnees.md
+      - Index des sources extraites: annexes/index-sources.md

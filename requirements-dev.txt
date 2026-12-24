@@ -1,0 +1,3 @@
+# Les scripts Python dans scripts/ utilisent uniquement la bibliothèque standard Python (>= 3.10).
+# Ces dépendances servent uniquement à générer et prévisualiser le site statique MkDocs.
+mkdocs-material>=9.5.0
