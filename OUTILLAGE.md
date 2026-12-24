@@ -12,21 +12,22 @@ make quantifier
 
 | Commande | Effet |
 | --- | --- |
-| `make check` | Contrôle les fiches et CSV, les annexes, la bibliographie, le registre des affirmations et les liens vers les conclusions. Échoue si les fichiers générés sont obsolètes. |
+| `make check` | Contrôle les fiches et CSV, les annexes, la bibliographie, la sélection sur la DAO orale, le registre des affirmations et les liens vers les conclusions. Échoue si les fichiers générés sont obsolètes. |
 | `make test` | Lance les tests hors ligne, avec des réponses simulées pour les API. |
 | `make all` | Régénère les tableaux, les références et le registre, puis lance les contrôles. Les conclusions et les verdicts restent manuels. |
 | `make sync` | Régénère les [tableaux](annexes/tableaux-donnees.md) et les blocs délimités par les marqueurs ci-dessous. |
 | `make extract` | Reconstruit [l’inventaire](data/sources_extraites.csv), [l’index](annexes/index-sources.md) et [le BibTeX](data/references.bib) à partir des liens et du cache local. |
 | `make registre` | Actualise les identifiants et emplacements des lignes sourcées de la revue. |
 | `make couverture` | Distingue concordances, autres verdicts, lignes sans vérification et anciens identifiants. |
-| `make quantifier` | Reproduit les calculs des fiches [5](dossier-de-recherche/05-genetique.md) et [21](dossier-de-recherche/21-experience-proposee.md). |
+| `make quantifier` | Reproduit les calculs des fiches [5](dossier-de-recherche/05-genetique.md), [21](dossier-de-recherche/21-experience-proposee.md) et le [recalcul du critère de sommeil à J28](revue/dao-orale.md). |
 
 Le registre repère les lignes qui contiennent un lien externe. Un chiffre sans lien sur sa propre ligne, par exemple dans une cellule sous un paragraphe sourcé, peut lui échapper. L’inventaire compte les URL distinctes. Plusieurs liens peuvent mener à la même étude. Le BibTeX réunit les liens dont la notice a le même PMID. Les autres URL conservent une entrée générique. Il faut encore repérer manuellement les publications multiples sur une même cohorte.
 
 ## Actualisations nécessitant le réseau
 
 - `make pubmed` résout les identifiants PMC dans NCBI ESummary puis récupère les notices PubMed par lots avec EFetch. Le [cache](data/pubmed.csv) contient uniquement des métadonnées. L’année vient du numéro de la revue quand elle est disponible. La publication en ligne peut être antérieure. Certains documents de PMC n’ont pas de PMID.
-- `make trials` compare le [tableau des études enregistrées](data/essais-cliniques.csv) à ClinicalTrials.gov v2 sans le modifier. `make trials-update` écrit seulement si toutes les fiches NCT ont été consultées avec succès. Les dates et les effectifs sont marqués `ACTUAL` ou `ESTIMATED`. La date de fin est celle de l’étude entière. Les colonnes `resultats_registre` et `publication` remplacent l’ancien champ ambigu `resultats_publies`. La première reflète le dépôt au registre. La seconde porte une URL d’article de résultats confirmé manuellement. Un champ vide signifie que le lien reste à établir.
+- `make recherche-dao` relance les [trois requêtes](revue/requetes-dao.json) et compare les identifiants de chaque base avec la [sélection](revue/selection-dao.tsv) et les [enregistrements](revue/registres-dao.tsv) d’origine « requête ». Les écarts sont signalés sans réécriture. La commande relaie les avertissements de PubMed et échoue en cas de réponse incomplète. Elle ne repère pas les corrections apportées à une notice qui conserve son identifiant.
+- `make trials` compare le [tableau des études enregistrées](data/essais-cliniques.csv) à ClinicalTrials.gov v2 sans le modifier. `make trials-update` écrit seulement si toutes les fiches NCT ont été consultées avec succès. Les dates et les effectifs sont marqués `ACTUAL` ou `ESTIMATED`. La date de fin est celle de l’étude entière. Pour ISRCTN, `NON_RENSEIGNE` indique un effectif absent et impose une cellule vide. Le champ `resultats_registre` précise si des résultats ont été déposés. La valeur « Article lié » signale un lien bibliographique sur ISRCTN. Les colonnes `publication` et `prepublication` distinguent les deux types de diffusion après vérification manuelle. Une cellule vide signifie que le lien reste à établir.
 - Le premier jour du mois, `.github/workflows/watch-trials.yml` signale les changements des NCT suivis. La vérification d’ISRCTN, la recherche de nouveaux essais, l’identification des publications et la mise à jour des textes restent manuelles. Les erreurs de consultation font échouer la veille.
 - `make urls` teste la disponibilité HTTP. Une réponse HTTP valide ne démontre ni l’accès au texte, ni l’accord avec l’affirmation.
 

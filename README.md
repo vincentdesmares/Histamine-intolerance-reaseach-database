@@ -13,11 +13,15 @@ Quelles données permettent d’attribuer des symptômes après un repas à l’
 
 ## Ce que permettent de conclure les études
 
-- **Une activité basse de la diamine oxydase (DAO) dans le sang ne suffit pas au diagnostic.** Dans une [cohorte suédoise de 1 051 adultes](https://pubmed.ncbi.nlm.nih.gov/37447214/), 44 % étaient sous le seuil de normalité proposé. Les chercheurs n’ont pas trouvé d’association avec les symptômes déclarés après des aliments riches en histamine. [Détail](dossier-de-recherche/04-dosage-sanguin-dao.md)
+- **Une activité basse de la diamine oxydase (DAO) dans le sang ne suffit pas au diagnostic.** Dans une [cohorte suédoise de 1 051 adultes](https://pmc.ncbi.nlm.nih.gov/articles/PMC10346277/), 44 % avaient une activité inférieure au seuil proposé de 10 U/mL. La médiane ne différait pas significativement entre les personnes signalant des symptômes après des aliments riches en histamine et les autres. [Détail des analyses](dossier-de-recherche/04-dosage-sanguin-dao.md)
 - **La cause des symptômes reste souvent incertaine.** À [Munich](https://pubmed.ncbi.nlm.nih.gov/37648152/), parmi 59 patients, 37 ont signalé des symptômes sous placebo. Quatre ont eu des signes objectifs sous histamine seule, qualifiés de « plausibles » par les auteurs. Ces résultats ne mesurent pas la fréquence du trouble dans la population. [Détail](synthese-clinique/03-diagnostic.md)
 - **Le régime a été peu évalué.** Dans un [essai croisé suédois](https://pmc.ncbi.nlm.nih.gov/articles/PMC11300302/), chez les 18 patients ayant terminé l’étude, les scores de douleurs digestives et de symptômes cutanés étaient plus bas pendant le régime pauvre en histamine. L’absence d’aveugle et les autres différences alimentaires limitent l’interprétation. [Détail](synthese-clinique/04-traitements.md)
 - **La génétique ne fournit pas de test validé.** Dans une [étude pilote espagnole](https://pubmed.ncbi.nlm.nih.gov/38674832/), 79 patients sur 100 et 72 témoins sur 100 portaient au moins un des quatre variants d’*AOC1*. L’homozygotie était plus fréquente chez les patients, mais certains participants sont comptés à plusieurs sites. Le chiffre global publié doit être vérifié. [Détail](dossier-de-recherche/05-genetique.md)
 - **Les mécanismes restent ouverts.** Chez la [souris sans DAO](https://pmc.ncbi.nlm.nih.gov/articles/PMC8989821/), les chercheurs n’ont pas détecté de sensibilité accrue dans les conditions étudiées. Cette expérience ne permet pas de chiffrer le rôle d’un déficit en DAO chez l’humain. [Détail](dossier-de-recherche/03-resultat-qui-casse-le-modele.md)
+
+## La DAO orale améliore-t-elle les symptômes après les repas ?
+
+Sur 94 notices examinées, neuf publications cliniques ont été retenues. Les quatre séries en vie quotidienne rapportent des améliorations sans groupe témoin. L’effet propre du complément reste incertain. [Résultats cliniques](synthese-clinique/04-traitements.md) · [Critères de sélection, exclusions et recalculs](revue/dao-orale.md)
 
 ## Données à réutiliser
 

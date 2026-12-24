@@ -58,7 +58,7 @@ Deux situations méritent une étude séparée.
 
 ## Le signal de la grossesse : un pont inattendu avec Karer 2022
 
-Un résultat clinique oblige à garder une place à la DAO circulante. Pendant la grossesse, le placenta multiplie l’activité DAO plasmatique de façon massive, et dans une série de 30 femmes intolérantes, 27 ont rapporté une amélioration nette, avec réapparition des symptômes deux mois après l’accouchement ([Duelo, 2025](https://pubmed.ncbi.nlm.nih.gov/40648942/)).
+Dans une [série de 30 femmes suivies avant et pendant leur grossesse](https://pmc.ncbi.nlm.nih.gov/articles/PMC12249752/), 27 rapportent une amélioration à 12–14 semaines. L’activité sérique moyenne de la DAO passe de 7,69 à 80,18 U/mL. Les variations individuelles de DAO et du nombre de symptômes sont faiblement corrélées. Deux mois après l’accouchement, certaines plaintes tendent à réapparaître chez les 26 femmes encore suivies.
 
 L’absence de groupe témoin, les symptômes déclarés et les autres changements de la grossesse empêchent d’attribuer l’amélioration à la DAO. Le rapprochement avec [l’expérience animale](03-resultat-qui-casse-le-modele.md) est une hypothèse. Dans cette expérience, la DAO était injectée et l’histamine administrée par voie sous-cutanée.
 
