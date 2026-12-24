@@ -59,6 +59,8 @@ markdown_extensions:
   - pymdownx.details
   - pymdownx.escapeall:
       hardbreak: true
+  - pymdownx.highlight:
+      use_pygments: false
   - pymdownx.superfences
   - pymdownx.mark
   - attr_list

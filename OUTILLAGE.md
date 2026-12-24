@@ -60,6 +60,13 @@ make docs-serve
 - `make docs-check` construit une seconde copie dans `_site/`, vérifie les liens, les ancres et les téléchargements, puis compare les fichiers à ceux de `docs/`. Le workflow GitHub applique ce contrôle aux demandes de fusion. GitHub Pages assure la publication après fusion.
 - `make docs-serve` lance un serveur de développement. Vérifier également l’affichage étroit, le retour arrière, les filtres et les favoris.
 
+Pour tester les parcours dans Chromium, installer en option `playwright` avec `python -m pip install playwright`. Si Chromium est absent, exécuter `python -m playwright install chromium`. Les deux commandes suivantes servent la copie locale sous le même préfixe que GitHub Pages et testent la recherche, les filtres, les favoris et le retour arrière.
+
+```bash
+python3 scripts/check_explorer_ui.py
+python3 scripts/check_explorer_ui.py --mobile
+```
+
 ### Contenu et confidentialité
 
 La navigation de `mkdocs.yml` sélectionne les pages et `extra.downloads` les fichiers téléchargeables. Le script `scripts/docs.py` conserve les chemins des fiches et publie le README sous `guide/`. Seules ces sources, le thème `explorer/` et les données de l’index public sont intégrés. Les copies d’articles restent hors publication.

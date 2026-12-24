@@ -113,15 +113,14 @@
 </tbody>
 </table>
 <h2 id="comment-refaire-le-passage">Comment refaire le passage<a class="headerlink" href="#comment-refaire-le-passage" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>-I<span class="w"> </span>.claude/skills/verification-en-aveugle/scripts/registre.py<span class="w"> </span>--ecrire<span class="w"> </span>revue/registre.tsv
-python3<span class="w"> </span>-I<span class="w"> </span>.claude/skills/verification-en-aveugle/scripts/fiches.py<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--registre<span class="w"> </span>revue/registre.tsv<span class="w"> </span>--graine<span class="w"> </span>&lt;date&gt;<span class="w"> </span>--sortie<span class="w"> </span>revue/verification/&lt;date&gt;
-python3<span class="w"> </span>-I<span class="w"> </span>.claude/skills/niveau-de-preuve/scripts/preuves.py<span class="w"> </span>--racine<span class="w"> </span>.
-python3<span class="w"> </span>-I<span class="w"> </span>.claude/skills/revue-de-recherche/scripts/relecture.py<span class="w"> </span>--racine<span class="w"> </span>.<span class="w"> </span>--passe<span class="w"> </span>conformite
-python3<span class="w"> </span>-I<span class="w"> </span>.claude/skills/revue-de-recherche/scripts/relecture.py<span class="w"> </span>--racine<span class="w"> </span>.<span class="w"> </span>--passe<span class="w"> </span>citations
-python3<span class="w"> </span>-I<span class="w"> </span>.claude/skills/revue-de-recherche/scripts/relecture.py<span class="w"> </span>--racine<span class="w"> </span>.<span class="w"> </span>--passe<span class="w"> </span>langage
-python3<span class="w"> </span>-I<span class="w"> </span>.claude/skills/revue-de-recherche/scripts/relecture.py<span class="w"> </span>--racine<span class="w"> </span>.<span class="w"> </span>--passe<span class="w"> </span>securite
-</code></pre></div>
+<pre class="highlight"><code class="language-bash">python3 -I .claude/skills/verification-en-aveugle/scripts/registre.py --ecrire revue/registre.tsv
+python3 -I .claude/skills/verification-en-aveugle/scripts/fiches.py \
+  --registre revue/registre.tsv --graine &lt;date&gt; --sortie revue/verification/&lt;date&gt;
+python3 -I .claude/skills/niveau-de-preuve/scripts/preuves.py --racine .
+python3 -I .claude/skills/revue-de-recherche/scripts/relecture.py --racine . --passe conformite
+python3 -I .claude/skills/revue-de-recherche/scripts/relecture.py --racine . --passe citations
+python3 -I .claude/skills/revue-de-recherche/scripts/relecture.py --racine . --passe langage
+python3 -I .claude/skills/revue-de-recherche/scripts/relecture.py --racine . --passe securite</code></pre>
 <p>Le tirage est reproductible : même registre et même graine, même échantillon. La marche à suivre, y compris la
 barrière d'aveuglement et le format du verdict, est dans les trois skills :
 <a href="https://github.com/vincentdesmares/Histamine-intolerance-reaseach-database/blob/main/.claude/skills/revue-de-recherche/SKILL.md">revue-de-recherche</a>,

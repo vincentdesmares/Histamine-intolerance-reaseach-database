@@ -214,7 +214,7 @@ function explore(data) {
     const container = isHome ? $("#search-slot") : $("#search-area");
     if (form.parentElement !== container) container.append(form);
     if (isHome) {
-      query.placeholder = matchMedia("(max-width: 860px)").matches ?
+      query.placeholder = matchMedia("(max-width: 1040px)").matches ?
         "Rechercher dans la base…" : "Rechercher un aliment, une étude, un symptôme…";
       form.querySelector("kbd").hidden = false;
       $("#clear").hidden = true;

@@ -253,9 +253,8 @@ et ce n'en est pas un.</p>
 <p>Corriger une phrase lui donne un nouvel identifiant dans le registre, donc la sort du périmètre
 vérifié. Sur les 50 affirmations tirées, <strong>23 ont été réécrites par cette revue</strong> et attendent une
 nouvelle vérification en aveugle, sous leur nouveau texte. Le relevé est rendu par :</p>
-<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>-I<span class="w"> </span>.claude/skills/verification-en-aveugle/scripts/registre.py<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--ecrire<span class="w"> </span>revue/registre.tsv<span class="w"> </span>--couverture<span class="w"> </span>revue/verifications.tsv
-</code></pre></div>
+<pre class="highlight"><code class="language-bash">python3 -I .claude/skills/verification-en-aveugle/scripts/registre.py \
+  --ecrire revue/registre.tsv --couverture revue/verifications.tsv</code></pre>
 <p>Ce n'est pas un défaut du dispositif, c'est sa règle : une phrase réécrite n'est pas la phrase qui
 a été vérifiée. L'état après cette passe : 27 affirmations sur 264 vérifiées et inchangées, dont 6
 des 14 de strate 1.</p>
