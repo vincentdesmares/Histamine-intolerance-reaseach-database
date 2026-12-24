@@ -1,11 +1,24 @@
-.PHONY: check extract sync trials urls docs-serve docs-build all
+.PHONY: all check test extract sync registre couverture quantifier pubmed trials trials-update urls docs-serve docs-build
 
 PYTHON ?= python3
+MKDOCS ?= mkdocs
+REGISTRE = $(PYTHON) -I .claude/skills/verification-en-aveugle/scripts/registre.py
+PREUVES = $(PYTHON) -I .claude/skills/niveau-de-preuve/scripts/preuves.py
 
-all: extract sync check
+# La vérification doit suivre toutes les écritures, y compris avec make -j.
+all: sync
+	$(MAKE) extract registre
+	$(MAKE) check
 
 check:
 	$(PYTHON) scripts/check_repo.py --strict
+	$(PYTHON) scripts/sync_tables.py --check
+	$(PYTHON) scripts/extract_sources.py --check
+	$(REGISTRE) --check revue/registre.tsv
+	$(PREUVES) --racine .
+
+test:
+	$(PYTHON) -m unittest discover -s tests -v
 
 extract:
 	$(PYTHON) scripts/extract_sources.py
@@ -13,18 +26,31 @@ extract:
 sync:
 	$(PYTHON) scripts/sync_tables.py
 
+registre:
+	$(REGISTRE) --ecrire revue/registre.tsv
+
+couverture:
+	$(REGISTRE) --check revue/registre.tsv --couverture revue/verifications.tsv
+
+quantifier:
+	$(PYTHON) scripts/quantifier.py
+
+pubmed: extract
+	$(PYTHON) scripts/pubmed.py
+	$(MAKE) extract
+
 trials:
 	$(PYTHON) scripts/check_trials.py
 
 trials-update:
 	$(PYTHON) scripts/check_trials.py --update
-	$(PYTHON) scripts/sync_tables.py
+	$(MAKE) all
 
 urls:
 	$(PYTHON) scripts/check_urls.py
 
 docs-serve:
-	mkdocs serve
+	$(MKDOCS) serve
 
 docs-build:
-	mkdocs build --strict
+	$(MKDOCS) build --strict

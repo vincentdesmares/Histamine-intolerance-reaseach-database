@@ -5,3 +5,8 @@ __pycache__/
 # republier le texte intégral d'articles dans un dépôt public est une décision
 # d'éditeur, pas un effet de bord d'une relecture. Le script les retélécharge.
 revue/verification/*/source-*.txt
+
+# Environnements et site construits localement
+.venv/
+site/
+_site/

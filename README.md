@@ -1,23 +1,27 @@
 # Intolérance à l’histamine : base de recherche
 
-Ce dépôt rassemble une recherche documentaire sur l’intolérance à l’histamine, menée les 22 et 23 décembre 2026 : mécanismes, valeur des tests, traitements, alimentation, essais en cours et travaux par pays. Les études citées sont en lien direct dans le texte.
+Quelles données permettent d’attribuer des symptômes après un repas à l’histamine ingérée ? Cette revue narrative en français rassemble des études humaines, des modèles expérimentaux et des hypothèses à tester. Recherche initiale des 22 et 23 décembre 2026, [relecture ciblée du 24 décembre](revue/2026-12-24-relecture.md).
 
-> Rédigé par Claude, une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation. Ne modifiez aucun traitement et ne tentez aucune provocation à l’histamine sans médecin. En cas de gêne respiratoire, de gonflement du visage ou de la gorge, ou de malaise, appelez le 15 ou le 112.
+> **Document rédigé avec des IA, sans validation médicale.** Il ne remplace pas une consultation. Ne modifiez aucun traitement et ne tentez aucune provocation à l’histamine par vous-même. En France, en cas de gêne respiratoire, de gonflement du visage ou de la gorge ou de malaise, appelez le 15 ou le 112.
 
 ## Par où commencer
 
-- Pour préparer une consultation : [la page pour le médecin](synthese-clinique/02-page-pour-le-medecin.md).
-- Pour une vue d’ensemble en quelques minutes : [l’essentiel](synthese-clinique/01-essentiel.md).
-- Pour les mécanismes et les hypothèses, au niveau recherche : [le dossier de recherche](dossier-de-recherche/01-ou-la-recherche-est-bloquee.md), à lire dans l’ordre.
-- Pour refaire ou prolonger le travail : [la méthode](methode-de-recherche.md) et [l’audit des sources](dossier-de-recherche/22-audit-des-sources-mondiales.md), qui dit aussi ce qui n’a pas pu être consulté.
+- Pour comprendre les symptômes et préparer une consultation, lire [l’essentiel](synthese-clinique/01-essentiel.md) et [la page pour le médecin](synthese-clinique/02-page-pour-le-medecin.md).
+- Pour comparer les études, consulter [les résultats et leurs limites](annexes/tableaux-donnees.md) ou [l’index des sources](annexes/index-sources.md).
+- Pour explorer les mécanismes, partir des [six hypothèses](dossier-de-recherche/19-hypotheses.md) et du [projet d’étude](dossier-de-recherche/21-experience-proposee.md).
+- Pour vérifier une affirmation, suivre [la revue critique](revue/README.md), [la méthode](methode-de-recherche.md) et [les limites de la recherche documentaire](dossier-de-recherche/22-audit-des-sources-mondiales.md).
 
-## Ce qui ressort
+## Ce que permettent de conclure les études
 
-- La prise de sang DAO ne suffit pas à poser le diagnostic : en Suède, [44 % de 1 051 adultes](https://pubmed.ncbi.nlm.nih.gov/37447214/) de la population générale sont sous la normale, sans lien avec des symptômes. [Détail](dossier-de-recherche/04-dosage-sanguin-dao.md)
-- Un déficit en DAO n’explique probablement pas la majorité des cas : des [souris privées du gène](https://pmc.ncbi.nlm.nih.gov/articles/PMC8989821/) ne réagissent pas plus à l’histamine avalée que les autres. [Détail](dossier-de-recherche/03-resultat-qui-casse-le-modele.md)
-- Les variants génétiques vendus comme « déficit en DAO » sont presque aussi fréquents chez les témoins que chez les patients : [72 % contre 79 %](https://www.mdpi.com/2072-6643/16/8/1142). [Détail](dossier-de-recherche/05-genetique.md)
-- Le régime pauvre en histamine est la piste la mieux soutenue, sur la base d’un [petit essai suédois](https://pmc.ncbi.nlm.nih.gov/articles/PMC11300302/) de 18 patients. [Détail](synthese-clinique/04-traitements.md)
-- Le corps produit aussi de l’histamine lui-même, notamment [dans les tissus enflammés](https://pubmed.ncbi.nlm.nih.gov/30654600/). Cette source n’a jamais été mesurée chez des patients dits intolérants. [Détail](dossier-de-recherche/08-production-endogene-hdc.md)
+- **Une activité basse de la diamine oxydase (DAO) dans le sang ne suffit pas au diagnostic.** Dans une [cohorte suédoise de 1 051 adultes](https://pubmed.ncbi.nlm.nih.gov/37447214/), 44 % étaient sous le seuil de normalité proposé. Les chercheurs n’ont pas trouvé d’association avec les symptômes déclarés après des aliments riches en histamine. [Détail](dossier-de-recherche/04-dosage-sanguin-dao.md)
+- **La cause des symptômes reste souvent incertaine.** À [Munich](https://pubmed.ncbi.nlm.nih.gov/37648152/), parmi 59 patients, 37 ont signalé des symptômes sous placebo. Quatre ont eu des signes objectifs sous histamine seule, qualifiés de « plausibles » par les auteurs. Ces résultats ne mesurent pas la fréquence du trouble dans la population. [Détail](synthese-clinique/03-diagnostic.md)
+- **Le régime a été peu évalué.** Dans un [essai croisé suédois](https://pmc.ncbi.nlm.nih.gov/articles/PMC11300302/), chez les 18 patients ayant terminé l’étude, les scores de douleurs digestives et de symptômes cutanés étaient plus bas pendant le régime pauvre en histamine. L’absence d’aveugle et les autres différences alimentaires limitent l’interprétation. [Détail](synthese-clinique/04-traitements.md)
+- **La génétique ne fournit pas de test validé.** Dans une [étude pilote espagnole](https://pubmed.ncbi.nlm.nih.gov/38674832/), 79 patients sur 100 et 72 témoins sur 100 portaient au moins un des quatre variants d’*AOC1*. L’homozygotie était plus fréquente chez les patients, mais certains participants sont comptés à plusieurs sites. Le chiffre global publié doit être vérifié. [Détail](dossier-de-recherche/05-genetique.md)
+- **Les mécanismes restent ouverts.** Chez la [souris sans DAO](https://pmc.ncbi.nlm.nih.gov/articles/PMC8989821/), les chercheurs n’ont pas détecté de sensibilité accrue dans les conditions étudiées. Cette expérience ne permet pas de chiffrer le rôle d’un déficit en DAO chez l’humain. [Détail](dossier-de-recherche/03-resultat-qui-casse-le-modele.md)
+
+## Données à réutiliser
+
+Les [études clés](data/etudes.csv), [registres et publications associées](data/essais-cliniques.csv) et [observations pharmacologiques](data/medicaments.csv) sont disponibles en CSV. Les [notices PubMed](data/pubmed.csv) complètent l’[inventaire des liens](data/sources_extraites.csv) et l’[export BibTeX](data/references.bib). Une même publication peut avoir plusieurs liens. La présence d’une référence ne garantit ni sa qualité ni l’exactitude de son interprétation.
 
 ## Sommaire
 
@@ -36,10 +40,10 @@ Ce dépôt rassemble une recherche documentaire sur l’intolérance à l’hist
 
 1. [Où la recherche est bloquée](dossier-de-recherche/01-ou-la-recherche-est-bloquee.md)
 2. [Le mécanisme supposé, pièce par pièce](dossier-de-recherche/02-mecanisme-suppose.md)
-3. [Le résultat qui casse le modèle](dossier-de-recherche/03-resultat-qui-casse-le-modele.md)
-4. [Pourquoi le dosage sanguin de la DAO ne peut pas marcher](dossier-de-recherche/04-dosage-sanguin-dao.md)
-5. [La génétique : quatre variants qui n’en sont pas](dossier-de-recherche/05-genetique.md)
-6. [Co-facteurs : le cuivre oui, la vitamine B6 non](dossier-de-recherche/06-cofacteurs.md)
+3. [Ce que montre la souris sans DAO](dossier-de-recherche/03-resultat-qui-casse-le-modele.md)
+4. [Que mesure le dosage sanguin de la DAO ?](dossier-de-recherche/04-dosage-sanguin-dao.md)
+5. [Génétique d’AOC1 et limites des panels](dossier-de-recherche/05-genetique.md)
+6. [DAO, cuivre et vitamines B6 et C](dossier-de-recherche/06-cofacteurs.md)
 7. [L’autre source d’histamine : les bactéries](dossier-de-recherche/07-bacteries.md)
 8. [Ce que le corps fabrique lui-même](dossier-de-recherche/08-production-endogene-hdc.md)
 9. [Faire sortir l’histamine sans IgE](dossier-de-recherche/09-degranulation-sans-ige.md)
@@ -52,9 +56,9 @@ Ce dépôt rassemble une recherche documentaire sur l’intolérance à l’hist
 16. [Ce que disent les sources chinoises](dossier-de-recherche/16-sources-chinoises.md)
 17. [Les diagnostics voisins qui expliqueraient une partie des cas](dossier-de-recherche/17-diagnostics-voisins.md)
 18. [Pourquoi la littérature paraît plus solide qu’elle ne l’est](dossier-de-recherche/18-solidite-de-la-litterature.md)
-19. [Les six hypothèses encore debout](dossier-de-recherche/19-hypotheses.md)
+19. [Six hypothèses à départager](dossier-de-recherche/19-hypotheses.md)
 20. [Les pistes thérapeutiques qui tiennent mécaniquement](dossier-de-recherche/20-pistes-therapeutiques.md)
-21. [L’expérience que je ferais](dossier-de-recherche/21-experience-proposee.md)
+21. [Comment tester ces hypothèses chez l’humain](dossier-de-recherche/21-experience-proposee.md)
 22. [L’audit des sources mondiales](dossier-de-recherche/22-audit-des-sources-mondiales.md)
 23. [Ce qui reste vraiment ouvert](dossier-de-recherche/23-questions-ouvertes.md)
 24. [Méthode, sources et limites](dossier-de-recherche/24-methode-sources-limites.md)

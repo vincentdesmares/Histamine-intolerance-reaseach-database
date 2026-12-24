@@ -1,63 +1,47 @@
-# L’expérience que je ferais
+# Comment tester ces hypothèses chez l’humain
 
 Dossier de recherche, partie 21 sur 24. État au 24 décembre 2026. [Retour au sommaire](../README.md)
 
 > Rédigé par une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
 
-Le défaut central de ce champ n’est pas le manque d’études, c’est que chaque mesure a été faite dans une cohorte différente, mal définie. Personne n’a jamais mesuré ensemble la barrière, le microbiote, les mastocytes, l’HDC muqueuse, la HNMT et la DAO chez les mêmes personnes, correctement stratifiées. Le protocole ci-dessous corrige ce morcellement en évitant le piège classique qui ferait disparaître l’axe endogène dès l’inclusion.
+**Question principale.** Parmi les adultes adressés pour des symptômes qu’ils attribuent à l’histamine alimentaire, quelle proportion présente une réponse objective et reproductible à l’histamine seule, dans une comparaison en aveugle avec un placebo ?
 
-## 1. Pré-filtrage et taille réaliste du recrutement
+Il s’agit d’un projet de recherche à discuter avec une équipe clinique et des représentants de patients. Il n’a été ni approuvé ni enregistré. **Ne jamais réaliser de provocation soi-même.** Une telle étude demanderait un avis éthique, un consentement éclairé, une équipe spécialisée capable de traiter immédiatement une réaction grave et des règles d’arrêt définies à l’avance.
 
-À Munich, [37 des 59 suspects ont réagi au placebo](https://pubmed.ncbi.nlm.nih.gov/37648152/) contre 4 à l’histamine seule. Sur un recrutement tout-venant, obtenir 30 cas confirmés par provocation orale exige donc de screener environ 250 à 300 patients, pas « quelques dizaines ». Pour rendre l’étude faisable sans sacrifier la rigueur, un pré-filtrage en amont s’impose :
+## Ce que les études antérieures changent
 
-1. **Exclusion préalable des diagnostics traitables** : sérologie cœliaque, numération, ferritine, CRP, bilan thyroïdien et revue médicamenteuse (notamment agonistes MRGPRX2 et inhibiteurs enzymatiques).
-2. **Registre prospectif de 14 jours** avant toute provocation, horodatant symptômes, repas, alcool, médicaments, effort, sommeil et phase du cycle menstruel, afin de distinguer d’emblée les tableaux post-prandiaux des tableaux indépendants des repas.
-3. **Standardisation hormonale** : chez les femmes non ménopausées, toutes les provocations et biopsies sont calées sur la même fenêtre du cycle (phase folliculaire précoce, J3–J7) avec dosage estradiol/progestérone le jour J.
+- Dans la [série de Munich](https://pubmed.ncbi.nlm.nih.gov/37648152/), les auteurs classent 4 cas sur 59 comme plausibles, 5 comme possibles et en écartent 50. Les 37 réactions sous placebo ne forment pas un quatrième groupe à additionner. Les quatre cas plausibles n’ont pas fait l’objet d’une confirmation indépendante dans le résumé.
+- Chez [dix volontaires saines](https://pubmed.ncbi.nlm.nih.gov/15603203/), cinq ont réagi sous histamine et aucune sous placebo. Une réaction isolée peut donc survenir sans antécédent d’intolérance. Cette petite série ne définit aucun seuil individuel de sécurité.
+- Dans un [essai autrichien](https://pubmed.ncbi.nlm.nih.gov/21165702/), les symptômes individuels se reproduisaient mal après sélection sur une première réaction en ouvert. D’où l’importance de fixer le critère avant de connaître les résultats et de rapporter séparément les scores globaux.
 
-## 2. Phase 1 — Provocation orale calibrée (DBPCFC répétée)
+## Recrutement et précision
 
-L’erreur historique des provocations publiées est d’utiliser 75 mg d’histamine pure, une dose qui fait réagir une personne saine sur deux ([Wöhrl, 2004](https://pubmed.ncbi.nlm.nih.gov/15603203/)). Les rapports d’agences placent la dose sans effet chez le sujet sain entre 25 et 50 mg par repas ([van Gelderen, 1992](https://pubmed.ncbi.nlm.nih.gov/1433429/) ; [rapport ACSA 2025](https://doi.org/10.62727/DSalut.ASPC/13959)).
+À titre de **scénario**, 4/59 correspondent à 6,8 % des personnes examinées, avec un intervalle de confiance de Wilson à 95 % de 2,7 à 16,2 %. Si la proportion était identique, obtenir **30 cas en moyenne** demanderait environ **443 personnes évaluables** (30 × 59 / 4, arrondi à l’entier supérieur). Avec 250 à 300 personnes, on en attendrait environ 17 à 20. Le calcul se reproduit avec `make quantifier`.
 
-- **Véhicule et placebo** : gélules opaques gastro-neutres contenant du dichlorhydrate d’histamine ou de la **cellulose microcristalline** (jamais de lactose, qui confondrait les troubles digestifs fonctionnels).
-- **Escalier de doses sous le seuil toxique** : paliers à 10 mg, 25 mg et 40 mg en double aveugle croisé contre placebo, avec **répétition du palier positif** à un autre jour pour éliminer les faux positifs ponctuels.
-- **Palier exploratoire optionnel (matrice)** : tester la même dose infra-seuil accompagnée d’une quantité alimentaire physiologique de putrescine, afin de mesurer directement l’effet de compétition cinétique sur la DAO décrit en [partie 10](10-hnmt.md) ([Biochim Biophys Acta 1983](https://pubmed.ncbi.nlm.nih.gov/6403048/)).
-- **Critères objectifs et pièges pré-analytiques** :
-  - *Symptômes* : score standardisé pré-spécifié (cutané, vasculaire, digestif, céphalée) + débit sanguin cutané (laser Doppler) + tension artérielle / fréquence cardiaque.
-  - *Recueil urinaire fractionné (T0 puis 0–4 h, normalisé sur la créatinine)* : **histamine libre**, **acide imidazole-acétique (IAA, métabolite DAO)**, **N-méthylhistamine (NMH, métabolite HNMT)**, plus les co-médiateurs mastocytaires **11β-PGF2α et LTE4**. Le ratio `IAA / NMH` mesure directement *in vivo* le partage entre clairance DAO et clairance HNMT ; 11β-PGF2α/LTE4 détecte une dégranulation mastocytaire secondaire.
-  - *Histamine plasmatique* : demi-vie de 1 à 2 minutes et artefact majeur de lyse basophilaire ; utilisable uniquement sous protocole froid strict (prélèvement sans garrot prolongé, tube EDTA glacé, centrifugation immédiate à 4 °C, cinétique T0/T15/T30/T60 min).
-  - *Tryptase* : dosée à la ligne de base (dépistage HaT) et en crise spontanée ; inutile comme marqueur unique d’une charge orale pure en histamine si les mastocytes ne dégranulent pas.
+Ce chiffre ne garantit pas 30 cas et ne constitue pas un calcul de puissance. La répétition du test, les exclusions et les abandons peuvent réduire le rendement. Avant une étude confirmatoire, une phase pilote doit estimer la faisabilité et les données manquantes. La précision recherchée pour la proportion principale déterminera l’effectif final.
 
-## 3. Phase 2 — Phénotypage multi-compartiments sur trois bras
+## Décisions à enregistrer avant la première inclusion
 
-Ne phénotyper que les ~10 % de patients positifs au DBPCFC serait une erreur de conception : cela éliminerait par construction les patients dont les symptômes viennent d’une **source endogène** (MRGPRX2, HDC myéloïde, HaT) ou d’une **production bactérienne FODMAP-dépendante** (qui ne réagissent pas à une gélule d’histamine pure dans le duodénum). La phase 2 doit donc comparer **trois groupes** appariés en âge, sexe et phase du cycle :
+1. **Population.** Recrutement consécutif sans sélection sur la DAO, le génotype ou la réponse préalable au régime. Documenter les motifs de non-inclusion et les autres diagnostics recherchés par l’équipe.
+2. **Comparaison.** Ordre randomisé en double aveugle, placebo comparable, conditions répétées et critères d’arrêt médicaux. Prévoir une fenêtre d’observation justifiée, l’évaluation de l’aveugle et une analyse des effets d’ordre. Aucun schéma de provocation n’est proposé au lecteur.
+3. **Critère principal.** Définir les signes objectifs, leur seuil et leur fenêtre temporelle. Exiger une réponse concordante lors de deux évaluations sous histamine et son absence sous placebo. Faire classer les épisodes en aveugle par des évaluateurs indépendants.
+4. **Dénominateurs.** Publier le nombre de personnes adressées, éligibles, incluses, évaluables, positives, négatives ou indéterminées et les événements indésirables. Rapporter la proportion parmi les évaluables avec son intervalle. Donner aussi les bornes parmi tous les inclus en comptant successivement les indéterminés comme négatifs puis positifs.
+5. **Critères secondaires.** Décrire les symptômes rapportés, le retentissement et les réactions sous placebo. Un résultat négatif au critère principal laisse entière la question de la cause des symptômes.
 
-- **Bras A (n ≈ 30)** : patients DBPCFC+ reproductibles à l’histamine orale.
-- **Bras B (n ≈ 30)** : patients symptomatiques chroniques étiquetés « intolérants » mais DBPCFC−.
-- **Bras C (n ≈ 30)** : témoins sains appariés (indispensables, car ni les comptages mastocytaires duodénaux ni la charge `hdcA` n’ont de normes universelles).
+## Examiner les mécanismes sans confondre association et diagnostic
 
-Tous les participants des trois bras passent le même bilan complet, conçu pour départager simultanément les six hypothèses de la [partie 19](19-hypotheses.md) :
+Comparer les cas reproductibles, les patients symptomatiques sans réponse spécifique et, pour les mesures non invasives pertinentes, des témoins sans symptômes. Garder les résultats indéterminés visibles. Prévoir des analyses tenant compte des différences d’âge, de sexe, d’alimentation et de traitements.
 
-| Compartiment / Hypothèse | Mesures réalisées sur les trois bras |
-| --- | --- |
-| **Génétique (H3, H4, H6)** | Séquençage complet d’*AOC1* et de *HNMT* (incluant `939A>G` 3’UTR et `Thr105Ile`), nombre de copies de *TPSAB1* par PCR digitale |
-| **Barrière et transport (H1, H4)** | Test multi-sucres (lactulose/mannitol + sucralose) ; sur biopsies duodénales : résistance transépithéliale en chambre d’Ussing *ex vivo* et expression d’OCT3 |
-| **Mastocytes et HDC muqueuse (H3, H5)** | Biopsies duodénales : comptage mastocytes/éosinophiles, expression/activité **HDC** (RT-qPCR / immunohistochimie) et test fonctionnel de dégranulation *ex vivo* sous agoniste **MRGPRX2** (protocole [Gut 2025](https://pubmed.ncbi.nlm.nih.gov/39988359/)) |
-| **Microbiote (H2)** | Métagénomique **et** métatranscriptomique des gènes bactériens `hdcA` + histamine fécale (sur régime standardisé 48 h avant recueil) |
-| **Métabolisme et cofacteurs (H4, H6)** | Ratio urinaire `IAA / NMH` (de base et post-charge), statut en cuivre et céruloplasmine, médiateurs mastocytaires urinaires de base et per-critiques (11β-PGF2α, LTE4, Δ tryptase) |
+| Piste de la [fiche 19](19-hypotheses.md) | Question secondaire | Limite |
+| --- | --- | --- |
+| Passage intestinal (H1) | Les mesures de perméabilité diffèrent-elles entre les deux groupes symptomatiques ? | Une mesure indirecte ne prouve pas le passage de l’histamine. |
+| Microbiote (H2) et production locale (H5) | Les marqueurs de production concordent-ils avec les symptômes ? | La présence d’un gène ou d’une enzyme ne quantifie pas le flux d’histamine. |
+| Mastocytes (H3) | Existe-t-il un écart de médiateurs lors d’épisodes spontanés documentés ? | Une tryptase basale élevée ne suffit pas à documenter une activation aiguë. |
+| HNMT et DAO (H4 et H6) | Un marqueur améliore-t-il la prédiction au-delà de l’histoire clinique ? | Les rapports urinaires de métabolites sont exploratoires. Ils ne mesurent pas directement la part de chaque voie. |
 
-Ce seul dessin dit enfin quelle hypothèse s’applique à qui, et quelle proportion des patients étiquetés « intolérants à l’histamine » relève en réalité d’un mécanisme exogène, bactérien ou endogène.
+Limiter les analyses secondaires préspécifiées, publier les autres comme exploratoires et prévoir une validation dans une cohorte indépendante. Les prélèvements invasifs demanderaient une justification éthique distincte. Un groupe de 30 personnes ne suffit pas pour examiner simultanément des dizaines de marqueurs ou des variants rares.
 
-## 4. Déclinaison individuelle (protocole N-of-1)
-
-À l’échelle d’une seule personne, la même discipline méthodologique coûte presque rien, à condition de respecter l’ordre des opérations et de ne pas surestimer ce qu’un essai non aveuglé peut démontrer :
-
-1. **Écarter d’abord ce qui se traite** : sérologie cœliaque, tryptase de base, numération, ferritine. Si les symptômes touchent plusieurs systèmes ou suivent des déclencheurs non alimentaires, discuter avec un médecin le génotypage *TPSAB1*, une tryptase per-critique et, en cas de troubles digestifs hauts, des biopsies duodénales avec comptage mastocytaire/éosinophile.
-2. **Auditer l’ordonnance avec le médecin** : repérer les agonistes MRGPRX2 fréquents (certains opioïdes, fluoroquinolones, etc.), les AINS et les rares vrais inhibiteurs de la DAO, sans jamais arrêter un traitement seul.
-3. **Tenir un registre daté pendant 2 à 3 semaines avant tout régime** : noter systématiquement le délai entre le repas et le symptôme, les symptômes survenant **à jeun ou sans lien alimentaire**, l’alcool, les médicaments, la phase du cycle menstruel, le sommeil, l’effort physique et les infections.
-4. **Tester le régime comme une expérience croisée avec washout** : deux périodes de trois semaines séparées par **1 à 2 semaines de retour à la ligne de base (washout)** pour limiter l’effet rémanent sur le microbiote, avec un score symptomatique pré-spécifié avant de commencer (inspiré de l’[essai suédois](https://pmc.ncbi.nlm.nih.gov/articles/PMC11300302/)). Limite honnête à garder en tête : un régime alimentaire ne peut pas être mené en aveugle et réduit presque toujours involontairement les **FODMAPs** et l’alcool en même temps que l’histamine.
-5. **Réintroduire aliment par aliment** en notant la fraîcheur et le lot autant que le nom de l’aliment (deux poissons ou deux fromages identiques peuvent différer d’un facteur dix).
-
-La version forte du test individuel existe aussi : des gélules opaques identiques préparées par une pharmacie hospitalière ou d’officine sur prescription, moitié dichlorhydrate d’histamine à dose calibrée (sous 40 mg), moitié **cellulose microcristalline** (et non lactose), prises dans un ordre masqué sur dix à vingt jours de test. Elle donne une vraie réponse individuelle, et elle **exige impérativement une surveillance médicale**, parce qu’une provocation à l’histamine peut déclencher une réaction sévère. Ce n’est pas quelque chose à tenter seul chez soi.
+Pour préparer une consultation, utiliser le [journal d’épisodes spontanés](../synthese-clinique/02-page-pour-le-medecin.md). Il n’implique aucune exposition volontaire.
 
 ---
 

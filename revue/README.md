@@ -5,16 +5,19 @@ ce qui reste ouvert. Il existe parce qu'un dossier entièrement sourcé peut êt
 tiennent, les identifiants existent, les auteurs sont les bons, et les phrases concluent plus que
 les études.
 
+La [relecture du 24 décembre](2026-12-24-relecture.md) actualise plusieurs conclusions du 23. Le verdict et les fiches du premier passage restent des archives datées. Les tableaux à la racine de ce dossier suivent la version courante.
+
 ## Ce qu'il y a dedans
 
 | Fichier | Ce qu'il porte |
 | --- | --- |
 | [2026-12-23-verdict.md](2026-12-23-verdict.md) | le verdict du passage : risque, périmètre, ce qui tient, les constats avec leur suite, ce qu'une personne doit relire |
-| [registre.tsv](registre.tsv) | une ligne par affirmation vérifiable du dépôt, avec son identifiant stable, sa strate, son `fichier:ligne`, ses chiffres et ses sources |
+| [registre.tsv](registre.tsv) | une ligne par ligne de texte contenant un lien externe dans les fiches, la méthode et le README, avec son identifiant stable, sa strate, son `fichier:ligne`, ses chiffres et ses sources |
 | [promesses.tsv](promesses.tsv) | une ligne par promesse de la méthode, et l'état de son livrable |
 | [etudes.tsv](etudes.tsv) | une fiche par étude : dispositif, effectif, grille de contrôle, risque et son motif, financement, portée de lecture |
 | [conclusions.tsv](conclusions.tsv) | une ligne par conclusion : ses affirmations, ses études, sa certitude, et le motif de chaque baisse |
-| [verification/2026-12-23/](verification/2026-12-23/) | les fiches de vérification en aveugle du passage, les copies de sources, et l'adjudication |
+| [Vérification du 23 décembre](verification/2026-12-23/adjudication.md) | [chiffres masqués](verification/2026-12-23/passe-A-chiffres-masques.md) et adjudication. Les copies d’articles restent locales |
+| [verifications.tsv](verifications.tsv) | verdicts historiques par version du texte, y compris les résultats ambigus et hors portée |
 
 ## Comment refaire le passage
 
@@ -29,7 +32,7 @@ python3 -I .claude/skills/revue-de-recherche/scripts/relecture.py --racine . --p
 python3 -I .claude/skills/revue-de-recherche/scripts/relecture.py --racine . --passe securite
 ```
 
-Le tirage est reproductible : même graine, même échantillon. La marche à suivre, y compris la
+Le tirage est reproductible : même registre et même graine, même échantillon. La marche à suivre, y compris la
 barrière d'aveuglement et le format du verdict, est dans les trois skills :
 [revue-de-recherche](../.claude/skills/revue-de-recherche/SKILL.md),
 [verification-en-aveugle](../.claude/skills/verification-en-aveugle/SKILL.md),

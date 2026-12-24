@@ -1,31 +1,46 @@
 site_name: Intolérance à l’histamine — Base de recherche
 site_description: Base documentaire critique sur les mécanismes, tests, traitements et essais cliniques de l’intolérance à l’histamine.
-site_url: https://vincentdesmares.github.io/histamine-intolerance-reaseach-database/
-repo_url: https://github.com/vincentdesmares/histamine-intolerance-reaseach-database
-repo_name: vincentdesmares/histamine-intolerance-reaseach-database
+site_url: https://vincentdesmares.github.io/Histamine-intolerance-reaseach-database/
+repo_url: https://github.com/vincentdesmares/Histamine-intolerance-reaseach-database
+repo_name: vincentdesmares/Histamine-intolerance-reaseach-database
 edit_uri: edit/main/
 
-# Garde l'arborescence GitHub intacte sans déplacer aucun fichier Markdown
-docs_dir: .
-exclude_docs: |
-  scripts/
-  data/
-  templates/
-  .github/
-  OUTILLAGE.md
-  CONTRIBUTING.md
-  Makefile
-  requirements-dev.txt
-  *.py
-  *.csv
-  *.bib
-  *.json
-  *.yml
-  *.yaml
+# MkDocs exige un sous-dossier. Le hook conserve les chemins du dépôt et
+# ne publie que les pages de la navigation et les téléchargements ci-dessous.
+docs_dir: annexes
+hooks:
+  - scripts/docs.py
+watch:
+  - README.md
+  - methode-de-recherche.md
+  - synthese-clinique
+  - dossier-de-recherche
+  - revue
+  - data
+extra:
+  downloads:
+    - data/essais-cliniques.csv
+    - data/etudes.csv
+    - data/medicaments.csv
+    - data/pubmed.csv
+    - data/genotypes-duelo.csv
+    - data/sources_extraites.csv
+    - data/references.bib
+    - revue/conclusions.tsv
+    - revue/etudes.tsv
+    - revue/promesses.tsv
+    - revue/journal-de-recherche.tsv
+    - revue/registre.tsv
+    - revue/verifications.tsv
+validation:
+  links:
+    anchors: warn
+    unrecognized_links: warn
 
 theme:
   name: material
   language: fr
+  font: false
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -61,6 +76,8 @@ markdown_extensions:
   - toc:
       permalink: true
   - pymdownx.details
+  - pymdownx.escapeall:
+      hardbreak: true
   - pymdownx.superfences
   - pymdownx.mark
   - attr_list
@@ -79,7 +96,7 @@ nav:
   - Dossier de recherche:
       - 01 — Où la recherche est bloquée: dossier-de-recherche/01-ou-la-recherche-est-bloquee.md
       - 02 — Mécanisme supposé: dossier-de-recherche/02-mecanisme-suppose.md
-      - 03 — Le résultat qui casse le modèle: dossier-de-recherche/03-resultat-qui-casse-le-modele.md
+      - 03 — Déficit en DAO chez la souris: dossier-de-recherche/03-resultat-qui-casse-le-modele.md
       - 04 — Dosage sanguin de la DAO: dossier-de-recherche/04-dosage-sanguin-dao.md
       - 05 — Génétique: dossier-de-recherche/05-genetique.md
       - 06 — Cofacteurs: dossier-de-recherche/06-cofacteurs.md
@@ -95,13 +112,19 @@ nav:
       - 16 — Sources chinoises: dossier-de-recherche/16-sources-chinoises.md
       - 17 — Diagnostics voisins: dossier-de-recherche/17-diagnostics-voisins.md
       - 18 — Solidité de la littérature: dossier-de-recherche/18-solidite-de-la-litterature.md
-      - 19 — Hypothèses encore debout: dossier-de-recherche/19-hypotheses.md
+      - 19 — Six hypothèses à départager: dossier-de-recherche/19-hypotheses.md
       - 20 — Pistes thérapeutiques: dossier-de-recherche/20-pistes-therapeutiques.md
       - 21 — Expérience proposée: dossier-de-recherche/21-experience-proposee.md
       - 22 — Audit des sources mondiales: dossier-de-recherche/22-audit-des-sources-mondiales.md
       - 23 — Questions ouvertes: dossier-de-recherche/23-questions-ouvertes.md
       - 24 — Méthode, sources et limites: dossier-de-recherche/24-methode-sources-limites.md
   - Méthode: methode-de-recherche.md
+  - Relecture:
+      - Revue du dossier: revue/README.md
+      - Relecture du 24 décembre 2026: revue/2026-12-24-relecture.md
+      - Verdict du 23 décembre 2026: revue/2026-12-23-verdict.md
+      - Vérification en aveugle: revue/verification/2026-12-23/adjudication.md
+      - Chiffres masqués: revue/verification/2026-12-23/passe-A-chiffres-masques.md
   - Base de données:
       - Tableaux de données (CSV): annexes/tableaux-donnees.md
       - Index des sources extraites: annexes/index-sources.md

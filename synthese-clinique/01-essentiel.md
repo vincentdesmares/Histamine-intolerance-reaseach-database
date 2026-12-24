@@ -1,25 +1,26 @@
 # L’essentiel
 
-Synthèse clinique, partie 1 sur 8. État au 22 décembre 2026. [Retour au sommaire](../README.md)
+Synthèse clinique, partie 1 sur 8. Mise à jour du 24 décembre 2026. [Retour au sommaire](../README.md)
 
-> Rédigé par Claude, une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
+> Document rédigé avec l’aide d’IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
+>
+> **En France, appelez immédiatement le 15 ou le 112 en cas de gêne respiratoire, de gonflement du visage ou de la gorge, ou de malaise.**
 
-Le terme médical est « intolérance à l’histamine » et non « allergie ». Une partie des patients va mieux avec un régime adapté — dans les séries sans groupe témoin, entre la moitié et les trois quarts, ce qui ne distingue pas l’effet du régime de celui de l’attente. Aucun test ne confirme à lui seul le diagnostic et aucun traitement n’est solidement prouvé.
+Des rougeurs, des plaques ou des douleurs digestives après un repas peuvent avoir plusieurs causes, dont une allergie alimentaire. Le terme « intolérance à l’histamine » désigne ici une **hypothèse**. La [recommandation de 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827) propose de rechercher d’abord les autres causes.
 
-- **Le trouble semble réel chez une partie des patients, mais plus rare que les suspicions.** À Munich, 59 adultes suspects ont reçu un placebo puis de l’histamine : [4 ont eu une réaction objective à l’histamine seule, et 5 autres restent possibles](https://pubmed.ncbi.nlm.nih.gov/37648152/). 37 avaient réagi au placebo.
-- **La prise de sang « DAO » ne suffit pas.** En Suède, [44 % de 1 051 adultes pris au hasard](https://pubmed.ncbi.nlm.nih.gov/37447214/) ont une valeur sous la normale, sans lien avec des symptômes.
-- **Le régime pauvre en histamine est la piste la mieux soutenue, ce qui n’est pas dire qu’elle est prouvée.** Dans un [petit essai suédois](https://pmc.ncbi.nlm.nih.gov/articles/PMC11300302/) de 18 patients, sans aveugle ni placebo, les douleurs digestives et les symptômes cutanés déclarés sont moindres sous régime ; ses auteurs en tirent une démarche de diagnostic, pas un traitement.
-- **Les compléments de DAO ont un effet incertain.** Sur cinq essais contre placebo trouvés, un seul rapporte un avantage sur l’ensemble des patients, et c’est un résultat secondaire d’un essai dont le critère principal a échoué.
-- **Les listes d’aliments interdits sont trop larges.** Seuls [32 % des aliments exclus](https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338) contiennent assez d’histamine pour le justifier.
+## Ce que les études permettent de dire
 
-## Que faire maintenant
+- **Il est difficile d’attribuer les symptômes à l’histamine.** À Munich, sur [59 patients adressés pour cette suspicion](https://pubmed.ncbi.nlm.nih.gov/37648152/), les médecins ont jugé le rôle de l’histamine plausible chez 4 personnes, possible chez 5 autres et l’ont écarté chez 50. Au total, 37 personnes ont signalé des symptômes après un placebo. Ces chiffres décrivent les patients de ce service, sans donner la fréquence du trouble dans la population.
+- **Une prise de sang ne suffit pas.** La diamine oxydase (DAO) est une enzyme qui dégrade l’histamine. Dans une [cohorte suédoise de 1 051 adultes](https://pubmed.ncbi.nlm.nih.gov/37447214/), 44 % avaient une activité sanguine de la DAO inférieure au seuil proposé de 10 U/mL. Les chercheurs n’ont pas trouvé de lien avec les symptômes signalés après des aliments riches en histamine.
+- **Une amélioration sous régime ne prouve pas la cause.** Dans un [essai suédois](https://pmc.ncbi.nlm.nih.gov/articles/PMC11300302/), les scores de douleurs digestives et de symptômes cutanés étaient plus bas sous régime pauvre en histamine chez les 18 patients qui ont terminé l’étude. Ils savaient quel régime ils suivaient. À [Munich](https://pubmed.ncbi.nlm.nih.gov/37648152/), la réponse au régime était comparable que l’hypothèse ait été retenue ou écartée.
+- **Le bénéfice des [compléments de DAO](04-traitements.md) reste incertain.** Plusieurs essais portent sur d’autres troubles, comme la migraine ou l’urticaire.
+- **Les listes d’aliments à éviter se contredisent.** Dans une [comparaison de dix publications](https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338), une teneur élevée en histamine pouvait expliquer 32 % des exclusions. Ce chiffre ne prédit pas votre tolérance.
 
-1. Donner [la page pour le médecin](02-page-pour-le-medecin.md) au médecin traitant et demander un avis d’allergologue.
-2. Noter pendant deux semaines les repas, les médicaments, les symptômes et leur heure.
-3. Faire le régime d’essai avec un diététicien, sur une durée limitée, puis réintroduire les aliments un par un.
-4. Appeler le 15 ou le 112 en cas de gêne respiratoire, de gonflement du visage ou de la gorge, ou de malaise.
+## Préparer la consultation
 
-Ce document a été rédigé par Claude, une IA, à partir d’études publiées. Aucun médecin ne l’a relu. Il ne pose pas de diagnostic et ne remplace pas une consultation.
+1. Notez quelques épisodes dans le [tableau à apporter au médecin](02-page-pour-le-medecin.md), ainsi que des repas similaires bien tolérés. Il est inutile de provoquer une nouvelle réaction pour remplir ce tableau.
+2. Discutez avec le médecin des autres causes possibles et de l’intérêt d’un avis allergologique. Ne modifiez aucun traitement de votre propre initiative.
+3. Si un essai alimentaire paraît utile, convenez avec le médecin et un diététicien du symptôme à suivre, de la date du bilan et des aliments à réintroduire. Ne retestez pas seul un aliment suspect d’allergie ou de réaction sévère. **Ne faites jamais de provocation à l’histamine chez vous.**
 
 ---
 

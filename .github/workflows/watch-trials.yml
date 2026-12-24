@@ -20,21 +20,33 @@ jobs:
           python-version: "3.12"
       - name: Interroger ClinicalTrials.gov API v2
         run: python3 scripts/check_trials.py --markdown-diff diff-essais.md
-      - name: Ouvrir une issue si un essai a évolué
+      - name: Afficher le bilan, même si la veille est incomplète
+        if: always()
+        run: |
+          if [ -s diff-essais.md ]; then
+            cat diff-essais.md >> "$GITHUB_STEP_SUMMARY"
+          elif [ "${{ job.status }}" = success ]; then
+            echo "Aucun changement détecté sur les fiches NCT." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Veille incomplète. Consulter le journal." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Signaler les changements après une veille complète
         uses: actions/github-script@v7
         with:
           script: |
-            const fs = require('fs');
-            const diff = fs.existsSync('diff-essais.md') ? fs.readFileSync('diff-essais.md', 'utf8').trim() : '';
-            if (!diff) {
-              console.log('Aucun changement détecté.');
-              return;
-            }
-            const today = new Date().toISOString().slice(0, 10);
-            await github.rest.issues.create({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              title: `[Veille essais] Mise à jour détectée sur ClinicalTrials.gov (${today})`,
-              body: diff + "\n\nPour appliquer automatiquement : `make trials-update` puis commit.",
-              labels: ["veille-essais"]
+            const diff = require('fs').readFileSync('diff-essais.md', 'utf8').trim();
+            if (!diff) return;
+            const label = "veille-essais";
+            const title = "[Veille essais] Changements sur ClinicalTrials.gov";
+            const body = diff + "\n\nAprès vérification, exécuter `make trials-update` et relire les fiches liées. Les publications et les autres registres nécessitent une recherche séparée.";
+            const issues = await github.paginate(github.rest.issues.listForRepo, {
+              ...context.repo, state: "open", labels: label
             });
+            const previous = issues.find(issue =>
+              !issue.pull_request && issue.title === title && issue.user.login === "github-actions[bot]"
+            );
+            if (!previous) {
+              await github.rest.issues.create({...context.repo, title, body, labels: [label]});
+            } else if (previous.body?.split("\n").slice(1).join("\n") !== body.split("\n").slice(1).join("\n")) {
+              await github.rest.issues.update({...context.repo, issue_number: previous.number, body});
+            }

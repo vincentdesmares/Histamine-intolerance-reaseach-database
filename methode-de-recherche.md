@@ -6,6 +6,8 @@
 
 Cette méthode sert à répondre à une question médicale mal documentée : elle rassemble les études publiées dans toutes les langues accessibles, mesure leur fiabilité et en tire un dossier qu’un médecin peut utiliser. Elle suit les standards de Cochrane, l’organisme de référence des revues d’études médicales, dans leur version rapide.
 
+**Application à ce dépôt.** Cette page décrit une méthode proposée. Son application a été partielle. Consulter les [livrables et lacunes](revue/promesses.tsv) et la [relecture du 24 décembre](revue/2026-12-24-relecture.md) avant d’interpréter les niveaux de certitude.
+
 ## Vue d’ensemble
 
 | Étape | Ce qui en sort |
@@ -235,7 +237,7 @@ ligne par promesse, est dans [revue/promesses.tsv](revue/promesses.tsv) ; l'esse
   rempli RoB 2 ou QUADAS-3.
 - **Aucune liste d'exclusion motivée n'existe.** On voit les études retenues, pas celles qui ont
   été écartées ni pourquoi.
-- **La deuxième lecture indépendante a eu lieu le 23 décembre 2026**, et elle est partielle : 50
+- **La première vérification en aveugle a eu lieu le 23 décembre 2026**, et elle est partielle : 50
   affirmations sur 264, par des agents et non par une personne
   ([verdict](revue/2026-12-23-verdict.md)). La relecture humaine que cette méthode exige reste à
   faire.

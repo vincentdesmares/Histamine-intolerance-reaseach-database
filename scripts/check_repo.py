@@ -26,28 +26,33 @@ import unicodedata
 from pathlib import Path
 from typing import Dict, List, Set, Tuple
 
+if __package__:
+    from .check_trials import TRIAL_STATUSES
+else:
+    from check_trials import TRIAL_STATUSES
+
 ROOT = Path(__file__).resolve().parent.parent
 
 LINK_RE = re.compile(r"(!?)\[([^\]]*)\]\(([^)]+)\)")
 HEADING_RE = re.compile(r"^(#{1,6})\s+(.+?)\s*$", re.MULTILINE)
 PARTIE_RE = re.compile(r"partie\s+(\d+)\s+sur\s+(\d+)", re.IGNORECASE)
 
-EXCLUDED_DIRS = {".git", ".github", "site", "node_modules", "__pycache__", "templates", ".venv", "venv"}
+EXCLUDED_DIRS = {".git", ".github", "site", "_site", "node_modules", "__pycache__", "templates", ".venv", "venv"}
 
 CSV_SCHEMAS: Dict[str, dict] = {
     "data/essais-cliniques.csv": {
         "required": [
             "nct_ou_registre", "titre_court", "pays", "phase", "statut",
-            "intervention", "comparateur", "promoteur", "effectif_cible",
-            "date_fin_estimee", "resultats_publies", "fiches_liees",
+            "intervention", "comparateur", "promoteur", "effectif", "type_effectif",
+            "date_fin", "type_fin", "resultats_registre", "publication", "fiches_liees",
             "derniere_verification", "url",
         ],
         "pk": "nct_ou_registre",
         "enums": {
-            "statut": {
-                "RECRUITING", "NOT_YET_RECRUITING", "ACTIVE_NOT_RECRUITING",
-                "COMPLETED", "TERMINATED", "WITHDRAWN", "SUSPENDED", "UNKNOWN",
-            }
+            "type_effectif": {"ACTUAL", "ESTIMATED"},
+            "type_fin": {"ACTUAL", "ESTIMATED"},
+            "resultats_registre": {"Oui", "Non"},
+            "statut": TRIAL_STATUSES,
         },
         "file_ref_col": "fiches_liees",
     },
@@ -68,18 +73,12 @@ CSV_SCHEMAS: Dict[str, dict] = {
         "file_ref_col": "fiches_liees",
     },
     "data/medicaments.csv": {
-        "required": [
-            "molecule", "classe", "mecanisme_suppose", "cible",
-            "ic50_ou_ki_uM", "modele_source", "conc_plasmatique_libre_uM",
-            "conc_luminale_estimee_uM", "cas_cliniques_humains",
-            "verdict_preuve", "source_primaire",
-        ],
+        "required": ["molecule", "modele_source", "observation", "limite", "sources"],
         "pk": "molecule",
-        "enums": {
-            "verdict_preuve": {
-                "Solide", "Modéré", "Préclinique-solide", "Faible-in-vitro", "Controversé",
-            }
-        },
+    },
+    "data/pubmed.csv": {
+        "required": ["pmid", "pmcid", "doi", "annee", "revue", "titre", "auteurs", "type_publication"],
+        "pk": "pmid",
     },
 }
 
@@ -223,7 +222,7 @@ def run_audit(root: Path) -> dict:
 
             # 4. Avertissement médical
             if "avis médical" not in txt.lower():
-                warnings.append(f"[Avertissement médical absent] {rel}")
+                errors.append(f"[Avertissement médical absent] {rel}")
 
     # 3. Fichiers orphelins (hors racine/annexes générées)
     ignore_orphans = {"README.md", "CONTRIBUTING.md", "OUTILLAGE.md", "annexes/index-sources.md", "annexes/tableaux-donnees.md"}
@@ -233,10 +232,18 @@ def run_audit(root: Path) -> dict:
 
     # 6. Validation des CSV dans data/
     csv_stats: Dict[str, int] = {}
+    sources = {}
+    inventory = root / "data/sources_extraites.csv"
+    if inventory.is_file():
+        with inventory.open(encoding="utf-8", newline="") as stream:
+            for entry in csv.DictReader(stream):
+                for key in (entry["identifiant"], "PMID:" + entry["pmid"] if entry["pmid"] else ""):
+                    if key:
+                        sources.setdefault(key, set()).update(entry["fiches_citantes"].split(";"))
     for csv_rel, schema in CSV_SCHEMAS.items():
         csv_path = root / csv_rel
         if not csv_path.exists():
-            warnings.append(f"[CSV absent] {csv_rel}")
+            errors.append(f"[CSV absent] {csv_rel}")
             continue
         with csv_path.open(encoding="utf-8", newline="") as f:
             reader = csv.DictReader(f)
@@ -249,6 +256,12 @@ def run_audit(root: Path) -> dict:
             row_count = 0
             for line_no, row in enumerate(reader, start=2):
                 row_count += 1
+                if None in row or None in row.values():
+                    errors.append(f"[CSV nombre de champs] {csv_rel}:{line_no}")
+                    continue
+                required = set(schema["required"]) - {"publication", "doi", "pmcid", "auteurs", "type_publication"}
+                if blanks := sorted(k for k in required if not row[k].strip()):
+                    errors.append(f"[CSV champs vides] {csv_rel}:{line_no} : {blanks}")
                 pk_val = (row.get(schema["pk"]) or "").strip()
                 if not pk_val:
                     errors.append(f"[CSV clé vide] {csv_rel}:{line_no} ({schema['pk']})")
@@ -265,11 +278,23 @@ def run_audit(root: Path) -> dict:
                             f"(autorisés: {sorted(allowed)})"
                         )
 
+                if csv_rel == "data/medicaments.csv":
+                    for identifier in row["sources"].split(";"):
+                        if identifier not in sources:
+                            errors.append(f"[Source non citée] {pk_val} : {identifier}")
+                if csv_rel == "data/essais-cliniques.csv":
+                    if not re.fullmatch(r"(?:NCT|ISRCTN)\d{8}", pk_val) or not row["url"].endswith("/" + pk_val):
+                        errors.append(f"[Registre incohérent] {csv_rel}:{line_no} : {pk_val}")
+                    if row["publication"] and not row["publication"].startswith("https://"):
+                        errors.append(f"[Publication invalide] {pk_val}")
                 ref_col = schema.get("file_ref_col")
                 if ref_col:
                     refs = [r.strip() for r in (row.get(ref_col) or "").split(";") if r.strip()]
+                    identifier = row.get("identifiant") or row.get("nct_ou_registre")
+                    if not sources.get(identifier, set()).intersection(refs):
+                        errors.append(f"[Référence absente des fiches liées] {pk_val} : {identifier}")
                     for r in refs:
-                        if not (root / r).exists():
+                        if r not in rel_set:
                             errors.append(
                                 f"[CSV fiche liée introuvable] {csv_rel}:{line_no} -> {r}"
                             )

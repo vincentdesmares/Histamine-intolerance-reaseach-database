@@ -1,29 +1,26 @@
 # Les diagnostics voisins qui expliqueraient une partie des cas
 
-Dossier de recherche, partie 17 sur 24. État au 23 décembre 2026. [Retour au sommaire](../README.md)
+Dossier de recherche, partie 17 sur 24. Révision ciblée du 24 décembre 2026. [Retour au sommaire](../README.md)
 
-> Rédigé par Claude, une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
+> Rédigé avec une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
 
-Si j’avais un seul examen à demander avant de parler d’histamine, ce serait la recherche d’une tryptasémie alpha héréditaire. C’est une duplication du gène TPSAB1, transmise sur un mode dominant, qui élève la tryptase sérique de base et touche 4 à 6 % de la population caucasienne ([Vainer et Peterson, Utah, 2025](https://pubmed.ncbi.nlm.nih.gov/40556656/)).
+Des rougeurs et des symptômes digestifs peuvent avoir plusieurs causes. Leur ressemblance ne suffit pas à classer un patient. La [recommandation de 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827/) et la [fiche pour le médecin](../synthese-clinique/02-page-pour-le-medecin.md) donnent un point de départ pour le diagnostic différentiel.
 
-Son tableau clinique est pratiquement superposable à celui qu’on attribue à l’intolérance à l’histamine : bouffées, prurit, troubles digestifs fonctionnels, parfois anaphylaxie. Les mastocytes du tube digestif y libèrent histamine et prostaglandines, altèrent la motricité et la perméabilité, et activent les récepteurs des protéases.
+## Peut-on attribuer les symptômes à la tryptasémie alpha héréditaire ?
 
-La différence, elle, est décisive : il existe un test génétique défini, en PCR digitale sur une prise de sang, et une prévalence connue. Comparez les ordres de grandeur. Quatre patients sur 59 confirment une réaction à l’histamine seule à Munich, là où 4 à 6 % de la population générale porte une tryptasémie alpha. Mon inférence : une fraction des personnes étiquetées intolérantes à l’histamine sont des porteuses non diagnostiquées, et le test existe depuis dix ans.
+La [revue de Vainer et Peterson](https://pubmed.ncbi.nlm.nih.gov/40556656/) décrit des troubles digestifs chez certains porteurs. Le [génotypage en population](11-terrains.md) montre aussi des porteurs sans symptômes. Comparer leur fréquence dans une cohorte de naissance à celle des réactions après provocation dans une consultation d’allergologie ne dit rien du chevauchement entre ces deux groupes. Il faudrait mesurer les deux phénomènes chez les mêmes personnes avec un groupe de comparaison pertinent.
 
-Un résultat de 2026 renforce l’idée que ce trait fabrique des symptômes résistants aux régimes : chez des patients cœliaques sous régime sans gluten strict, la tryptasémie alpha est associée à la persistance des symptômes ([Am J Gastroenterol](https://pubmed.ncbi.nlm.nih.gov/40367491/)).
+Chez des personnes atteintes de maladie cœliaque sous régime sans gluten, une [étude observationnelle](https://pubmed.ncbi.nlm.nih.gov/40367491/) rapporte une association avec la persistance des symptômes. Ce résultat ne démontre ni causalité ni intérêt d’un dépistage systématique en cas de suspicion d’intolérance à l’histamine.
 
-| Diagnostic | Ce qui le distingue | Test | Fréquence connue |
-| --- | --- | --- | --- |
-| Tryptasémie alpha héréditaire | Tryptase de base élevée, familial, multisystémique | Nombre de copies de TPSAB1, PCR digitale | 4 à 6 % de la population caucasienne |
-| Mastocytose clonée | Atteinte cutanée, KIT D816V | Tryptase, KIT sanguin, parfois myélogramme | Rare |
-| Activation mastocytaire | Crises objectivables | Hausse de tryptase de plus de 20 % + 2 ng/mL, 1 à 4 h après l’épisode | Controversée, critères discutés |
-| Duodénite à mastocytes et éosinophiles | Symptômes postprandiaux précoces | Biopsies duodénales avec comptage | Présente dans un sous-groupe majeur de dyspepsie et d’intestin irritable ([Talley, 2025](https://pubmed.ncbi.nlm.nih.gov/40586878/)) |
-| Hypermobilité, dysautonomie | Articulations, tachycardie orthostatique | Score de Beighton, test d’inclinaison | Regroupement décrit, causalité non établie |
-| Maladie cœliaque | Atrophie villositaire | Sérologie puis biopsies | 1 % environ |
+## Que peut apporter le diagnostic différentiel ?
 
-La dernière ligne mérite d’être lue à l’envers. Une maladie cœliaque non traitée fait chuter la DAO post-héparine, parce qu’elle détruit les entérocytes qui la produisent. Une « DAO basse » peut donc être la conséquence d’une autre maladie plutôt que la cause des symptômes, et cette autre maladie se traite.
-
-La duodénite à mastocytes est le test le plus négligé de la liste. Une endoscopie haute avec biopsies et comptage des mastocytes et des éosinophiles est accessible partout, et presque jamais demandée dans cette indication. Sa limite honnête est que les seuils de comptage ne sont pas standardisés entre laboratoires.
+| Piste | Question clinique et limite |
+| --- | --- |
+| Allergie alimentaire | La chronologie et les aliments en cause orientent les tests. Ne jamais réessayer seul un aliment suspect d’allergie. |
+| Mastocytose ou activation mastocytaire | Une tryptase basale isolée ne suffit pas. Voir [les critères et les limites](11-terrains.md). |
+| Dyspepsie ou syndrome de l’intestin irritable | Les [travaux sur les mastocytes et les éosinophiles duodénaux](https://pubmed.ncbi.nlm.nih.gov/40586878/) explorent des mécanismes. Ils ne valident pas une biopsie systématique pour diagnostiquer une réaction à l’histamine. |
+| Hypermobilité et dysautonomie | Un regroupement clinique est décrit. La [revue systématique de 2025](https://pubmed.ncbi.nlm.nih.gov/40185471/) souligne les difficultés de définition des cas. |
+| Maladie cœliaque | Une atteinte de la muqueuse peut s’accompagner d’une [baisse de la DAO après héparine](https://pubmed.ncbi.nlm.nih.gov/3134178/). L’examen usuel de DAO sérique ne permet pas de diagnostiquer une maladie cœliaque. |
 
 ---
 

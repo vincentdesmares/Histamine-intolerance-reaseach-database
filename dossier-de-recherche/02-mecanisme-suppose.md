@@ -1,8 +1,8 @@
 # Le mécanisme supposé, pièce par pièce
 
-Dossier de recherche, partie 2 sur 24. État au 23 décembre 2026. [Retour au sommaire](../README.md)
+Dossier de recherche, partie 2 sur 24. Révision ciblée du 24 décembre 2026. [Retour au sommaire](../README.md)
 
-> Rédigé par Claude, une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
+> Rédigé avec une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
 
 L’organisme dégrade l’histamine par deux voies qui ne travaillent pas dans le même compartiment, et ce détail commande tout le reste. La DAO est une enzyme sécrétée, qui agit à l’extérieur des cellules, surtout dans la muqueuse de l’intestin grêle, le rein et le placenta. La HNMT est cytosolique, donc elle ne peut traiter que l’histamine déjà entrée dans une cellule, et c’est la voie principale du cerveau et des bronches.
 
@@ -31,5 +31,5 @@ C’est une démonstration propre du principe, et elle ne dit rien du patient. U
 ---
 
 Précédent : [Où la recherche est bloquée](01-ou-la-recherche-est-bloquee.md)\
-Suivant : [Le résultat qui casse le modèle](03-resultat-qui-casse-le-modele.md)\
+Suivant : [Ce que montre la souris sans DAO](03-resultat-qui-casse-le-modele.md)\
 [Sommaire](../README.md)

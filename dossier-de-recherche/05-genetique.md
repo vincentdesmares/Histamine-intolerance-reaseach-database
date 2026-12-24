@@ -1,32 +1,46 @@
-# La génétique : quatre variants qui n’en sont pas
+# Génétique d’AOC1 et limites des panels
 
-Dossier de recherche, partie 5 sur 24. État au 23 décembre 2026. [Retour au sommaire](../README.md)
+Dossier de recherche, partie 5 sur 24. Révision ciblée du 24 décembre 2026. [Retour au sommaire](../README.md)
 
-> Rédigé par Claude, une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
+> Rédigé avec une IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
 
-Les panels commerciaux de « déficit génétique en DAO » testent quatre variants du gène AOC1, toujours les mêmes. Deux études espagnoles les ont comparés entre patients et témoins, et les deux concluent à l’absence de différence, ce que leurs titres ne disent pas.
+**Porter un variant, présenter une activité enzymatique réduite et avoir des symptômes après un repas sont trois observations différentes.** Les études sur les panels de quatre variants d’*AOC1* ne les mesurent pas toutes chez les mêmes personnes.
 
-| Variant | Effet annoncé | Fréquence de l’allèle mineur | Comparaison cas contre témoins |
-| --- | --- | --- | --- |
-| rs10156191, p.Thr16Met | Activité réduite | 31,5 % | Non différente de la population européenne |
-| rs1049742, p.Ser332Phe | Activité réduite | 10 % | Non différente |
-| rs1049793, p.His664Asp | Activité réduite | 32,5 % | Non différente |
-| rs2052129, c.691G>T, promoteur | Expression réduite | 27 % | Non différente ; seul variant lié à une DAO sérique plus basse chez les homozygotes |
+## Ce que montre réellement la comparaison espagnole
 
-Les fréquences viennent de 100 femmes espagnoles ([Okutan, Madrid, 2023](https://pubmed.ncbi.nlm.nih.gov/37359379/)) ; la comparaison avec la population européenne vient de la même cohorte ([Okutan, 2023](https://pubmed.ncbi.nlm.nih.gov/36979637/)) et d’une série barcelonaise de 100 patients contre 100 témoins ([Duelo, 2024](https://pubmed.ncbi.nlm.nih.gov/38674832/)).
+Dans l’[étude pilote de Duelo et coll. (2024), résultats et figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC11054051/), les auteurs comparent 100 patients symptomatiques et 100 témoins.
 
-Faites l’arithmétique et le problème saute aux yeux. Avec des allèles à 27, 31 et 32 %, environ les trois quarts des Européens en bonne santé portent au moins un de ces variants. Un génotype présent chez trois personnes saines sur quatre ne peut pas être la cause d’une maladie rare, et appeler cela un « déficit » est un choix de vocabulaire, pas un résultat.
+Au moins un des quatre variants est présent chez **79 patients sur 100 et 72 témoins sur 100**. Pour l’homozygotie, c’est-à-dire la présence de deux copies du même variant, le texte annonce 36 % contre 9 % (p < 0,01). Ces chiffres posent un problème de dénombrement.
 
-La seule chose que l’équipe de Barcelone trouve, c’est un léger excès d’homozygotes et de scores de risque cumulés chez les patients. C’est faible, non répliqué, et dans une cohorte recrutée par un institut qui vend le diagnostic. Je le classe comme hypothèse, pas comme signal.
+| Décompte à partir des tableaux 3 et 4 | Patients | Témoins |
+| --- | ---: | ---: |
+| Somme des homozygotes par site pour les quatre variants | 12 + 1 + 4 + 19 = 36 | 4 + 0 + 5 + 0 = 9 |
+| Personnes homozygotes à un seul des trois sites du tableau 4 | 15 | 7 |
+| Personnes homozygotes à deux de ces trois sites | 10 | 1 |
+| **Personnes distinctes sur ces trois sites** | **25** | **8** |
 
-Voici ce qu’un vrai signal génétique ressemblerait, et ce qui manque. Un allèle rare avec perte de fonction démontrée, enrichi chez les cas, qui co-ségrège dans les familles, avec une relation dose-effet entre le nombre de copies et la sévérité. Rien de tel n’est publié, et à ma connaissance le gène AOC1 n’a jamais été séquencé en entier dans une cohorte bien phénotypée : on ne regarde que les quatre sites que les panels savent lire.
+Une personne homozygote à deux sites contribue deux fois à la première ligne. Le quatrième site, rs1049742, compte une patiente ou un patient homozygote et aucun témoin. On ignore si cette personne figure déjà parmi les 25. **D’après les effectifs imprimés, on obtient donc 25 à 26 personnes sur 100 contre 8 sur 100**. Ce recalcul ne remplace pas une correction des auteurs. Nous ne lui attribuons pas la valeur de p du texte.
 
-Il y a plus intéressant, et c’est un angle mort. Le variant Thr105Ile de la HNMT (rs11558538) réduit réellement l’activité et la stabilité thermique de l’enzyme, c’est démontré depuis 1998 sur protéine purifiée ([Preuss, Mayo Clinic](https://pubmed.ncbi.nlm.nih.gov/9547362/)). Il a été associé à l’asthme, à la dermatite atopique de l’enfant, à la maladie de Parkinson, au tremblement essentiel et à l’alcoolisme, dispersion qui évoque plus un biais de publication qu’un mécanisme unique.
+Le tableau 4 donne aussi 12 témoins mais 11 % pour CC/CC/GT. Pour rs10156191, ses effectifs témoins donnent 60 CC et 36 CT contre 61 et 35 dans le tableau 3. Les nombres d’homozygotes alternatifs concordent pour les trois sites. [Données transcrites](../data/genotypes-duelo.csv) et calcul reproductible avec `make quantifier`.
 
-Mais il n’a quasiment jamais été étudié dans l’intolérance à l’histamine, alors que la HNMT traite le compartiment intracellulaire, celui que la DAO ne touche pas. C’est le candidat le plus plausible qui n’a pas été testé dans le bon phénotype. Si je devais financer une seule étude génétique, ce serait le séquençage complet d’AOC1 et de HNMT chez les rares patients confirmés par provocation en aveugle, pas chez des volontaires auto-déclarés.
+Le signal mérite une réplication indépendante. Il ne donne pas la probabilité d’avoir la maladie après un résultat positif, car les chercheurs ont fixé le nombre de cas et de témoins au recrutement.
+
+Les patients venaient d’un centre spécialisé, les témoins d’un campus universitaire. La répartition par sexe différait et les témoins n’ont pas eu de dosage de DAO. L’étude ne valide pas de test prédictif individuel.
+
+## Quelles données peuvent être comparées ?
+
+Chez des femmes espagnoles atteintes de **fibromyalgie**, [Okutan et coll.](https://pubmed.ncbi.nlm.nih.gov/37359379/) rapportent des fréquences d’allèles mineurs de 31,5 % (rs10156191), 10 % (rs1049742), 32,5 % (rs1049793) et 27 % (rs2052129). Leur [comparaison avec la base européenne ALFA](https://pubmed.ncbi.nlm.nih.gov/36979637/) porte sur la fibromyalgie. Les fréquences de chaque allèle ne permettent pas, à elles seules, de calculer combien de personnes portent au moins un variant. Les sites peuvent être associés entre eux.
+
+Au Mexique, [Aguilar-Rodea et coll. (2025)](https://pubmed.ncbi.nlm.nih.gov/41007841/) trouvent au moins un allèle considéré à risque chez 78,57 % de 112 volontaires. Des apparentés de même génotype rapportent des symptômes différents. Le recrutement de volontaires et de familles limite la généralisation à la population du pays.
+
+Chez [200 nouveau-nés en bonne santé](https://pubmed.ncbi.nlm.nih.gov/40004469/), 132 portaient au moins un des variants. Ce résultat décrit la fréquence de génotypes à la naissance. Il ne chiffre ni un déficit enzymatique mesuré ni une intolérance future.
+
+## Une question de recherche
+
+Pour évaluer l’utilité d’un panel, il faudrait mesurer ce qu’il ajoute à l’histoire clinique dans une cohorte indépendante de patients symptomatiques, avec des critères définis à l’avance et sans utiliser le génotype pour classer les cas. Pour *HNMT*, le variant Thr105Ile modifie l’activité enzymatique ([Preuss et coll., 1998](https://pubmed.ncbi.nlm.nih.gov/9547362/)). Sa valeur diagnostique dans les réactions alimentaires reste à établir.
 
 ---
 
-Précédent : [Pourquoi le dosage sanguin de la DAO ne peut pas marcher](04-dosage-sanguin-dao.md)\
-Suivant : [Co-facteurs : le cuivre oui, la vitamine B6 non](06-cofacteurs.md)\
+Précédent : [Que mesure le dosage sanguin de la DAO ?](04-dosage-sanguin-dao.md)\
+Suivant : [DAO, cuivre et vitamines B6 et C](06-cofacteurs.md)\
 [Sommaire](../README.md)
