@@ -1,28 +1,30 @@
 # Alimentation : où est vraiment l’histamine
 
-Synthèse clinique, partie 5 sur 8. Mise à jour du 24 décembre 2026. [Retour au sommaire](../README.md)
+Synthèse clinique, partie 5 sur 8. Mise à jour du 25 décembre 2026. [Retour au sommaire](../README.md)
 
 > Document rédigé avec l’aide d’IA, sans relecture médicale. Ce n’est pas un avis médical et cela ne remplace pas une consultation.
 
 L’histamine peut s’accumuler dans des aliments fermentés, affinés ou mal conservés. Certains légumes en contiennent aussi. Une [équipe de Barcelone](https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338) a comparé les listes de dix publications. Seuls des aliments fermentés, comme les saucissons secs, les fromages affinés, le vin et la bière, en étaient systématiquement exclus. Pour la majorité des aliments écartés, cinq listes au plus sur dix recommandaient l’éviction.
 
-Parmi les produits vendus en Espagne recensés dans le [tableau 1 de Sánchez-Pérez et coll. (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338), le soja fermenté, la choucroute et l’aubergine avaient les teneurs moyennes en histamine les plus élevées. Le tableau ci-dessous reprend les concentrations en **mg/kg** pour les aliments et en **mg/L** pour le vin et la bière.
+Le [tableau 1 de Sánchez-Pérez et coll. (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338) rassemble les mesures de produits du marché espagnol. Voici les concentrations publiées en **mg/kg** pour les aliments et en **mg/L** pour le vin et la bière. Les trois lignes marquées † ou ‡ sont conservées pour vérification et exclues des calculs par portion.
 
 | Aliment | Moyenne | Maximum | Échantillons |
 | --- | ---: | ---: | ---: |
-| Produits fermentés au soja | 73,95 | 730,06 | 21 |
-| Choucroute | 43,74 | 80,12 | 5 |
 | Aubergine | 39,42 | 100,64 | 23 |
-| Fromages affinés, demi-affinés ou râpés | 33,10 | 389,86 | 80 |
-| Épinard | 31,77 | 69,72 | 18 |
-| Saucisses et saucissons secs fermentés | 21,57 | 474,82 | 424 |
+| Bière | 1,23 | 21,60 | 176 |
+| Choucroute ‡ | 43,74 | 80,12 | 5 |
 | Conserves et semi-conserves de poisson | 10,03 | 657,05 | 151 |
+| Épinard | 31,77 | 69,72 | 18 |
+| Fromages affinés, demi-affinés ou râpés | 33,10 | 389,86 | 80 |
+| Poisson blanc frais † | 1,14 | 36,55 | 31 |
+| Poisson gras frais | 3,27 | 111,26 | 49 |
+| Produits fermentés au soja | 73,95 | 730,06 | 21 |
+| Saucisses et saucissons secs fermentés | 21,57 | 474,82 | 424 |
+| Tomate | 2,51 | 17,07 | 53 |
 | Viande séchée ou salée † | 4,89 | 150 | 23 |
 | Vin | 3,63 | 34,25 | 299 |
-| Poisson gras frais | 3,27 | 111,26 | 49 |
-| Tomate | 2,51 | 17,07 | 53 |
-| Bière | 1,23 | 21,60 | 176 |
-| Poisson blanc frais † | 1,14 | 36,55 | 31 |
+
+‡ Pour la choucroute, l’écart-type publié est incompatible avec les bornes et les cinq mesures annoncées. [Contrôle des 36 catégories](../revue/alimentation-v2.md)
 
 † Pour ces deux lignes, le maximum publié dépasse la moyenne multipliée par le nombre d’échantillons. Les [chiffres d’origine](https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338) sont donc à vérifier avant de les utiliser.
 

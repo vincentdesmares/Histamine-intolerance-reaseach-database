@@ -2,6 +2,19 @@
 
 Chaque contrôle porte sur une version précise du texte et sur les sources consultées. Il aide à repérer les chiffres inexacts et les conclusions qui dépassent ce que l’étude permet d’affirmer. La relecture a été faite avec des IA, sans validation médicale.
 
+## Questions cliniques du 25 décembre 2026
+
+Quatre lectures ciblées examinent sept pistes complémentaires. Chaque fiche précise les populations, les résultats utilisables, les limites et la portée de lecture.
+
+- [Histamine, FODMAP et conséquences des évictions](alimentation-v2.md)
+- [Migraine, CGRP, cycle et grossesse](migraine-hormones.md)
+- [Allergie à l’alpha-gal et rôle des attentes](allergie-attentes.md)
+- [Reproductibilité et interprétation des dosages de DAO](fiabilite-dao.md)
+
+Ces lectures exploratoires sont incluses dans l’inventaire bibliographique. Elles restent hors du registre historique des affirmations et des conclusions cotées. Les [parcours de lecture](../data/parcours.json) renvoient à ces fiches et aux chapitres d’origine.
+
+La veille interroge PubMed, Europe PMC et ClinicalTrials.gov selon les [requêtes publiées](requetes-veille.json). Le [relevé daté](../data/veille.json) contient aussi des travaux indirects et peut inclure des prépublications. Chaque référence doit être contrôlée avant intégration à la synthèse. Le relevé suivant attend une relecture humaine avant sa publication.
+
 ## Mise à jour du 24 décembre 2026
 
 La [revue sur la DAO orale](dao-orale.md) examine neuf publications retenues parmi 94 notices. Son [protocole](protocole-dao-orale.md) précise la population, le comparateur et le critère choisis avant cette nouvelle recherche. Les [requêtes](requetes-dao.json), le [journal de recherche](journal-de-recherche.tsv), les [décisions sur les publications](selection-dao.tsv) et le [tri des registres](registres-dao.tsv) permettent de suivre la sélection.

@@ -1,4 +1,12 @@
 {% set data = config.extra.catalogue %}
+{% set outils = [
+  ('carte', 'Mécanismes', 'Relier les voies biologiques', 'M6 6l12 12M6 18 18 6M6 6v12M18 6v12'),
+  ('aliments', 'Aliments', 'Comparer les teneurs', 'M12 9C-2 2 3 23 10 21q2-1 4 0c7 2 12-19-2-12Zm0 0Q12 2 6 3m6 5q0-6 7-6-1 6-7 6Z'),
+  ('hypotheses', 'Hypothèses', 'Confronter deux pistes', 'M12 3v17M7 21h10M3 7l18-2M5 7l-4 8h8L5 7Zm14-2-4 8h8l-4-8ZM1 15q4 5 8 0m6-2q4 5 8 0'),
+  ('symptomes', 'Symptômes', 'Préparer une consultation', 'M2 12h5l3-9 4 18 3-9h5'),
+  ('chronologie', 'Chronologie', 'Suivre les publications', 'M4 8a9 9 0 1 1-1 7M3 3v6h6m3-2v5l4 2'),
+  ('veille', 'Veille', 'Repérer les nouveautés', 'M3 4a17 17 0 0 1 17 17M3 10a11 11 0 0 1 11 11M3 16a5 5 0 0 1 5 5H3z')
+] %}
 <div id="home">
   <div class="hero">
     <div class="wrap">
@@ -32,6 +40,19 @@
       </div>
     </div>
   </div>
+  <nav class="wrap" id="outils" aria-label="Outils interactifs">
+{% for slug, nom, phrase, trace in outils %}
+    <a href="#{{ slug }}">
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+        <path d="{{ trace }}"/>
+{% if slug == 'carte' %}
+        <g fill="var(--paper)"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="12" r="3"/></g>
+{% endif %}
+      </svg>
+      <strong>{{ nom }}</strong><small>{{ phrase }}</small>
+    </a>
+{% endfor %}
+  </nav>
   <div class="wrap section" id="discover">
     <div class="row">
       <h2>Explorer par thème</h2><a href="#fiches">Toutes les fiches {{ icon('arrow') }}</a>
@@ -39,6 +60,19 @@
     <div id="topics"></div>
     <noscript><a href="guide/">Consulter le sommaire de toutes les fiches</a></noscript>
   </div>
+  <section class="wrap section featured readings">
+    <div class="row"><h2>Questions cliniques</h2><a href="revue/">Méthode de lecture {{ icon('arrow') }}</a></div>
+    <div class="reading-grid">
+{% for slug, category, question in [
+  ('alimentation-v2','FODMAP et évictions','Qu’est-ce qui a changé dans l’assiette ?'),
+  ('migraine-hormones','Migraine, cycle et grossesse','Le repas précède-t-il les premiers signes de la crise ?'),
+  ('fiabilite-dao','Diagnostic','Deux laboratoires donneraient-ils le même résultat de DAO ?'),
+  ('allergie-attentes','Allergie et attentes','Une allergie peut-elle donner des troubles digestifs seuls ?')
+] %}
+      <a href="revue/{{ slug }}/"><span class="tag">{{ category }}</span><strong>{{ question }}</strong>{{ icon('arrow') }}</a>
+{% endfor %}
+    </div>
+  </section>
   <div class="wrap section featured">
     <div class="row">
       <h2>Ce que disent les études</h2><a href="#conclusions">Toutes les conclusions {{ icon('arrow') }}</a>
@@ -55,6 +89,16 @@
   <div id="types" aria-label="Type de contenu"></div>
   <p class="muted" id="count" role="status"></p>
   <div id="results"></div>
+</section>
+<section class="wrap" id="workspace" data-workflow="{{ config.repo_url }}/actions/workflows/veille-bibliographique.yml" hidden aria-labelledby="tool-heading">
+  <nav aria-label="Choisir un outil">
+{% for slug, nom, phrase, trace in outils %}
+    <a href="#{{ slug }}">{{ nom }}</a>
+{% endfor %}
+  </nav>
+  <h1 id="tool-heading" tabindex="-1"></h1>
+  <p id="tool-intro"></p>
+  <div id="panel"></div>
 </section>
 <dialog aria-labelledby="modal-heading">
   <div class="modal-top">

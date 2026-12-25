@@ -1,0 +1,635 @@
+{
+  "date": "2026-12-25",
+  "requetes": {
+    "pubmed": "(\"histamine intolerance\"[tiab] OR \"ingested histamine\"[tiab] OR \"low histamine diet\"[tiab] OR (\"dietary histamine\"[tiab] AND (symptom*[tiab] OR migraine[tiab] OR headache[tiab])) OR (\"diamine oxidase\"[tiab] AND (migraine[tiab] OR \"food allergy\"[tiab] OR (supplementation[tiab] AND histamine[tiab]))) OR (histamine[tiab] AND (FODMAP*[tiab] OR \"menstrual cycle\"[tiab] OR nocebo[tiab])) OR (\"alpha-gal syndrome\"[tiab] AND \"gastrointestinal symptoms\"[tiab])) AND 2025/01/01:3000[dp]",
+    "europe_pmc": "(TITLE_ABS:(\"histamine intolerance\" OR \"ingested histamine\" OR \"low histamine diet\") OR (TITLE_ABS:\"dietary histamine\" AND TITLE_ABS:(symptom* OR migraine OR headache)) OR (TITLE_ABS:\"diamine oxidase\" AND (TITLE_ABS:(migraine OR \"food allergy\") OR (TITLE_ABS:supplementation AND TITLE_ABS:histamine))) OR (TITLE_ABS:histamine AND TITLE_ABS:(FODMAP* OR \"menstrual cycle\" OR nocebo)) OR (TITLE_ABS:\"alpha-gal syndrome\" AND TITLE_ABS:\"gastrointestinal symptoms\")) AND FIRST_PDATE:[2025-01-01 TO 3000-12-31] AND SRC:(MED OR PMC OR PPR)",
+    "clinicaltrials": "\"histamine intolerance\" OR \"low histamine diet\" OR \"dietary histamine\" OR AREA[InterventionName](\"diamine oxidase\" OR \"DAOsin\" OR \"DAOfood\")"
+  },
+  "totaux": {
+    "pubmed": 65,
+    "europe_pmc": 61,
+    "clinicaltrials": 14
+  },
+  "distincts": 84,
+  "connus": 31,
+  "candidats": [
+    {
+      "id": "PMID:43192559",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192559/",
+      "titre": "[S1 Guideline of the German Society of Neurogastroenterology and Motility (DGNM): Nutritional Management of Disorders of Gut-Brain Interaction (DGBI) - A Symptom-Oriented, Evidence-Based Approach to Clinical Practice].",
+      "annee": "2026",
+      "doi": "10.1055/a-2932-2841",
+      "pmcid": "",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:41939641",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41939641/",
+      "titre": "Alpha-Gal Syndrome in a Pediatric Patient From Northeast Florida.",
+      "annee": "2026",
+      "doi": "10.7759/cureus.104623",
+      "pmcid": "PMC13046209",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:43093454",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43093454/",
+      "titre": "Analytical Methods for the Determination of Diamine Oxidase (DAO) Activity: A Comprehensive Review.",
+      "annee": "2026",
+      "doi": "10.3390/molecules31224054",
+      "pmcid": "PMC13806729",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:41943512",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41943512/",
+      "titre": "Anaphylactic transfusion reaction to group B platelets related to alpha-gal syndrome: A case report.",
+      "annee": "2026",
+      "doi": "10.1111/trf.70212",
+      "pmcid": "PMC13452608",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:43099717",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099717/",
+      "titre": "Beyond red meat: fish roe-associated reactions in patients with alpha-gal syndrome-a case series from Sri Lanka.",
+      "annee": "2026",
+      "doi": "10.1186/s13223-026-01059-5",
+      "pmcid": "PMC13813433",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:43082019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43082019/",
+      "titre": "Daily dietary histamine intake and symptom severity in mastocytosis: a 14-day real-world pilot study using the DREAMS app.",
+      "annee": "2026",
+      "doi": "10.23822/eurannaci.1764-1489.470",
+      "pmcid": "",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:42650803",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42650803/",
+      "titre": "Diamine Oxidase and Gastrointestinal Diseases.",
+      "annee": "2026",
+      "doi": "10.3390/biom16081136",
+      "pmcid": "PMC13511564",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:42491458",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42491458/",
+      "titre": "Diamine Oxidase Supplementation for Histamine Regulation in Constipation-Predominant Irritable Bowel Syndrome: A Case Report.",
+      "annee": "2026",
+      "doi": "",
+      "pmcid": "PMC13377774",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "NCT07501520",
+      "url": "https://clinicaltrials.gov/study/NCT07501520",
+      "titre": "Effect of Low Histamine-Based Modified Mediterranean Diet in Multiple Sclerosis",
+      "annee": "2026",
+      "doi": "",
+      "pmcid": "",
+      "origines": [
+        "ClinicalTrials.gov"
+      ]
+    },
+    {
+      "id": "PMID:41475505",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41475505/",
+      "titre": "Effective in vitro evaluation of biogenic amines in fermented food using mast cells.",
+      "annee": "2026",
+      "doi": "10.1016/j.fct.2025.115925",
+      "pmcid": "",
+      "origines": [
+        "PubMed"
+      ]
+    },
+    {
+      "id": "PMID:41241218",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41241218/",
+      "titre": "Extra increase in exhaled hydrogen during fructose malabsorption breath tests is linked to additional food intolerance/malabsorption and/or Helicobacter pylori.",
+      "annee": "2026",
+      "doi": "10.1016/j.clnesp.2025.11.007",
+      "pmcid": "",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:42880128",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42880128/",
+      "titre": "Food intolerance/malabsorption in Hashimoto's thyroiditis.",
+      "annee": "2026",
+      "doi": "10.1016/j.clinsp.2026.101168",
+      "pmcid": "PMC13691497",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PPR1263704",
+      "url": "https://europepmc.org/article/PPR/PPR1263704",
+      "titre": "Gastrointestinal-Predominant Alpha-Gal Syndrome with Severe Eosinophilia in a Child: A Case Report from Sri Lanka",
+      "annee": "2026",
+      "doi": "10.21203/rs.3.rs-9957826/v1",
+      "pmcid": "",
+      "origines": [
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:41704248",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41704248/",
+      "titre": "Glutamine alleviates feed restriction-induced barrier function injury in yak rumen epithelium.",
+      "annee": "2026",
+      "doi": "10.1016/j.aninu.2025.09.006",
+      "pmcid": "PMC12907834",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:42222207",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42222207/",
+      "titre": "Histamine Intolerance Through a Functional Medicine Lens: A Systems-Based Review.",
+      "annee": "2026",
+      "doi": "",
+      "pmcid": "PMC13218810",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:42370768",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42370768/",
+      "titre": "Idiopathic anaphylaxis and histamine dysregulation: Revisiting pathophysiologic assumptions.",
+      "annee": "2026",
+      "doi": "10.1097/01.npr.0000000000000455",
+      "pmcid": "",
+      "origines": [
+        "PubMed"
+      ]
+    },
+    {
+      "id": "PMID:41914534",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41914534/",
+      "titre": "Immunohistochemical Study of Diamine Oxidase at the Upper Gastrointestinal Tract in Patients With Gastrointestinal-Mediated Food Allergy.",
+      "annee": "2026",
+      "doi": "10.4168/aair.2026.18.2.286",
+      "pmcid": "PMC13047433",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PPR1152596",
+      "url": "https://europepmc.org/article/PPR/PPR1152596",
+      "titre": "Intra familial expression of Alpha tryptasemia",
+      "annee": "2026",
+      "doi": "10.21203/rs.3.rs-8193743/v1",
+      "pmcid": "",
+      "origines": [
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:41656705",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41656705/",
+      "titre": "Irritable bowel syndrome with diarrhea: time to change practice?",
+      "annee": "2026",
+      "doi": "10.1097/mog.0000000000001157",
+      "pmcid": "PMC13048311",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:42311333",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42311333/",
+      "titre": "MEAT PIES: Mammalian Meat Allergy in Patients Investigated for Gastrointestinal Symptoms: Detection of Mammalian Meat Allergy in the Gastroenterology Outpatient Department, Cairns Hospital, Queensland, Australia.",
+      "annee": "2026",
+      "doi": "10.1002/jgh3.70433",
+      "pmcid": "PMC13270493",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:42801160",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42801160/",
+      "titre": "Nutrition and Endometriosis: Current Evidence on Dietary Risk Factors and Clinical Impact - A Narrative Review.",
+      "annee": "2026",
+      "doi": "10.2147/jir.s612344",
+      "pmcid": "PMC13615762",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:43174861",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43174861/",
+      "titre": "Nutritional Aspects of Ehlers-Danlos Syndrome: A Narrative Review of Available Evidence.",
+      "annee": "2026",
+      "doi": "10.3390/nu18233894",
+      "pmcid": "PMC13861280",
+      "origines": [
+        "PubMed"
+      ]
+    },
+    {
+      "id": "PMID:42439652",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42439652/",
+      "titre": "Plant-Derived Diamine Oxidase Modulation of Histamine-Induced Ca2+ Release in Intestinal Caco-2 Cells: A Cellular System to Evaluate Its Histaminase Efficacy.",
+      "annee": "2026",
+      "doi": "10.3390/cells15131175",
+      "pmcid": "PMC13359489",
+      "origines": [
+        "PubMed"
+      ]
+    },
+    {
+      "id": "PMID:42696872",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42696872/",
+      "titre": "Post-orgasmic illness syndrome: possible role of mast cells, immunoglobulins, and multi-organ system inflammatory response.",
+      "annee": "2026",
+      "doi": "10.1093/sxmrev/qeag067",
+      "pmcid": "",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PPR1345523",
+      "url": "https://europepmc.org/article/PPR/PPR1345523",
+      "titre": "Prevalence of Diamine Oxidase-Encoding Gene Variants and Their Association with Self-Reported Symptoms Among Adults with Adverse Food Reactions in Ganzhou, Eastern China",
+      "annee": "2026",
+      "doi": "10.20944/preprints202610.1884.v1",
+      "pmcid": "",
+      "origines": [
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "NCT07632040",
+      "url": "https://clinicaltrials.gov/study/NCT07632040",
+      "titre": "Pseudoallergen-Free and Low-Histamine Diet in Adolescents With Chronic Spontaneous Urticaria",
+      "annee": "2026",
+      "doi": "",
+      "pmcid": "",
+      "origines": [
+        "ClinicalTrials.gov"
+      ]
+    },
+    {
+      "id": "PMID:41950737",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41950737/",
+      "titre": "Response to antihistamines in post-burn pruritus is associated with gut microbiota composition and function: A prospective cohort study with a nested case-control analysis.",
+      "annee": "2026",
+      "doi": "10.1016/j.burns.2026.108005",
+      "pmcid": "",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:42459899",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42459899/",
+      "titre": "Severe recurrent anaphylaxis: investigating underlying mechanisms beyond IgE-mediated allergy - a case report.",
+      "annee": "2026",
+      "doi": "10.3389/falgy.2026.1866446",
+      "pmcid": "PMC13369475",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:41392404",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41392404/",
+      "titre": "Silane-Coupling Impelled Metal Oxide-MXene Proximity: An Electrochemical Probe for Tracking Enteral Histaminosis In Vitro.",
+      "annee": "2026",
+      "doi": "10.1021/acsbiomaterials.5c01448",
+      "pmcid": "",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:42807181",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42807181/",
+      "titre": "The Role of Diet in the Management of Chronic Idiopathic Urticaria: A Scoping Review.",
+      "annee": "2026",
+      "doi": "10.7759/cureus.115321",
+      "pmcid": "PMC13617321",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:41553273",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41553273/",
+      "titre": "Understanding Alpha-Gal Syndrome: A Systematic Review and Meta-Analysis of Clinical Manifestations and Outcomes.",
+      "annee": "2026",
+      "doi": "10.1111/nmo.70245",
+      "pmcid": "",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:40336389",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40336389/",
+      "titre": "[Food intolerances: more often suspected than confirmed].",
+      "annee": "2025",
+      "doi": "10.23785/praxis.2025.04.004",
+      "pmcid": "",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:40627139",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40627139/",
+      "titre": "[Low pseudoallergen and histamine diet: a therapeutic approach in patients with chronic spontaneous urticaria.].",
+      "annee": "2025",
+      "doi": "10.29262/ram.v72i2.1452",
+      "pmcid": "",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PPR1063367",
+      "url": "https://europepmc.org/article/PPR/PPR1063367",
+      "titre": "A Diamine Oxidase from Glutamicibacter halophytocola for the Degradation of Histamine and Tyramine in Foods",
+      "annee": "2025",
+      "doi": "10.20944/preprints202508.0216.v1",
+      "pmcid": "",
+      "origines": [
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:40507120",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40507120/",
+      "titre": "A Murine Model of High Dietary Histamine Intake: Impact on Histamine Contents and Release in Neural and Extraneural Tissues.",
+      "annee": "2025",
+      "doi": "10.3390/nu17111851",
+      "pmcid": "PMC12156955",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:39927113",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39927113/",
+      "titre": "Alpha-gal syndrome and the gastrointestinal reaction: a narrative review.",
+      "annee": "2025",
+      "doi": "10.3389/falgy.2025.1535103",
+      "pmcid": "PMC11802538",
+      "origines": [
+        "PubMed"
+      ]
+    },
+    {
+      "id": "PMID:39615839",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39615839/",
+      "titre": "Alpha-Gal Syndrome: A Review for the General Internist.",
+      "annee": "2025",
+      "doi": "10.1016/j.amjms.2024.11.015",
+      "pmcid": "",
+      "origines": [
+        "PubMed"
+      ]
+    },
+    {
+      "id": "PMID:39601456",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39601456/",
+      "titre": "Case Report: Alpha-Gal Diagnosis in an Adolescent With Cystic Fibrosis.",
+      "annee": "2025",
+      "doi": "10.1002/ppul.27424",
+      "pmcid": "",
+      "origines": [
+        "PubMed"
+      ]
+    },
+    {
+      "id": "PMID:39857121",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39857121/",
+      "titre": "Comorbidity of Histamine Intolerance and Polyvalent Allergy: A Case Report and Literature Review.",
+      "annee": "2025",
+      "doi": "10.3390/healthcare13020094",
+      "pmcid": "PMC11764574",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:40449879",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40449879/",
+      "titre": "Diamine oxidase acts as a novel risk factor in abnormal inflammation via mediating \"cytosolic ROS-autophagy-IFN-γ\" axis in NK cells.",
+      "annee": "2025",
+      "doi": "10.1016/j.lfs.2025.123775",
+      "pmcid": "",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PPR1044739",
+      "url": "https://europepmc.org/article/PPR/PPR1044739",
+      "titre": "Histamine Metabolism in IBD: Towards Precision Nutrition",
+      "annee": "2025",
+      "doi": "10.20944/preprints202507.0059.v1",
+      "pmcid": "",
+      "origines": [
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:40806058",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40806058/",
+      "titre": "Histamine Metabolism in IBD: Towards Precision Nutrition.",
+      "annee": "2025",
+      "doi": "10.3390/nu17152473",
+      "pmcid": "PMC12348536",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:40342122",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40342122/",
+      "titre": "Mechanisms and implications of histamine-induced reactions and complications.",
+      "annee": "2025",
+      "doi": "10.15586/aei.v53i3.1272",
+      "pmcid": "",
+      "origines": [
+        "PubMed"
+      ]
+    },
+    {
+      "id": "PMID:41037842",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41037842/",
+      "titre": "Multivariate statistical optimization of the ultrasonic-assisted extraction of diamine oxidase (DAO) from pea sprout.",
+      "annee": "2025",
+      "doi": "10.1016/j.ultsonch.2025.107588",
+      "pmcid": "PMC12524170",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:40431369",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40431369/",
+      "titre": "Prevalence of Intolerance to Amines and Salicylates in Individuals with Atopic Dermatitis: A Systematic Review and Meta-Analysis.",
+      "annee": "2025",
+      "doi": "10.3390/nu17101628",
+      "pmcid": "PMC12114600",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:40339651",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40339651/",
+      "titre": "Recombinant production of a diamine oxidase in Komagataella phaffii and in vitro degradation of histamine in simulated intestinal fluid.",
+      "annee": "2025",
+      "doi": "10.1016/j.jbiotec.2025.05.003",
+      "pmcid": "",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:40294029",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40294029/",
+      "titre": "Regulation of diel locomotor activity and retinal responses of Anopheles stephensi by ingested histamine and serotonin is temperature- and infection-dependent.",
+      "annee": "2025",
+      "doi": "10.1371/journal.ppat.1013139",
+      "pmcid": "PMC12058162",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:40028674",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40028674/",
+      "titre": "The Role of Mast Cells in the Development and Advancement of Endometriosis.",
+      "annee": "2025",
+      "doi": "10.1111/aji.70019",
+      "pmcid": "",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:40948629",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40948629/",
+      "titre": "The study of the antinutritional threshold of glycinin in piglets: impact on growth performance, nutrient digestion, allergic reactions, intestinal permeability and morphology.",
+      "annee": "2025",
+      "doi": "10.3389/fvets.2025.1646816",
+      "pmcid": "PMC12426009",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:40343124",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40343124/",
+      "titre": "The tree of life of copper-containing amine oxidases.",
+      "annee": "2025",
+      "doi": "10.3389/fpls.2025.1544527",
+      "pmcid": "PMC12058724",
+      "origines": [
+        "PubMed",
+        "Europe PMC"
+      ]
+    },
+    {
+      "id": "PMID:41343140",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41343140/",
+      "titre": "Toward food-grade production of the Glutamicibacter halophytocola diamine oxidase using Komagataella phaffii.",
+      "annee": "2025",
+      "doi": "10.1186/s13568-025-01990-7",
+      "pmcid": "PMC12708439",
+      "origines": [
+        "PubMed"
+      ]
+    },
+    {
+      "id": "NCT05389761",
+      "url": "https://clinicaltrials.gov/study/NCT05389761",
+      "titre": "Fibromyalgia Treatment With Enzyme DAO",
+      "annee": "2022",
+      "doi": "",
+      "pmcid": "",
+      "origines": [
+        "ClinicalTrials.gov"
+      ]
+    },
+    {
+      "id": "NCT02047136",
+      "url": "https://clinicaltrials.gov/study/NCT02047136",
+      "titre": "Dietary Treatment for Chronic Urticaria",
+      "annee": "2014",
+      "doi": "",
+      "pmcid": "",
+      "origines": [
+        "ClinicalTrials.gov"
+      ]
+    }
+  ]
+}

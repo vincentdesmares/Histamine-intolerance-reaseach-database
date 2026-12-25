@@ -13,6 +13,10 @@
   <link rel="icon" type="image/svg+xml" href="{{ 'atlas.svg'|url }}">
   <link rel="preload" href="{{ 'fonts/newsreader.woff2'|url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ 'atlas.css'|url }}">
+{% if index_json %}
+  <link rel="stylesheet" href="{{ 'outils.css'|url }}">
+  <script src="{{ 'outils.js'|url }}" defer></script>
+{% endif %}
   <script src="{{ 'atlas.js'|url }}" defer></script>
 </head>
 <body>
@@ -39,6 +43,7 @@
     <a class="brand" href="{{ home }}"><img alt="" src="{{ 'atlas.svg'|url }}" width="39" height="39">Atlas Histamine</a>
     <nav id="nav" aria-label="Navigation principale">
       <a href="{{ home }}" data-nav="explorer">Explorer</a>
+      <a href="{{ home }}#outils" data-nav="outils">Outils</a>
       <a href="{{ home }}#etudes" data-nav="etudes">Études</a>
       <a href="{{ home }}#essais" data-nav="essais">Essais cliniques</a>
       <a href="{{ home }}#conclusions" data-nav="conclusions">Conclusions</a>

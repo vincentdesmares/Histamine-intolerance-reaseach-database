@@ -1,13 +1,14 @@
 type,identifiant,domaine,nb_fiches,occurrences,libelle_principal,fiches_citantes,url,pmid
 pmc,PMC8511827,pmc.ncbi.nlm.nih.gov,7,12,recommandation germanophone de 2021,methode-de-recherche.md;synthese-clinique/01-essentiel.md;synthese-clinique/02-page-pour-le-medecin.md;synthese-clinique/03-diagnostic.md;synthese-clinique/04-traitements.md;synthese-clinique/05-alimentation.md;synthese-clinique/06-travaux-par-pays.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827,34651098
+pmc,PMC11300302,pmc.ncbi.nlm.nih.gov,7,8,essai croisé suédois,README.md;revue/alimentation-v2.md;revue/migraine-hormones.md;synthese-clinique/01-essentiel.md;synthese-clinique/03-diagnostic.md;synthese-clinique/04-traitements.md;synthese-clinique/06-travaux-par-pays.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC11300302/,38769188
+pubmed,PMID:37648152,pubmed.ncbi.nlm.nih.gov,6,9,Munich,README.md;dossier-de-recherche/01-ou-la-recherche-est-bloquee.md;dossier-de-recherche/21-experience-proposee.md;revue/allergie-attentes.md;synthese-clinique/01-essentiel.md;synthese-clinique/03-diagnostic.md,https://pubmed.ncbi.nlm.nih.gov/37648152/,37648152
+pmc,PMC10346277,pmc.ncbi.nlm.nih.gov,6,6,cohorte suédoise de 1 051 adultes,README.md;dossier-de-recherche/01-ou-la-recherche-est-bloquee.md;dossier-de-recherche/04-dosage-sanguin-dao.md;revue/fiabilite-dao.md;synthese-clinique/01-essentiel.md;synthese-clinique/03-diagnostic.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC10346277/,37447214
 pmc,PMC8989821,pmc.ncbi.nlm.nih.gov,6,6,souris sans DAO,README.md;dossier-de-recherche/01-ou-la-recherche-est-bloquee.md;dossier-de-recherche/02-mecanisme-suppose.md;dossier-de-recherche/03-resultat-qui-casse-le-modele.md;dossier-de-recherche/19-hypotheses.md;dossier-de-recherche/23-questions-ouvertes.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8989821/,35303133
-pubmed,PMID:37648152,pubmed.ncbi.nlm.nih.gov,5,8,Munich,README.md;dossier-de-recherche/01-ou-la-recherche-est-bloquee.md;dossier-de-recherche/21-experience-proposee.md;synthese-clinique/01-essentiel.md;synthese-clinique/03-diagnostic.md,https://pubmed.ncbi.nlm.nih.gov/37648152/,37648152
-pmc,PMC11300302,pmc.ncbi.nlm.nih.gov,5,6,essai croisé suédois,README.md;synthese-clinique/01-essentiel.md;synthese-clinique/03-diagnostic.md;synthese-clinique/04-traitements.md;synthese-clinique/06-travaux-par-pays.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC11300302/,38769188
-pmc,PMC10346277,pmc.ncbi.nlm.nih.gov,5,5,cohorte suédoise de 1 051 adultes,README.md;dossier-de-recherche/01-ou-la-recherche-est-bloquee.md;dossier-de-recherche/04-dosage-sanguin-dao.md;synthese-clinique/01-essentiel.md;synthese-clinique/03-diagnostic.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC10346277/,37447214
 pubmed,PMID:9547362,pubmed.ncbi.nlm.nih.gov,5,5,"Preuss et coll., 1998",dossier-de-recherche/05-genetique.md;dossier-de-recherche/10-hnmt.md;dossier-de-recherche/13-voie-par-voie.md;dossier-de-recherche/19-hypotheses.md;dossier-de-recherche/23-questions-ouvertes.md,https://pubmed.ncbi.nlm.nih.gov/9547362/,9547362
 pubmed,PMID:10779295,pubmed.ncbi.nlm.nih.gov,4,5,Kanny 1993,dossier-de-recherche/19-hypotheses.md;dossier-de-recherche/22-audit-des-sources-mondiales.md;synthese-clinique/03-diagnostic.md;synthese-clinique/06-travaux-par-pays.md,https://pubmed.ncbi.nlm.nih.gov/10779295/,10779295
 clinicaltrials,NCT07397962,clinicaltrials.gov,4,4,NCT07397962,dossier-de-recherche/07-bacteries.md;dossier-de-recherche/18-solidite-de-la-litterature.md;synthese-clinique/04-traitements.md;synthese-clinique/07-essais-en-cours.md,https://clinicaltrials.gov/study/NCT07397962,
 pubmed,PMID:19178400,pubmed.ncbi.nlm.nih.gov,4,4,Allergy 2009,dossier-de-recherche/10-hnmt.md;dossier-de-recherche/13-voie-par-voie.md;dossier-de-recherche/19-hypotheses.md;dossier-de-recherche/23-questions-ouvertes.md,https://pubmed.ncbi.nlm.nih.gov/19178400/,19178400
+pubmed,PMID:21165702,pubmed.ncbi.nlm.nih.gov,4,4,essai autrichien,dossier-de-recherche/21-experience-proposee.md;revue/allergie-attentes.md;synthese-clinique/03-diagnostic.md;synthese-clinique/04-traitements.md,https://pubmed.ncbi.nlm.nih.gov/21165702/,21165702
 pubmed,PMID:30654600,pubmed.ncbi.nlm.nih.gov,4,4,"Hirasawa, Int J Mol Sci 2019",dossier-de-recherche/08-production-endogene-hdc.md;dossier-de-recherche/13-voie-par-voie.md;dossier-de-recherche/19-hypotheses.md;dossier-de-recherche/23-questions-ouvertes.md,https://pubmed.ncbi.nlm.nih.gov/30654600/,30654600
 pubmed,PMID:39988359,pubmed.ncbi.nlm.nih.gov,4,4,Gut 2025,dossier-de-recherche/09-degranulation-sans-ige.md;dossier-de-recherche/13-voie-par-voie.md;dossier-de-recherche/19-hypotheses.md;dossier-de-recherche/23-questions-ouvertes.md,https://pubmed.ncbi.nlm.nih.gov/39988359/,39988359
 clinicaltrials,NCT03298568,clinicaltrials.gov,3,5,NCT03298568,dossier-de-recherche/18-solidite-de-la-litterature.md;synthese-clinique/04-traitements.md;synthese-clinique/07-essais-en-cours.md,https://clinicaltrials.gov/study/NCT03298568,
@@ -15,31 +16,35 @@ clinicaltrials,NCT07027943,clinicaltrials.gov,3,5,NCT07027943,dossier-de-recherc
 pubmed,PMID:15603203,pubmed.ncbi.nlm.nih.gov,3,4,dix volontaires saines,dossier-de-recherche/21-experience-proposee.md;dossier-de-recherche/22-audit-des-sources-mondiales.md;synthese-clinique/03-diagnostic.md,https://pubmed.ncbi.nlm.nih.gov/15603203/,15603203
 pubmed,PMID:6403048,pubmed.ncbi.nlm.nih.gov,3,4,Biochim Biophys Acta 1983,dossier-de-recherche/10-hnmt.md;dossier-de-recherche/13-voie-par-voie.md;dossier-de-recherche/23-questions-ouvertes.md,https://pubmed.ncbi.nlm.nih.gov/6403048/,6403048
 guideline,www.awmf.org,www.awmf.org,3,3,annoncée depuis août 2026,methode-de-recherche.md;synthese-clinique/02-page-pour-le-medecin.md;synthese-clinique/07-essais-en-cours.md,https://www.awmf.org/aktuelles/awmf-aktuell/vorgehen-bei-verdacht-auf-unvertraeglichkeit-gegenueber-histamin-in-nahrungsmitteln-/-nahrungshistamin,
-pubmed,PMID:21165702,pubmed.ncbi.nlm.nih.gov,3,3,essai autrichien,dossier-de-recherche/21-experience-proposee.md;synthese-clinique/03-diagnostic.md;synthese-clinique/04-traitements.md,https://pubmed.ncbi.nlm.nih.gov/21165702/,21165702
+pmc,PMC12249752,pmc.ncbi.nlm.nih.gov,3,3,série de 30 femmes suivies avant et pendant leur grossesse,dossier-de-recherche/19-hypotheses.md;revue/migraine-hormones.md;synthese-clinique/04-traitements.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC12249752/,40648942
+pmc,PMC8511827,pmc.ncbi.nlm.nih.gov,3,3,recommandation de 2021,dossier-de-recherche/17-diagnostics-voisins.md;dossier-de-recherche/22-audit-des-sources-mondiales.md;revue/alimentation-v2.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827/,34651098
+pubmed,PMID:29475774,pubmed.ncbi.nlm.nih.gov,3,3,"Izquierdo-Casas, Espagne, 2019",revue/migraine-hormones.md;synthese-clinique/04-traitements.md;synthese-clinique/07-essais-en-cours.md,https://pubmed.ncbi.nlm.nih.gov/29475774/,29475774
 pubmed,PMID:31476322,pubmed.ncbi.nlm.nih.gov,3,3,critères consensuels,dossier-de-recherche/11-terrains.md;dossier-de-recherche/13-voie-par-voie.md;dossier-de-recherche/19-hypotheses.md,https://pubmed.ncbi.nlm.nih.gov/31476322/,31476322
 pubmed,PMID:35149385,pubmed.ncbi.nlm.nih.gov,3,3,Biomed Pharmacother 2022,dossier-de-recherche/10-hnmt.md;dossier-de-recherche/13-voie-par-voie.md;dossier-de-recherche/19-hypotheses.md,https://pubmed.ncbi.nlm.nih.gov/35149385/,35149385
-pubmed,PMID:35895832,pubmed.ncbi.nlm.nih.gov,3,3,"De Palma, 2022, Science Translational Medicine",dossier-de-recherche/07-bacteries.md;dossier-de-recherche/13-voie-par-voie.md;dossier-de-recherche/19-hypotheses.md,https://pubmed.ncbi.nlm.nih.gov/35895832/,35895832
+pubmed,PMID:35895832,pubmed.ncbi.nlm.nih.gov,3,3,"De Palma et coll., 2022",dossier-de-recherche/07-bacteries.md;dossier-de-recherche/13-voie-par-voie.md;dossier-de-recherche/19-hypotheses.md,https://pubmed.ncbi.nlm.nih.gov/35895832/,35895832
 pubmed,PMID:40185471,pubmed.ncbi.nlm.nih.gov,3,3,Ann Allergy Asthma Immunol 2025,dossier-de-recherche/11-terrains.md;dossier-de-recherche/13-voie-par-voie.md;dossier-de-recherche/17-diagnostics-voisins.md,https://pubmed.ncbi.nlm.nih.gov/40185471/,40185471
-pubmed,PMID:40586878,pubmed.ncbi.nlm.nih.gov,3,3,"Talley, Newcastle, 2025",dossier-de-recherche/07-bacteries.md;dossier-de-recherche/17-diagnostics-voisins.md;dossier-de-recherche/19-hypotheses.md,https://pubmed.ncbi.nlm.nih.gov/40586878/,40586878
+web,www.ameli.fr,www.ameli.fr,3,3,sans surveillance médicale,revue/alimentation-v2.md;revue/allergie-attentes.md;synthese-clinique/05-alimentation.md,https://www.ameli.fr/assure/sante/themes/allergie-alimentaire/que-faire-consultation-medicale,
 pmc,PMC8143338,pmc.ncbi.nlm.nih.gov,2,6,comparaison de dix publications,synthese-clinique/01-essentiel.md;synthese-clinique/05-alimentation.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338,33919293
 clinicaltrials,NCT06710366,clinicaltrials.gov,2,3,NCT06710366,dossier-de-recherche/18-solidite-de-la-litterature.md;synthese-clinique/07-essais-en-cours.md,https://clinicaltrials.gov/study/NCT06710366,
+isrctn,ISRCTN64888465,www.isrctn.com,2,3,"ISRCTN64888465, Barcelone",revue/alimentation-v2.md;synthese-clinique/07-essais-en-cours.md,https://www.isrctn.com/pdf/ISRCTN64888465,
 pubmed,PMID:9020424,pubmed.ncbi.nlm.nih.gov,2,3,1996,dossier-de-recherche/19-hypotheses.md;dossier-de-recherche/22-audit-des-sources-mondiales.md,https://pubmed.ncbi.nlm.nih.gov/9020424/,9020424
+web,agriculture.gouv.fr,agriculture.gouv.fr,2,3,ne détruit pas l’histamine déjà formée,revue/alimentation-v2.md;synthese-clinique/05-alimentation.md,https://agriculture.gouv.fr/lhistamine,
 web,www.nogr.org,www.nogr.org,2,3,revue russe de 2024,methode-de-recherche.md;synthese-clinique/06-travaux-par-pays.md,https://www.nogr.org/jour/article/download/2820/2420,
 clinicaltrials,NCT02418221,clinicaltrials.gov,2,2,provocation aux amines,dossier-de-recherche/18-solidite-de-la-litterature.md;synthese-clinique/07-essais-en-cours.md,https://clinicaltrials.gov/study/NCT02418221,
 clinicaltrials,NCT06715163,clinicaltrials.gov,2,2,registre NCT06715163,dossier-de-recherche/22-audit-des-sources-mondiales.md;synthese-clinique/07-essais-en-cours.md,https://clinicaltrials.gov/study/NCT06715163,
+clinicaltrials,NCT07765979,clinicaltrials.gov,2,2,"NCT07765979, Turquie",revue/alimentation-v2.md;synthese-clinique/07-essais-en-cours.md,https://clinicaltrials.gov/study/NCT07765979,
 clinicaltrials,NCT07934953,clinicaltrials.gov,2,2,NCT07934953,dossier-de-recherche/18-solidite-de-la-litterature.md;synthese-clinique/07-essais-en-cours.md,https://clinicaltrials.gov/study/NCT07934953,
 isrctn,ISRCTN10091019,www.isrctn.com,2,2,registre ISRCTN10091019,synthese-clinique/04-traitements.md;synthese-clinique/07-essais-en-cours.md,https://www.isrctn.com/pdf/ISRCTN10091019,
+pmc,PMC10574399,pmc.ncbi.nlm.nih.gov,2,2,"Arih, Slovénie, 2023",revue/fiabilite-dao.md;synthese-clinique/03-diagnostic.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC10574399/,37836530
 pmc,PMC10607251,pmc.ncbi.nlm.nih.gov,2,2,tableau 2 d’Okutan et coll. (2023),dossier-de-recherche/18-solidite-de-la-litterature.md;synthese-clinique/04-traitements.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC10607251/,37892588
 pmc,PMC11054051,pmc.ncbi.nlm.nih.gov,2,2,"étude pilote de Duelo et coll. (2024), résultats et figure 1",dossier-de-recherche/05-genetique.md;synthese-clinique/03-diagnostic.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC11054051/,38674832
 pmc,PMC11855045,pmc.ncbi.nlm.nih.gov,2,2,Fortes Marin et coll.,dossier-de-recherche/18-solidite-de-la-litterature.md;synthese-clinique/07-essais-en-cours.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC11855045/,40004469
-pmc,PMC12249752,pmc.ncbi.nlm.nih.gov,2,2,série de 30 femmes suivies avant et pendant leur grossesse,dossier-de-recherche/19-hypotheses.md;synthese-clinique/04-traitements.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC12249752/,40648942
 pmc,PMC12594094,pmc.ncbi.nlm.nih.gov,2,2,Keskinel et coll. (2025),dossier-de-recherche/22-audit-des-sources-mondiales.md;synthese-clinique/04-traitements.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC12594094/,41211484
 pmc,PMC12721298,pmc.ncbi.nlm.nih.gov,2,2,"Ferrer-Garcia, Espagne, 2026",synthese-clinique/04-traitements.md;synthese-clinique/07-essais-en-cours.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC12721298/,41437955
 pmc,PMC5155086,pmc.ncbi.nlm.nih.gov,2,2,série autrichienne de 439 patients,synthese-clinique/02-page-pour-le-medecin.md;synthese-clinique/06-travaux-par-pays.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC5155086,28042564
 pmc,PMC5705351,pmc.ncbi.nlm.nih.gov,2,2,étude coréenne,synthese-clinique/05-alimentation.md;synthese-clinique/06-travaux-par-pays.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC5705351,29200758
 pmc,PMC5839887,pmc.ncbi.nlm.nih.gov,2,2,"Son, Corée du Sud, 2018",synthese-clinique/04-traitements.md;synthese-clinique/06-travaux-par-pays.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC5839887,29606813
 pmc,PMC8308327,pmc.ncbi.nlm.nih.gov,2,2,revue,synthese-clinique/04-traitements.md;synthese-clinique/06-travaux-par-pays.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8308327,34209583
-pmc,PMC8511827,pmc.ncbi.nlm.nih.gov,2,2,recommandation de 2021,dossier-de-recherche/17-diagnostics-voisins.md;dossier-de-recherche/22-audit-des-sources-mondiales.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827/,34651098
 pmc,PMC9003468,pmc.ncbi.nlm.nih.gov,2,2,"Cucca, Italie, 2022",synthese-clinique/04-traitements.md;synthese-clinique/06-travaux-par-pays.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC9003468,35406126
 pmc,PMC9597364,pmc.ncbi.nlm.nih.gov,2,2,32 patientes comparées à 55 témoins,dossier-de-recherche/04-dosage-sanguin-dao.md;synthese-clinique/03-diagnostic.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC9597364/,36313101
 preprint,DOI:10.1101/2024.12.05.24318468v1,www.medrxiv.org,2,2,notice medRxiv,dossier-de-recherche/22-audit-des-sources-mondiales.md;synthese-clinique/07-essais-en-cours.md,https://www.medrxiv.org/content/10.1101/2024.12.05.24318468v1,
@@ -49,8 +54,9 @@ pubmed,PMID:16297195,pubmed.ncbi.nlm.nih.gov,2,2,"Papadopoulou, J Invest Dermato
 pubmed,PMID:19764817,pubmed.ncbi.nlm.nih.gov,2,2,"McGrath, Sydney, 2009",dossier-de-recherche/02-mecanisme-suppose.md;dossier-de-recherche/06-cofacteurs.md,https://pubmed.ncbi.nlm.nih.gov/19764817/,19764817
 pubmed,PMID:23579881,pubmed.ncbi.nlm.nih.gov,2,2,"Mušič, Slovénie, 2013",synthese-clinique/03-diagnostic.md;synthese-clinique/06-travaux-par-pays.md,https://pubmed.ncbi.nlm.nih.gov/23579881/,23579881
 pubmed,PMID:25517090,pubmed.ncbi.nlm.nih.gov,2,2,"McNeil, Nature 2015",dossier-de-recherche/09-degranulation-sans-ige.md;dossier-de-recherche/13-voie-par-voie.md,https://pubmed.ncbi.nlm.nih.gov/25517090/,25517090
+pubmed,PMID:26976734,pubmed.ncbi.nlm.nih.gov,2,2,"petit essai de McIntosh et coll., 2017",dossier-de-recherche/07-bacteries.md;revue/alimentation-v2.md,https://pubmed.ncbi.nlm.nih.gov/26976734/,26976734
+pubmed,PMID:27624921,pubmed.ncbi.nlm.nih.gov,2,2,"Wagner, Allemagne, 2017",revue/alimentation-v2.md;synthese-clinique/04-traitements.md,https://pubmed.ncbi.nlm.nih.gov/27624921/,27624921
 pubmed,PMID:27881066,pubmed.ncbi.nlm.nih.gov,2,2,"Paiardini, Curr Med Chem 2017",dossier-de-recherche/08-production-endogene-hdc.md;dossier-de-recherche/13-voie-par-voie.md,https://pubmed.ncbi.nlm.nih.gov/27881066/,27881066
-pubmed,PMID:29475774,pubmed.ncbi.nlm.nih.gov,2,2,"Izquierdo-Casas, Espagne, 2019",synthese-clinique/04-traitements.md;synthese-clinique/07-essais-en-cours.md,https://pubmed.ncbi.nlm.nih.gov/29475774/,29475774
 pubmed,PMID:30085322,pubmed.ncbi.nlm.nih.gov,2,2,"Cornillier, France, 2019",synthese-clinique/04-traitements.md;synthese-clinique/06-travaux-par-pays.md,https://pubmed.ncbi.nlm.nih.gov/30085322/,30085322
 pubmed,PMID:30552302,pubmed.ncbi.nlm.nih.gov,2,2,Schink et coll. (2018),dossier-de-recherche/04-dosage-sanguin-dao.md;dossier-de-recherche/07-bacteries.md,https://pubmed.ncbi.nlm.nih.gov/30552302/,30552302
 pubmed,PMID:30744146,pubmed.ncbi.nlm.nih.gov,2,2,Int J Mol Sci 2019,dossier-de-recherche/10-hnmt.md;dossier-de-recherche/19-hypotheses.md,https://pubmed.ncbi.nlm.nih.gov/30744146/,30744146
@@ -59,6 +65,7 @@ pubmed,PMID:3134178,pubmed.ncbi.nlm.nih.gov,2,2,"Corazza et coll., 1988",dossier
 pubmed,PMID:31807350,pubmed.ncbi.nlm.nih.gov,2,2,"Schnedl, 2019",dossier-de-recherche/18-solidite-de-la-litterature.md;synthese-clinique/07-essais-en-cours.md,https://pubmed.ncbi.nlm.nih.gov/31807350/,31807350
 pubmed,PMID:32553831,pubmed.ncbi.nlm.nih.gov,2,2,Robey et coll. (2020),dossier-de-recherche/11-terrains.md;dossier-de-recherche/13-voie-par-voie.md,https://pubmed.ncbi.nlm.nih.gov/32553831/,32553831
 pubmed,PMID:32922624,pubmed.ncbi.nlm.nih.gov,2,2,World Allergy Organ J 2020,dossier-de-recherche/22-audit-des-sources-mondiales.md;synthese-clinique/06-travaux-par-pays.md,https://pubmed.ncbi.nlm.nih.gov/32922624/,32922624
+pubmed,PMID:32997559,pubmed.ncbi.nlm.nih.gov,2,2,étude de 2020,dossier-de-recherche/04-dosage-sanguin-dao.md;revue/fiabilite-dao.md,https://pubmed.ncbi.nlm.nih.gov/32997559/,32997559
 pubmed,PMID:34359930,pubmed.ncbi.nlm.nih.gov,2,2,Cells 2021,dossier-de-recherche/09-degranulation-sans-ige.md;dossier-de-recherche/13-voie-par-voie.md,https://pubmed.ncbi.nlm.nih.gov/34359930/,34359930
 pubmed,PMID:35487272,pubmed.ncbi.nlm.nih.gov,2,2,Neuropharmacology 2022,dossier-de-recherche/10-hnmt.md;dossier-de-recherche/19-hypotheses.md,https://pubmed.ncbi.nlm.nih.gov/35487272/,35487272
 pubmed,PMID:35967442,pubmed.ncbi.nlm.nih.gov,2,2,Front Immunol 2022,dossier-de-recherche/09-degranulation-sans-ige.md;dossier-de-recherche/13-voie-par-voie.md,https://pubmed.ncbi.nlm.nih.gov/35967442/,35967442
@@ -72,6 +79,7 @@ pubmed,PMID:39993492,pubmed.ncbi.nlm.nih.gov,2,2,Étude d’un test breveté,dos
 pubmed,PMID:40063271,pubmed.ncbi.nlm.nih.gov,2,2,mise au point allemande de 2025,synthese-clinique/03-diagnostic.md;synthese-clinique/06-travaux-par-pays.md,https://pubmed.ncbi.nlm.nih.gov/40063271/,40063271
 pubmed,PMID:40239920,pubmed.ncbi.nlm.nih.gov,2,2,J Allergy Clin Immunol Pract 2025,dossier-de-recherche/11-terrains.md;dossier-de-recherche/13-voie-par-voie.md,https://pubmed.ncbi.nlm.nih.gov/40239920/,40239920
 pubmed,PMID:40387691,pubmed.ncbi.nlm.nih.gov,2,2,"AGA Clinical Practice Update, Clin Gastroenterol Hepatol 2025",dossier-de-recherche/11-terrains.md;dossier-de-recherche/13-voie-par-voie.md,https://pubmed.ncbi.nlm.nih.gov/40387691/,40387691
+pubmed,PMID:40586878,pubmed.ncbi.nlm.nih.gov,2,2,travaux sur les mastocytes et les éosinophiles duodénaux,dossier-de-recherche/17-diagnostics-voisins.md;dossier-de-recherche/19-hypotheses.md,https://pubmed.ncbi.nlm.nih.gov/40586878/,40586878
 pubmed,PMID:41007841,pubmed.ncbi.nlm.nih.gov,2,2,Aguilar-Rodea et coll. (2025),dossier-de-recherche/05-genetique.md;synthese-clinique/06-travaux-par-pays.md,https://pubmed.ncbi.nlm.nih.gov/41007841/,41007841
 pubmed,PMID:41763365,pubmed.ncbi.nlm.nih.gov,2,2,J Allergy Clin Immunol 2026,dossier-de-recherche/09-degranulation-sans-ige.md;dossier-de-recherche/13-voie-par-voie.md,https://pubmed.ncbi.nlm.nih.gov/41763365/,41763365
 pubmed,PMID:42027630,pubmed.ncbi.nlm.nih.gov,2,2,Front Allergy 2026,dossier-de-recherche/13-voie-par-voie.md;dossier-de-recherche/23-questions-ouvertes.md,https://pubmed.ncbi.nlm.nih.gov/42027630/,42027630
@@ -88,10 +96,8 @@ web,ouci.dntb.gov.ua,ouci.dntb.gov.ua,2,2,"Revue Française d’Allergologie, 20
 web,www.fda.gov,www.fda.gov,2,2,"FDA, guide de 2024",dossier-de-recherche/16-sources-chinoises.md;dossier-de-recherche/22-audit-des-sources-mondiales.md,https://www.fda.gov/food/hfp-constituent-updates/fda-issues-final-compliance-policy-guide-scombrotoxin-histamine-forming-fish-and-fishery-products,
 web,www.termedia.pl,www.termedia.pl,2,2,"Recommandations polonaises, 2023",methode-de-recherche.md;synthese-clinique/06-travaux-par-pays.md,"https://www.termedia.pl/Wytyczne-diagnostyki-i-postepowania-w-nietolerancji-histaminy,123,51503,0,0.html",
 doi,DOI:10.62727/DSalut.ASPC/13959,doi.org,1,2,Efectos adversos de la histamina y otras aminas biógenas: de la intoxicación escombroidea a la intolerancia a la histamina,dossier-de-recherche/22-audit-des-sources-mondiales.md,https://doi.org/10.62727/DSalut.ASPC/13959,
-isrctn,ISRCTN64888465,www.isrctn.com,1,2,"ISRCTN64888465, Barcelone",synthese-clinique/07-essais-en-cours.md,https://www.isrctn.com/pdf/ISRCTN64888465,
 pmc,PMC4374381,pmc.ncbi.nlm.nih.gov,1,2,n’ont rien changé au résultat,methode-de-recherche.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC4374381/,25874584
 pmc,PMC9778485,pmc.ncbi.nlm.nih.gov,1,2,expérience sur du thon,synthese-clinique/05-alimentation.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC9778485/,36553776
-web,agriculture.gouv.fr,agriculture.gouv.fr,1,2,ne détruit pas l’histamine déjà formée,synthese-clinique/05-alimentation.md,https://agriculture.gouv.fr/lhistamine,
 web,www.bristol.ac.uk,www.bristol.ac.uk,1,2,ROBINS-I,methode-de-recherche.md,https://www.bristol.ac.uk/population-health-sciences/centres/beam-centre/barr/riskofbias/,
 web,www.cochrane.org,www.cochrane.org,1,2,obligatoire pour Cochrane,methode-de-recherche.md,https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04,
 web,www.foodstandards.gov.au,www.foodstandards.gov.au,1,2,"FSANZ, Imported food risk statement",dossier-de-recherche/22-audit-des-sources-mondiales.md,https://www.foodstandards.gov.au/sites/default/files/2023-11/Fish%20and%20fish%20products%20and%20histamine.pdf,
@@ -102,8 +108,8 @@ clinicaltrials,NCT06139744,clinicaltrials.gov,1,1,"NCT06139744, Nankin",synthese
 clinicaltrials,NCT06603220,clinicaltrials.gov,1,1,essai de phase 2,dossier-de-recherche/09-degranulation-sans-ige.md,https://clinicaltrials.gov/study/NCT06603220,
 clinicaltrials,NCT06873516,clinicaltrials.gov,1,1,NCT06873516,dossier-de-recherche/09-degranulation-sans-ige.md,https://clinicaltrials.gov/study/NCT06873516,
 clinicaltrials,NCT07006558,clinicaltrials.gov,1,1,étude cinétique d’AB Biotek,dossier-de-recherche/18-solidite-de-la-litterature.md,https://clinicaltrials.gov/study/NCT07006558,
-clinicaltrials,NCT07765979,clinicaltrials.gov,1,1,"NCT07765979, Turquie",synthese-clinique/07-essais-en-cours.md,https://clinicaltrials.gov/study/NCT07765979,
 clinicaltrials,NCT07835776,clinicaltrials.gov,1,1,"NCT07835776, États-Unis",synthese-clinique/07-essais-en-cours.md,https://clinicaltrials.gov/study/NCT07835776,
+doi,DOI:10.1007/s15007-013-0063-x,doi.org,1,1,travail de Schnoor et coll.,revue/fiabilite-dao.md,https://doi.org/10.1007/s15007-013-0063-x,
 doi,DOI:10.1016/j.foohum.2026.101272,doi.org,1,1,Food and Humanity 2026,dossier-de-recherche/22-audit-des-sources-mondiales.md,https://doi.org/10.1016/j.foohum.2026.101272,
 doi,DOI:10.1101/2023.04.13.536689,doi.org,1,1,bioRxiv 2023,dossier-de-recherche/22-audit-des-sources-mondiales.md,https://doi.org/10.1101/2023.04.13.536689,
 doi,DOI:10.11569/wcjd.v30.i20.886,doi.org,1,1,DOI 10.11569/wcjd.v30.i20.886,dossier-de-recherche/16-sources-chinoises.md,https://doi.org/10.11569/wcjd.v30.i20.886,
@@ -123,12 +129,21 @@ guideline,www.efsa.europa.eu,www.efsa.europa.eu,1,1,avis de l’EFSA sur les ami
 guideline,www.has-sante.fr,www.has-sante.fr,1,1,HAS,methode-de-recherche.md,https://www.has-sante.fr/upload/docs/application/pdf/2013-06/etat_des_lieux_niveau_preuve_gradation.pdf,
 guideline,www.who.int,www.who.int,1,1,ICTRP,methode-de-recherche.md,https://www.who.int/tools/clinical-trials-registry-platform/network/data-providers,
 isrctn,ISRCTN64888465,www.isrctn.com,1,1,ISRCTN64888465,dossier-de-recherche/18-solidite-de-la-litterature.md,https://www.isrctn.com/ISRCTN64888465,
-pmc,PMC10574399,pmc.ncbi.nlm.nih.gov,1,1,"Arih, Slovénie, 2023",synthese-clinique/03-diagnostic.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC10574399/,37836530
+pmc,PMC10136010,pmc.ncbi.nlm.nih.gov,1,1,Raffaelli et coll.,revue/migraine-hormones.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC10136010/,36813730
+pmc,PMC10313791,pmc.ncbi.nlm.nih.gov,1,1,une autre étude de McGill et coll.,revue/allergie-attentes.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC10313791/,36799898
+pmc,PMC10314969,pmc.ncbi.nlm.nih.gov,1,1,McGill et coll.,revue/allergie-attentes.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC10314969/,36728603
+pmc,PMC12347017,pmc.ncbi.nlm.nih.gov,1,1,"Kapat et coll., 2025",revue/alimentation-v2.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC12347017/,40880715
 pmc,PMC12594113,pmc.ncbi.nlm.nih.gov,1,1,une supervision humaine et une déclaration de l’usage de l’IA,methode-de-recherche.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC12594113/,41220062
+pmc,PMC12616900,pmc.ncbi.nlm.nih.gov,1,1,de Mora et coll.,revue/migraine-hormones.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC12616900/,41233718
+pmc,PMC13550526,pmc.ncbi.nlm.nih.gov,1,1,"Silva et coll., 2026",revue/alimentation-v2.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC13550526/,42712718
+pmc,PMC13846326,pmc.ncbi.nlm.nih.gov,1,1,l’essai de Hoehne et coll.,revue/migraine-hormones.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC13846326/,43150013
 pmc,PMC2584035,pmc.ncbi.nlm.nih.gov,1,1,"LILACS, SciELO, IBECS, Redalyc",methode-de-recherche.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC2584035,19243576
 pmc,PMC2644266,pmc.ncbi.nlm.nih.gov,1,1,"KMbase, RISS, KISS, DBpia",methode-de-recherche.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC2644266/table/T1,18955298
 pmc,PMC3816048,pmc.ncbi.nlm.nih.gov,1,1,115 essais sur 119,methode-de-recherche.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC3816048,24223063
+pmc,PMC4125475,pmc.ncbi.nlm.nih.gov,1,1,étude américaine de Commins et coll.,revue/allergie-attentes.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC4125475/,24656556
 pmc,PMC4127955,pmc.ncbi.nlm.nih.gov,1,1,étude en laboratoire,synthese-clinique/02-page-pour-le-medecin.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC4127955/,
+pmc,PMC5504379,pmc.ncbi.nlm.nih.gov,1,1,"Harvie et coll., 2017",revue/alimentation-v2.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC5504379/,28740352
+pmc,PMC5705351,pmc.ncbi.nlm.nih.gov,1,1,"étude coréenne de Chung et coll., 2017",revue/alimentation-v2.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC5705351/,29200758
 pmc,PMC5806734,pmc.ncbi.nlm.nih.gov,1,1,"Manzotti, 2016",synthese-clinique/06-travaux-par-pays.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC5806734,26574488
 pmc,PMC5806734,pmc.ncbi.nlm.nih.gov,1,1,"Manzotti, Italie, 2016",synthese-clinique/04-traitements.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC5806734/,26574488
 pmc,PMC5947167,pmc.ncbi.nlm.nih.gov,1,1,"Pinzer, Allemagne, 2018",synthese-clinique/03-diagnostic.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC5947167/,29154390
@@ -137,6 +152,9 @@ pmc,PMC6859183,pmc.ncbi.nlm.nih.gov,1,1,"Schnedl, 2019",synthese-clinique/06-tra
 pmc,PMC6859183,pmc.ncbi.nlm.nih.gov,1,1,"Schnedl, Autriche, 2019",synthese-clinique/04-traitements.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC6859183/,31807350
 pmc,PMC7190266,pmc.ncbi.nlm.nih.gov,1,1,SWiM,methode-de-recherche.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC7190266/,31948937
 pmc,PMC7463562,pmc.ncbi.nlm.nih.gov,1,1,revue de Comas-Basté et coll.,synthese-clinique/02-page-pour-le-medecin.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC7463562,32824107
+pmc,PMC7475190,pmc.ncbi.nlm.nih.gov,1,1,Beltrán-Ortiz et coll.,revue/fiabilite-dao.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC7475190/,32922624
+pmc,PMC8068686,pmc.ncbi.nlm.nih.gov,1,1,Karsan et coll.,revue/migraine-hormones.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8068686/,33399964
+pmc,PMC8143338,pmc.ncbi.nlm.nih.gov,1,1,"tableau 1 de Sánchez-Pérez et coll., 2021",revue/alimentation-v2.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338/#nutrients-13-01395-t001,33919293
 pmc,PMC8270366,pmc.ncbi.nlm.nih.gov,1,1,PRISMA-S,methode-de-recherche.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366,34285662
 pmc,PMC8551945,pmc.ncbi.nlm.nih.gov,1,1,eLIBRARY.RU,methode-de-recherche.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8551945,
 pmc,PMC9547800,pmc.ncbi.nlm.nih.gov,1,1,revue de Hohenheim,synthese-clinique/04-traitements.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC9547800,36208352
@@ -153,6 +171,7 @@ pubmed,PMID:16168438,pubmed.ncbi.nlm.nih.gov,1,1,amodiaquine inhibe la HNMT en l
 pubmed,PMID:16357449,pubmed.ncbi.nlm.nih.gov,1,1,série d’intoxications après consommation de poisson,dossier-de-recherche/09-degranulation-sans-ige.md,https://pubmed.ncbi.nlm.nih.gov/16357449/,16357449
 pubmed,PMID:17178381,pubmed.ncbi.nlm.nih.gov,1,1,Int Immunopharmacol 2007,dossier-de-recherche/08-production-endogene-hdc.md,https://pubmed.ncbi.nlm.nih.gov/17178381/,17178381
 pubmed,PMID:1742648,pubmed.ncbi.nlm.nih.gov,1,1,"Lunardi, Vérone, 1991",dossier-de-recherche/20-pistes-therapeutiques.md,https://pubmed.ncbi.nlm.nih.gov/1742648/,1742648
+pubmed,PMID:17935290,pubmed.ncbi.nlm.nih.gov,1,1,"Lavizzari et coll., 2007",revue/alimentation-v2.md,https://pubmed.ncbi.nlm.nih.gov/17935290/,17935290
 pubmed,PMID:18626069,pubmed.ncbi.nlm.nih.gov,1,1,"Haas, Physiol Rev 2008",dossier-de-recherche/08-production-endogene-hdc.md,https://pubmed.ncbi.nlm.nih.gov/18626069/,18626069
 pubmed,PMID:19025430,pubmed.ncbi.nlm.nih.gov,1,1,Pharmacotherapy 2008,dossier-de-recherche/10-hnmt.md,https://pubmed.ncbi.nlm.nih.gov/19025430/,19025430
 pubmed,PMID:19197542,pubmed.ncbi.nlm.nih.gov,1,1,"Worm, Allemagne, 2009",synthese-clinique/03-diagnostic.md,https://pubmed.ncbi.nlm.nih.gov/19197542/,19197542
@@ -165,6 +184,7 @@ pubmed,PMID:21794955,pubmed.ncbi.nlm.nih.gov,1,1,Neurobiol Aging 2012,dossier-de
 pubmed,PMID:2182624,pubmed.ncbi.nlm.nih.gov,1,1,"Bhattacharjee, J Biol Chem 1990",dossier-de-recherche/08-production-endogene-hdc.md,https://pubmed.ncbi.nlm.nih.gov/2182624/,2182624
 pubmed,PMID:2192605,pubmed.ncbi.nlm.nih.gov,1,1,"Vitamin B6 and decarboxylation of histidine, Ann N Y Acad Sci 1990",dossier-de-recherche/08-production-endogene-hdc.md,https://pubmed.ncbi.nlm.nih.gov/2192605/,2192605
 pubmed,PMID:22667048,pubmed.ncbi.nlm.nih.gov,1,1,"Hannuksela, 2012",synthese-clinique/06-travaux-par-pays.md,https://pubmed.ncbi.nlm.nih.gov/22667048/,22667048
+pubmed,PMID:23099198,pubmed.ncbi.nlm.nih.gov,1,1,Hamada et coll.,revue/migraine-hormones.md,https://pubmed.ncbi.nlm.nih.gov/23099198/,23099198
 pubmed,PMID:23724226,pubmed.ncbi.nlm.nih.gov,1,1,"Kofler, 2011",synthese-clinique/06-travaux-par-pays.md,https://pubmed.ncbi.nlm.nih.gov/23724226/,23724226
 pubmed,PMID:2425817,pubmed.ncbi.nlm.nih.gov,1,1,travail animal,dossier-de-recherche/08-production-endogene-hdc.md,https://pubmed.ncbi.nlm.nih.gov/2425817/,2425817
 pubmed,PMID:24407025,pubmed.ncbi.nlm.nih.gov,1,1,revue de Finney et coll.,dossier-de-recherche/06-cofacteurs.md,https://pubmed.ncbi.nlm.nih.gov/24407025/,24407025
@@ -172,11 +192,13 @@ pubmed,PMID:24411733,pubmed.ncbi.nlm.nih.gov,1,1,"Baldan, Neuron 2014",dossier-d
 pubmed,PMID:2568741,pubmed.ncbi.nlm.nih.gov,1,1,"Sattler, 1989",dossier-de-recherche/20-pistes-therapeutiques.md,https://pubmed.ncbi.nlm.nih.gov/2568741/,2568741
 pubmed,PMID:27329741,pubmed.ncbi.nlm.nih.gov,1,1,"Siebenhaar, Allemagne, 2016",synthese-clinique/03-diagnostic.md,https://pubmed.ncbi.nlm.nih.gov/27329741/,27329741
 pubmed,PMID:27422891,pubmed.ncbi.nlm.nih.gov,1,1,2016,dossier-de-recherche/20-pistes-therapeutiques.md,https://pubmed.ncbi.nlm.nih.gov/27422891/,27422891
-pubmed,PMID:27624921,pubmed.ncbi.nlm.nih.gov,1,1,"Wagner, Allemagne, 2017",synthese-clinique/04-traitements.md,https://pubmed.ncbi.nlm.nih.gov/27624921/,27624921
 pubmed,PMID:27837280,pubmed.ncbi.nlm.nih.gov,1,1,J Neural Transm 2017,dossier-de-recherche/10-hnmt.md,https://pubmed.ncbi.nlm.nih.gov/27837280/,27837280
 pubmed,PMID:28041932,pubmed.ncbi.nlm.nih.gov,1,1,Boehm et coll. (2017),dossier-de-recherche/04-dosage-sanguin-dao.md,https://pubmed.ncbi.nlm.nih.gov/28041932/,28041932
+pubmed,PMID:28624934,pubmed.ncbi.nlm.nih.gov,1,1,série espagnole de 2018,revue/fiabilite-dao.md,https://pubmed.ncbi.nlm.nih.gov/28624934/,28624934
+pubmed,PMID:28707437,pubmed.ncbi.nlm.nih.gov,1,1,"O’Keeffe et coll., 2018",revue/alimentation-v2.md,https://pubmed.ncbi.nlm.nih.gov/28707437/,28707437
 pubmed,PMID:2873107,pubmed.ncbi.nlm.nih.gov,1,1,essai de 1986,dossier-de-recherche/08-production-endogene-hdc.md,https://pubmed.ncbi.nlm.nih.gov/2873107/,2873107
 pubmed,PMID:29154390,pubmed.ncbi.nlm.nih.gov,1,1,"Pinzer et coll., 2018",synthese-clinique/07-essais-en-cours.md,https://pubmed.ncbi.nlm.nih.gov/29154390/,29154390
+pubmed,PMID:29679053,pubmed.ncbi.nlm.nih.gov,1,1,Velicky et coll.,revue/migraine-hormones.md,https://pubmed.ncbi.nlm.nih.gov/29679053/,29679053
 pubmed,PMID:29698966,pubmed.ncbi.nlm.nih.gov,1,1,"Yacoub, Italie, 2018",synthese-clinique/04-traitements.md,https://pubmed.ncbi.nlm.nih.gov/29698966/,29698966
 pubmed,PMID:29897814,pubmed.ncbi.nlm.nih.gov,1,1,étude chez 23 volontaires,dossier-de-recherche/09-degranulation-sans-ige.md,https://pubmed.ncbi.nlm.nih.gov/29897814/,29897814
 pubmed,PMID:30007465,pubmed.ncbi.nlm.nih.gov,1,1,revue de 2018,dossier-de-recherche/11-terrains.md,https://pubmed.ncbi.nlm.nih.gov/30007465/,30007465
@@ -189,16 +211,17 @@ pubmed,PMID:31762317,pubmed.ncbi.nlm.nih.gov,1,1,J Asian Nat Prod Res 2020,dossi
 pubmed,PMID:32090335,pubmed.ncbi.nlm.nih.gov,1,1,Kettner et coll.,dossier-de-recherche/18-solidite-de-la-litterature.md,https://pubmed.ncbi.nlm.nih.gov/32090335/,32090335
 pubmed,PMID:32744724,pubmed.ncbi.nlm.nih.gov,1,1,"Yoshikawa, Br J Pharmacol 2021",dossier-de-recherche/08-production-endogene-hdc.md,https://pubmed.ncbi.nlm.nih.gov/32744724/,32744724
 pubmed,PMID:32824107,pubmed.ncbi.nlm.nih.gov,1,1,revue sur l’intolérance à l’histamine,methode-de-recherche.md,https://pubmed.ncbi.nlm.nih.gov/32824107/,32824107
-pubmed,PMID:32997559,pubmed.ncbi.nlm.nih.gov,1,1,étude de 2020,dossier-de-recherche/04-dosage-sanguin-dao.md,https://pubmed.ncbi.nlm.nih.gov/32997559/,32997559
 pubmed,PMID:33000165,pubmed.ncbi.nlm.nih.gov,1,1,"Thalacker-Mercer, J Nutr 2020",dossier-de-recherche/12-substrats.md,https://pubmed.ncbi.nlm.nih.gov/33000165/,33000165
 pubmed,PMID:33167542,pubmed.ncbi.nlm.nih.gov,1,1,"Vassilopoulou, 2020",synthese-clinique/06-travaux-par-pays.md,https://pubmed.ncbi.nlm.nih.gov/33167542/,33167542
 pubmed,PMID:34174297,pubmed.ncbi.nlm.nih.gov,1,1,Chollet et Akin (2022),dossier-de-recherche/11-terrains.md,https://pubmed.ncbi.nlm.nih.gov/34174297/,34174297
+pubmed,PMID:34229035,pubmed.ncbi.nlm.nih.gov,1,1,"Melchior et coll., 2022",revue/alimentation-v2.md,https://pubmed.ncbi.nlm.nih.gov/34229035/,34229035
 pubmed,PMID:34421893,pubmed.ncbi.nlm.nih.gov,1,1,"McNeil, Front Immunol 2021",dossier-de-recherche/09-degranulation-sans-ige.md,https://pubmed.ncbi.nlm.nih.gov/34421893/,34421893
 pubmed,PMID:34477104,pubmed.ncbi.nlm.nih.gov,1,1,"Gludovacz, eLife, 2021",dossier-de-recherche/20-pistes-therapeutiques.md,https://pubmed.ncbi.nlm.nih.gov/34477104/,34477104
 pubmed,PMID:34708239,pubmed.ncbi.nlm.nih.gov,1,1,Sheng Li Xue Bao 2021,dossier-de-recherche/16-sources-chinoises.md,https://pubmed.ncbi.nlm.nih.gov/34708239/,34708239
 pubmed,PMID:34920312,pubmed.ncbi.nlm.nih.gov,1,1,Int Immunopharmacol 2022,dossier-de-recherche/16-sources-chinoises.md,https://pubmed.ncbi.nlm.nih.gov/34920312/,34920312
 pubmed,PMID:35065236,pubmed.ncbi.nlm.nih.gov,1,1,Bioorg Med Chem Lett 2022,dossier-de-recherche/16-sources-chinoises.md,https://pubmed.ncbi.nlm.nih.gov/35065236/,35065236
 pubmed,PMID:35088086,pubmed.ncbi.nlm.nih.gov,1,1,2022,dossier-de-recherche/20-pistes-therapeutiques.md,https://pubmed.ncbi.nlm.nih.gov/35088086/,35088086
+pubmed,PMID:35113457,pubmed.ncbi.nlm.nih.gov,1,1,une autre étude espagnole de 2022,revue/fiabilite-dao.md,https://pubmed.ncbi.nlm.nih.gov/35113457/,35113457
 pubmed,PMID:35242884,pubmed.ncbi.nlm.nih.gov,1,1,"Chiang, 2022",synthese-clinique/06-travaux-par-pays.md,https://pubmed.ncbi.nlm.nih.gov/35242884/,35242884
 pubmed,PMID:35565742,pubmed.ncbi.nlm.nih.gov,1,1,"Sánchez-Pérez, 2022",dossier-de-recherche/07-bacteries.md,https://pubmed.ncbi.nlm.nih.gov/35565742/,35565742
 pubmed,PMID:35694170,pubmed.ncbi.nlm.nih.gov,1,1,ralenti la dégradation de l’histamine par la DAO extraite de reins de porc,synthese-clinique/05-alimentation.md,https://pubmed.ncbi.nlm.nih.gov/35694170/,35694170
@@ -219,11 +242,14 @@ pubmed,PMID:37836530,pubmed.ncbi.nlm.nih.gov,1,1,étude rétrospective d’Arih 
 pubmed,PMID:37918652,pubmed.ncbi.nlm.nih.gov,1,1,étude du POTS,dossier-de-recherche/11-terrains.md,https://pubmed.ncbi.nlm.nih.gov/37918652/,37918652
 pubmed,PMID:37953288,pubmed.ncbi.nlm.nih.gov,1,1,Chin Med 2023,dossier-de-recherche/16-sources-chinoises.md,https://pubmed.ncbi.nlm.nih.gov/37953288/,37953288
 pubmed,PMID:37959335,pubmed.ncbi.nlm.nih.gov,1,1,"Ponce Díaz-Reixa et coll., 2023",synthese-clinique/07-essais-en-cours.md,https://pubmed.ncbi.nlm.nih.gov/37959335/,37959335
+pubmed,PMID:38040019,pubmed.ncbi.nlm.nih.gov,1,1,De Graaf et coll.,revue/allergie-attentes.md,https://pubmed.ncbi.nlm.nih.gov/38040019/,38040019
 pubmed,PMID:38191268,pubmed.ncbi.nlm.nih.gov,1,1,Gut (2024),dossier-de-recherche/22-audit-des-sources-mondiales.md,https://pubmed.ncbi.nlm.nih.gov/38191268/,38191268
 pubmed,PMID:38243020,pubmed.ncbi.nlm.nih.gov,1,1,"Gülen, 2024",dossier-de-recherche/11-terrains.md,https://pubmed.ncbi.nlm.nih.gov/38243020/,38243020
 pubmed,PMID:38308655,pubmed.ncbi.nlm.nih.gov,1,1,2024,dossier-de-recherche/20-pistes-therapeutiques.md,https://pubmed.ncbi.nlm.nih.gov/38308655/,38308655
+pubmed,PMID:38401741,pubmed.ncbi.nlm.nih.gov,1,1,"essai de Van den Houte et coll., 2024",revue/alimentation-v2.md,https://pubmed.ncbi.nlm.nih.gov/38401741/,38401741
 pubmed,PMID:38431786,pubmed.ncbi.nlm.nih.gov,1,1,revue systématique,dossier-de-recherche/22-audit-des-sources-mondiales.md,https://pubmed.ncbi.nlm.nih.gov/38431786/,38431786
 pubmed,PMID:38674832,pubmed.ncbi.nlm.nih.gov,1,1,étude pilote espagnole,README.md,https://pubmed.ncbi.nlm.nih.gov/38674832/,38674832
+pubmed,PMID:38689453,pubmed.ncbi.nlm.nih.gov,1,1,"Hillestad et coll., 2024",revue/alimentation-v2.md,https://pubmed.ncbi.nlm.nih.gov/38689453/,38689453
 pubmed,PMID:38817611,pubmed.ncbi.nlm.nih.gov,1,1,Front Immunol 2024,dossier-de-recherche/16-sources-chinoises.md,https://pubmed.ncbi.nlm.nih.gov/38817611/,38817611
 pubmed,PMID:39285676,pubmed.ncbi.nlm.nih.gov,1,1,J Appl Toxicol 2025,dossier-de-recherche/16-sources-chinoises.md,https://pubmed.ncbi.nlm.nih.gov/39285676/,39285676
 pubmed,PMID:39395727,pubmed.ncbi.nlm.nih.gov,1,1,Immunol Lett 2024,dossier-de-recherche/16-sources-chinoises.md,https://pubmed.ncbi.nlm.nih.gov/39395727/,39395727
@@ -241,6 +267,7 @@ pubmed,PMID:40600951,pubmed.ncbi.nlm.nih.gov,1,1,J Exp Med 2025,dossier-de-reche
 pubmed,PMID:40648942,pubmed.ncbi.nlm.nih.gov,1,1,Duelo 2025,dossier-de-recherche/23-questions-ouvertes.md,https://pubmed.ncbi.nlm.nih.gov/40648942/,40648942
 pubmed,PMID:40865824,pubmed.ncbi.nlm.nih.gov,1,1,revue 2025 de l’Int J Biol Macromol,dossier-de-recherche/18-solidite-de-la-litterature.md,https://pubmed.ncbi.nlm.nih.gov/40865824/,40865824
 pubmed,PMID:40941209,pubmed.ncbi.nlm.nih.gov,1,1,publié en revue par Kettner et coll. en 2025,dossier-de-recherche/22-audit-des-sources-mondiales.md,https://pubmed.ncbi.nlm.nih.gov/40941209/,40941209
+pubmed,PMID:40943687,pubmed.ncbi.nlm.nih.gov,1,1,Duvančić et coll.,revue/fiabilite-dao.md,https://pubmed.ncbi.nlm.nih.gov/40943687/,40943687
 pubmed,PMID:41005604,pubmed.ncbi.nlm.nih.gov,1,1,Eur J Pharmacol 2025,dossier-de-recherche/16-sources-chinoises.md,https://pubmed.ncbi.nlm.nih.gov/41005604/,41005604
 pubmed,PMID:41009760,pubmed.ncbi.nlm.nih.gov,1,1,revue 2025 de l’IJMS,dossier-de-recherche/18-solidite-de-la-litterature.md,https://pubmed.ncbi.nlm.nih.gov/41009760/,41009760
 pubmed,PMID:41079937,pubmed.ncbi.nlm.nih.gov,1,1,Int J Biol Sci 2025,dossier-de-recherche/13-voie-par-voie.md,https://pubmed.ncbi.nlm.nih.gov/41079937/,41079937
@@ -253,9 +280,11 @@ pubmed,PMID:41603723,pubmed.ncbi.nlm.nih.gov,1,1,comparaison ouverte ultérieure
 pubmed,PMID:41707990,pubmed.ncbi.nlm.nih.gov,1,1,Toxicol Appl Pharmacol 2026,dossier-de-recherche/16-sources-chinoises.md,https://pubmed.ncbi.nlm.nih.gov/41707990/,41707990
 pubmed,PMID:41792082,pubmed.ncbi.nlm.nih.gov,1,1,observation isolée après prise de nattokinase,dossier-de-recherche/22-audit-des-sources-mondiales.md,https://pubmed.ncbi.nlm.nih.gov/41792082/,41792082
 pubmed,PMID:42146886,pubmed.ncbi.nlm.nih.gov,1,1,résumé d’une revue narrative de 2026,dossier-de-recherche/18-solidite-de-la-litterature.md,https://pubmed.ncbi.nlm.nih.gov/42146886/,42146886
+pubmed,PMID:42205225,pubmed.ncbi.nlm.nih.gov,1,1,Sozmen et Sozmen,revue/fiabilite-dao.md,https://pubmed.ncbi.nlm.nih.gov/42205225/,42205225
 pubmed,PMID:42963501,pubmed.ncbi.nlm.nih.gov,1,1,Clin Rev Allergy Immunol 2026,dossier-de-recherche/09-degranulation-sans-ige.md,https://pubmed.ncbi.nlm.nih.gov/42963501/,42963501
 pubmed,PMID:43129251,pubmed.ncbi.nlm.nih.gov,1,1,Front Nutr 2026,dossier-de-recherche/22-audit-des-sources-mondiales.md,https://pubmed.ncbi.nlm.nih.gov/43129251/,43129251
 pubmed,PMID:7569760,pubmed.ncbi.nlm.nih.gov,1,1,"Stefanini, 1995",dossier-de-recherche/20-pistes-therapeutiques.md,https://pubmed.ncbi.nlm.nih.gov/7569760/,7569760
+pubmed,PMID:7579128,pubmed.ncbi.nlm.nih.gov,1,1,Lassen et coll.,revue/migraine-hormones.md,https://pubmed.ncbi.nlm.nih.gov/7579128/,7579128
 pubmed,PMID:8005453,pubmed.ncbi.nlm.nih.gov,1,1,Wantke et coll. (1994),dossier-de-recherche/22-audit-des-sources-mondiales.md,https://pubmed.ncbi.nlm.nih.gov/8005453/,8005453
 pubmed,PMID:8768808,pubmed.ncbi.nlm.nih.gov,1,1,autre publication,dossier-de-recherche/22-audit-des-sources-mondiales.md,https://pubmed.ncbi.nlm.nih.gov/8768808/,8768808
 pubmed,PMID:9399025,pubmed.ncbi.nlm.nih.gov,1,1,DiSilvestro et coll.,dossier-de-recherche/06-cofacteurs.md,https://pubmed.ncbi.nlm.nih.gov/9399025/,9399025
@@ -268,6 +297,7 @@ web,bmj.com,bmj.com,1,1,recommandations pour revues rapides,methode-de-recherche
 web,casopisvnitrnilekarstvi.cz,casopisvnitrnilekarstvi.cz,1,1,"Hakl et Litzman, 2023",synthese-clinique/06-travaux-par-pays.md,https://casopisvnitrnilekarstvi.cz/en/artkey/vnl-202301-0005_histamine-intolerance.php,
 web,clinicaltrials.gov,clinicaltrials.gov,1,1,"ClinicalTrials.gov, API v2",synthese-clinique/07-essais-en-cours.md,https://clinicaltrials.gov/api/v2/studies?query.term=%22histamine%20intolerance%22&format=json&fields=NCTId%2CBriefTitle%2COverallStatus%2CHasResults&pageSize=100&countTotal=true,
 web,cochranelibrary.com,cochranelibrary.com,1,1,liste des pays à accès national,methode-de-recherche.md,https://cochranelibrary.com/help/access,
+web,creativecommons.org,creativecommons.org,1,1,licence CC BY 4.0,revue/alimentation-v2.md,https://creativecommons.org/licenses/by/4.0/,
 web,crossref.org,crossref.org,1,1,publiée par Crossref,methode-de-recherche.md,https://crossref.org/documentation/retrieve-metadata/retraction-watch/,
 web,cyberleninka.ru,cyberleninka.ru,1,1,CyberLeninka,methode-de-recherche.md,https://cyberleninka.ru/,
 web,dergipark.org.tr,dergipark.org.tr,1,1,"Öztekin, 2024",synthese-clinique/06-travaux-par-pays.md,https://dergipark.org.tr/en/download/article-file/3480971,
@@ -291,7 +321,7 @@ web,rivm.openrepository.com,rivm.openrepository.com,1,1,"RIVM, Pays-Bas, 1996",s
 web,storage.wjgnet.com,storage.wjgnet.com,1,1,numéro complet en accès libre,dossier-de-recherche/16-sources-chinoises.md,https://storage.wjgnet.com/ejournals-1009-3079/WCJDv30i20.pdf,
 web,trdizin.gov.tr,trdizin.gov.tr,1,1,TR Dizin,methode-de-recherche.md,https://trdizin.gov.tr/en/,
 web,uwaterloo.ca,uwaterloo.ca,1,1,OATD,methode-de-recherche.md,https://uwaterloo.ca/library/find-and-use-resources/theses-and-dissertations,
-web,www.ameli.fr,www.ameli.fr,1,1,sans surveillance médicale,synthese-clinique/05-alimentation.md,https://www.ameli.fr/assure/sante/themes/allergie-alimentaire/que-faire-consultation-medicale,
+web,www.ameli.fr,www.ameli.fr,1,1,Reconnaître les signes d’AVC,revue/migraine-hormones.md,https://www.ameli.fr/assure/sante/themes/accident-vasculaire-cerebral-avc/avc-symptomes-evolution,
 web,www.ameli.fr,www.ameli.fr,1,1,appelez immédiatement le 15 ou le 112,synthese-clinique/05-alimentation.md,https://www.ameli.fr/assure/sante/themes/urticaire/que-faire-cas-faut-consulter,
 web,www.bmj.com,www.bmj.com,1,1,essai N-of-1,methode-de-recherche.md,https://www.bmj.com/content/350/bmj.h1793,
 web,www.bristol.ac.uk,www.bristol.ac.uk,1,1,QUADAS-3,methode-de-recherche.md,https://www.bristol.ac.uk/population-health-sciences/projects/quadas/quadas-3/,

@@ -9,6 +9,7 @@ from mkdocs.structure.files import File, Files
 # MkDocs charge le hook par son chemin, sans importer le répertoire scripts.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from explorer import build_index
+from parcours import build_tools
 
 sys.path.pop(0)
 
@@ -46,6 +47,7 @@ def on_files(files, *, config):
             routes[name] = file.url
         public.append(file)
     config.extra["catalogue"] = build_index(root, routes)
+    config.extra["catalogue"].update(build_tools(root, routes))
     return public
 
 

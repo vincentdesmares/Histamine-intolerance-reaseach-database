@@ -127,6 +127,10 @@ def build_dashboard(root: Path) -> str:
         "",
         "Ces ensembles se recoupent. Pour les actualiser, modifier les CSV puis lancer `make sync`.",
         "",
+        "On peut aussi télécharger les [teneurs en histamine](../data/aliments.csv) et lire les "
+        "[limites des données alimentaires](../revue/alimentation-v2.md). Les [références de veille](../data/veille.json) "
+        "restent à évaluer avant de rejoindre les études clés.",
+        "",
         "## 1. Études clés",
         "",
         "Les expériences animales, les études sur d’autres maladies et les essais chez les patients répondent "

@@ -1,0 +1,385 @@
+{
+  "noeuds": [
+    {
+      "id": "aliments",
+      "nom": "Aliments",
+      "role": "La quantité ingérée dépend de la teneur du produit et de la portion. La fermentation et la conservation expliquent une partie des écarts entre échantillons.",
+      "limite": "Une moyenne observée sur des produits espagnols ne prédit ni le contenu de votre assiette ni une réaction.",
+      "fiches": [
+        "synthese-clinique/05-alimentation.md",
+        "revue/alimentation-v2.md"
+      ],
+      "hypothese": "passage"
+    },
+    {
+      "id": "microbiote",
+      "nom": "Microbiote",
+      "role": "Certaines bactéries intestinales produisent de l’histamine. D’autres peuvent en dégrader. L’alimentation modifie aussi leur environnement.",
+      "limite": "Identifier une bactérie ne dit pas quelle quantité nette d’histamine atteint les tissus. Une partie des données vient de l’intestin irritable.",
+      "fiches": [
+        "dossier-de-recherche/07-bacteries.md",
+        "revue/alimentation-v2.md"
+      ],
+      "hypothese": "microbiote"
+    },
+    {
+      "id": "hdc",
+      "nom": "HDC",
+      "role": "L’histidine décarboxylase (HDC) est une enzyme qui permet aux cellules de fabriquer de l’histamine à partir d’histidine, un acide aminé.",
+      "limite": "La part de cette production locale dans les symptômes après un repas reste inconnue.",
+      "fiches": [
+        "dossier-de-recherche/08-production-endogene-hdc.md",
+        "dossier-de-recherche/12-substrats.md"
+      ],
+      "hypothese": "hdc"
+    },
+    {
+      "id": "dao",
+      "nom": "DAO",
+      "role": "La diamine oxydase (DAO) dégrade de l’histamine en dehors des cellules, notamment au niveau de la muqueuse intestinale.",
+      "limite": "Un dosage sanguin isolé ne mesure pas directement cette protection intestinale. Les méthodes, les prélèvements et les populations comparées changent l’interprétation.",
+      "fiches": [
+        "revue/fiabilite-dao.md",
+        "dossier-de-recherche/04-dosage-sanguin-dao.md"
+      ],
+      "hypothese": "dao"
+    },
+    {
+      "id": "histamine",
+      "nom": "Histamine",
+      "role": "Ce messager intervient notamment dans la réponse immunitaire et la transmission nerveuse. L’organisme en produit et les aliments peuvent aussi en apporter.",
+      "limite": "La carte rassemble des organes et des situations différentes. Un même symptôme ne permet de retrouver ni la source ni la quantité d’histamine en cause.",
+      "fiches": [
+        "dossier-de-recherche/02-mecanisme-suppose.md",
+        "dossier-de-recherche/19-hypotheses.md"
+      ],
+      "hypothese": "passage"
+    },
+    {
+      "id": "hnmt",
+      "nom": "HNMT",
+      "role": "L’histamine N-méthyltransférase (HNMT) transforme l’histamine à l’intérieur des cellules. Le transport vers la cellule peut aussi intervenir.",
+      "limite": "Une variation de l’activité de cette enzyme dans un tissu ne démontre pas une réaction à l’histamine du repas.",
+      "fiches": [
+        "dossier-de-recherche/10-hnmt.md",
+        "dossier-de-recherche/19-hypotheses.md"
+      ],
+      "hypothese": "hnmt"
+    },
+    {
+      "id": "mastocytes",
+      "nom": "Mastocytes",
+      "role": "Ces cellules immunitaires stockent puis libèrent de l’histamine et d’autres médiateurs. Plusieurs signaux peuvent les activer.",
+      "limite": "Une rougeur isolée ne suffit pas à reconnaître un syndrome d’activation mastocytaire. Le nombre de cellules ne renseigne pas à lui seul sur leur réactivité.",
+      "fiches": [
+        "dossier-de-recherche/11-terrains.md",
+        "dossier-de-recherche/09-degranulation-sans-ige.md"
+      ],
+      "hypothese": "mastocytes"
+    },
+    {
+      "id": "hormones",
+      "nom": "Hormones",
+      "role": "Le cycle et la grossesse modifient le contexte hormonal. La DAO peut varier au cours du cycle et le placenta en produit pendant la grossesse.",
+      "limite": "La variation de la DAO sanguine ne suffit pas à expliquer les symptômes. Le rôle du cycle dans la sensibilité à un repas reste à établir.",
+      "fiches": [
+        "revue/migraine-hormones.md",
+        "revue/fiabilite-dao.md"
+      ],
+      "hypothese": "hormones"
+    },
+    {
+      "id": "nerfs",
+      "nom": "Nerfs et CGRP",
+      "role": "Le CGRP est un messager impliqué dans la migraine. Les chercheurs étudient aussi la façon dont les nerfs digestifs réagissent aux signaux locaux.",
+      "limite": "Les essais de migraine par voie intraveineuse contournent l’intestin. Ils ne démontrent pas un enchaînement entre repas, histamine, CGRP et crise.",
+      "fiches": [
+        "revue/migraine-hormones.md",
+        "dossier-de-recherche/07-bacteries.md"
+      ],
+      "hypothese": "nerfs"
+    }
+  ],
+  "liens": [
+    {
+      "de": "aliments",
+      "vers": "histamine",
+      "type": "source",
+      "legende": "Apport par le repas"
+    },
+    {
+      "de": "microbiote",
+      "vers": "histamine",
+      "type": "source",
+      "legende": "Production possible dans l’intestin"
+    },
+    {
+      "de": "hdc",
+      "vers": "histamine",
+      "type": "source",
+      "legende": "Synthèse dans les cellules"
+    },
+    {
+      "de": "mastocytes",
+      "vers": "histamine",
+      "type": "source",
+      "legende": "Libération des réserves cellulaires"
+    },
+    {
+      "de": "histamine",
+      "vers": "dao",
+      "type": "degradation",
+      "legende": "Dégradation hors des cellules"
+    },
+    {
+      "de": "histamine",
+      "vers": "hnmt",
+      "type": "degradation",
+      "legende": "Transformation dans les cellules"
+    },
+    {
+      "de": "hormones",
+      "vers": "dao",
+      "type": "hypothese",
+      "legende": "Influence du cycle sur la DAO intestinale"
+    },
+    {
+      "de": "hormones",
+      "vers": "nerfs",
+      "type": "hypothese",
+      "legende": "Influence du cycle sur la sensibilité au CGRP"
+    },
+    {
+      "de": "histamine",
+      "vers": "nerfs",
+      "type": "hypothese",
+      "legende": "Rôle de l’histamine ingérée dans la réponse nerveuse"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "dao",
+      "nom": "Dégradation par la DAO",
+      "soutien": "La DAO participe à la dégradation intestinale. Une atteinte de la muqueuse peut s’accompagner d’une baisse de son activité.",
+      "limite": "Dans la cohorte suédoise, l’activité sanguine médiane était comparable avec ou sans symptômes déclarés après certains aliments. Chez la souris, supprimer la DAO n’a pas suffi à augmenter la sensibilité dans le modèle étudié.",
+      "manque": "Relier une mesure intestinale fiable à des réactions reproductibles et distinguer un déficit initial des conséquences d’une maladie digestive.",
+      "fiches": [
+        "revue/fiabilite-dao.md",
+        "dossier-de-recherche/04-dosage-sanguin-dao.md",
+        "dossier-de-recherche/03-resultat-qui-casse-le-modele.md"
+      ]
+    },
+    {
+      "id": "microbiote",
+      "nom": "Production par le microbiote",
+      "soutien": "Des bactéries peuvent produire de l’histamine. Des études sur l’intestin irritable relient alimentation, histamine et sensibilité digestive.",
+      "limite": "Le signal urinaire ne révèle pas son origine. Les expériences animales et les résultats dans l’intestin irritable ne démontrent pas une intolérance aux aliments riches en histamine.",
+      "manque": "Vérifier chez l’humain si la production intestinale nette précède les symptômes à apport alimentaire comparable.",
+      "fiches": [
+        "dossier-de-recherche/07-bacteries.md",
+        "revue/alimentation-v2.md"
+      ]
+    },
+    {
+      "id": "passage",
+      "nom": "Passage à travers l’intestin",
+      "soutien": "Des travaux anciens chez des patients avec urticaire ont observé une hausse d’histamine sanguine après une exposition directement dans l’intestin.",
+      "limite": "Les jonctions entre cellules semblaient intactes. L’exposition et les personnes étudiées diffèrent de celles d’un repas ordinaire.",
+      "manque": "Reproduire l’observation après un repas et distinguer un passage accru d’une élimination plus lente.",
+      "fiches": [
+        "dossier-de-recherche/19-hypotheses.md",
+        "dossier-de-recherche/22-audit-des-sources-mondiales.md"
+      ]
+    },
+    {
+      "id": "mastocytes",
+      "nom": "Libération par les mastocytes",
+      "soutien": "Des mastocytes intestinaux peuvent réagir différemment alors que leur nombre est comparable entre groupes. Ils libèrent plusieurs médiateurs.",
+      "limite": "Une observation sur des tissus issus de patients avec intestin irritable ne démontre pas une activation lors d’un repas. Une tryptase isolée ne suffit pas à poser un diagnostic.",
+      "manque": "Documenter si une libération de médiateurs coïncide avec des épisodes reproductibles et préciser le rôle d’une éventuelle allergie.",
+      "fiches": [
+        "dossier-de-recherche/11-terrains.md",
+        "dossier-de-recherche/19-hypotheses.md"
+      ]
+    },
+    {
+      "id": "hnmt",
+      "nom": "Dégradation par la HNMT",
+      "soutien": "Certains variants modifient l’activité de la HNMT dans des tissus humains. Cette enzyme agit dans la cellule.",
+      "limite": "Les études concernent entre autres le tissu rénal ou une urticaire liée à l’aspirine. Elles ne valident pas de test génétique pour les symptômes après un repas.",
+      "manque": "Relier la fonction de l’enzyme dans les tissus concernés à des réactions spécifiquement associées à l’ingestion.",
+      "fiches": [
+        "dossier-de-recherche/10-hnmt.md",
+        "dossier-de-recherche/19-hypotheses.md"
+      ]
+    },
+    {
+      "id": "hdc",
+      "nom": "Production locale par la HDC",
+      "soutien": "En contexte inflammatoire, des cellules autres que les mastocytes peuvent produire de l’histamine via la HDC.",
+      "limite": "Ce mécanisme général n’a pas été directement établi chez les personnes qui attribuent leurs symptômes à l’histamine alimentaire.",
+      "manque": "Déterminer si la production locale varie avec les épisodes indépendamment de l’histamine ingérée.",
+      "fiches": [
+        "dossier-de-recherche/08-production-endogene-hdc.md",
+        "dossier-de-recherche/19-hypotheses.md"
+      ]
+    },
+    {
+      "id": "nerfs",
+      "nom": "Sensibilité nerveuse et CGRP",
+      "soutien": "Chez des femmes migraineuses, 13 sur 38 ont eu une crise de type migraineux après CGRP intraveineux, contre 4 sur 38 après placebo.",
+      "limite": "Cet essai ne testait aucun aliment. Chez la souris, à aliment de base identique, l’ajout d’histamine n’a pas montré d’effet clair sur le CGRP mesuré.",
+      "manque": "Établir la chronologie entre les signes avant-coureurs, le repas et la migraine, à composition alimentaire comparable.",
+      "fiches": [
+        "revue/migraine-hormones.md",
+        "revue/fiabilite-dao.md"
+      ]
+    },
+    {
+      "id": "hormones",
+      "nom": "Cycle et grossesse",
+      "soutien": "Chez 36 femmes en bonne santé, l’activité de la DAO sanguine était plus élevée après l’ovulation. Dans une autre série, 27 femmes sur 30 ont signalé une amélioration pendant la grossesse.",
+      "limite": "Le placenta produit de la DAO. Les variations individuelles de DAO et de symptômes étaient peu corrélées. Ces deux études portent sur des populations différentes.",
+      "manque": "Suivre plusieurs cycles chez les mêmes personnes avec des données comparables sur l’alimentation, les symptômes et les traitements.",
+      "fiches": [
+        "revue/migraine-hormones.md"
+      ]
+    },
+    {
+      "id": "fodmap",
+      "nom": "Glucides fermentescibles",
+      "soutien": "Dans l’intestin irritable, certains glucides dits FODMAP peuvent s’accompagner de symptômes lors de leur réintroduction en aveugle.",
+      "limite": "Des récidives ont aussi été rapportées avec le glucose témoin. Cet essai ne comparait pas les FODMAP à l’histamine.",
+      "manque": "Distinguer les deux composantes du menu et mesurer aussi la qualité de vie et le coût nutritionnel des évictions.",
+      "fiches": [
+        "revue/alimentation-v2.md",
+        "synthese-clinique/05-alimentation.md"
+      ]
+    },
+    {
+      "id": "alpha-gal",
+      "nom": "Allergie à l’alpha-gal",
+      "soutien": "Cette allergie peut se manifester plusieurs heures après certaines viandes. Chez 37 des 91 personnes qui ont réagi sous surveillance, les symptômes étaient uniquement digestifs.",
+      "limite": "Cet échantillon sélectionné ne permet pas de calculer la fréquence de l’allergie en consultation digestive. Des anticorps positifs peuvent aussi exister sans symptômes.",
+      "manque": "Évaluer la fréquence de cette allergie dans des consultations non sélectionnées et la concordance entre histoire clinique et examens.",
+      "fiches": [
+        "revue/allergie-attentes.md",
+        "dossier-de-recherche/17-diagnostics-voisins.md"
+      ]
+    },
+    {
+      "id": "attentes",
+      "nom": "Attentes et contexte du repas",
+      "soutien": "Dans une étude sur l’histamine, 37 des 59 patients ont rapporté des symptômes sous placebo. Une autre étude sur le gluten a testé séparément les attentes et l’exposition.",
+      "limite": "Les symptômes sont réels. Leur apparition sous placebo peut aussi refléter les fluctuations habituelles. Elle ne mesure pas à elle seule un effet nocebo.",
+      "manque": "Mesurer les attentes avant le repas et comparer les épisodes à l’évolution spontanée des symptômes pour estimer leur contribution.",
+      "fiches": [
+        "revue/allergie-attentes.md",
+        "synthese-clinique/03-diagnostic.md"
+      ]
+    },
+    {
+      "id": "visceral",
+      "nom": "Hypersensibilité digestive",
+      "soutien": "Des modèles animaux suggèrent un lien entre signaux locaux et sensibilité à la douleur. Dans un essai sur l’intestin irritable, le blocage du récepteur H1 a donné un signal sur un critère combinant douleur et soulagement.",
+      "limite": "Les critères pris séparément ne montraient pas de différence significative. L’essai concernait l’intestin irritable sans constipation et ne testait pas une réaction à l’histamine ingérée.",
+      "manque": "Comparer la sensibilité digestive et la réponse à des repas de composition connue, en distinguant les symptômes habituels de ceux qui suivent spécifiquement une exposition.",
+      "fiches": [
+        "dossier-de-recherche/22-audit-des-sources-mondiales.md",
+        "dossier-de-recherche/07-bacteries.md",
+        "revue/alimentation-v2.md"
+      ]
+    }
+  ],
+  "symptomes": [
+    {
+      "id": "digestion",
+      "nom": "Douleurs et ballonnements",
+      "repere": "Les glucides fermentescibles, la sensibilité intestinale ou une allergie peuvent donner des symptômes proches. Des troubles digestifs isolés plusieurs heures après du bœuf, du porc ou de l’agneau méritent aussi d’être signalés.",
+      "noter": "Heure du repas et du premier signe, autres ingrédients, changements de transit, épisodes spontanés hors repas et éventuelles piqûres de tiques.",
+      "hypotheses": [
+        "fodmap",
+        "visceral",
+        "alpha-gal",
+        "microbiote"
+      ],
+      "fiches": [
+        "revue/alimentation-v2.md",
+        "revue/allergie-attentes.md"
+      ]
+    },
+    {
+      "id": "peau",
+      "nom": "Plaques et démangeaisons",
+      "repere": "L’urticaire peut fluctuer spontanément ou accompagner une allergie. La libération d’histamine par la peau ne précise pas ce qui l’a déclenchée.",
+      "noter": "Durée de chaque plaque, gonflement associé, médicaments pris et présence éventuelle de plaques en dehors des repas.",
+      "hypotheses": [
+        "mastocytes",
+        "alpha-gal"
+      ],
+      "fiches": [
+        "synthese-clinique/02-page-pour-le-medecin.md",
+        "revue/alimentation-v2.md",
+        "revue/allergie-attentes.md"
+      ]
+    },
+    {
+      "id": "migraine",
+      "nom": "Migraine et maux de tête",
+      "repere": "Le CGRP participe à la migraine. Une envie alimentaire qui précède le mal de tête peut déjà annoncer la crise. Un mal de tête brutal inhabituel, un trouble soudain de la parole ou une faiblesse d’un côté impose un appel immédiat au 15 ou au 112 en France.",
+      "noter": "Premier signe avant la douleur, heure de l’envie alimentaire puis du repas, sommeil, cycle éventuel et antécédents de crises similaires.",
+      "hypotheses": [
+        "nerfs",
+        "hormones"
+      ],
+      "fiches": [
+        "revue/migraine-hormones.md",
+        "revue/fiabilite-dao.md"
+      ]
+    },
+    {
+      "id": "rougeurs",
+      "nom": "Rougeurs et chaleur",
+      "repere": "Une rougeur peut accompagner une urticaire ou avoir une autre cause. Si plusieurs convives sont malades après le même poisson, une intoxication à l’histamine est possible. Consultez immédiatement un médecin en cas de suspicion.",
+      "noter": "Durée, autres signes simultanés, aliments partagés et autres personnes concernées. Ces précisions ne doivent jamais retarder des soins.",
+      "hypotheses": [
+        "mastocytes",
+        "passage"
+      ],
+      "fiches": [
+        "synthese-clinique/05-alimentation.md",
+        "dossier-de-recherche/17-diagnostics-voisins.md"
+      ]
+    },
+    {
+      "id": "retard",
+      "nom": "Réaction plusieurs heures après",
+      "repere": "Le délai est un indice parmi d’autres. Une réaction retardée à certaines viandes peut comporter un risque allergique, même en l’absence de plaques. Évitez tout essai de réexposition à domicile.",
+      "noter": "Chronologie complète du repas aux premiers signes, épisodes antérieurs comparables et antécédents de piqûres de tiques.",
+      "hypotheses": [
+        "alpha-gal",
+        "mastocytes"
+      ],
+      "fiches": [
+        "revue/allergie-attentes.md",
+        "synthese-clinique/02-page-pour-le-medecin.md"
+      ]
+    },
+    {
+      "id": "fluctuation",
+      "nom": "Symptômes variables",
+      "repere": "Le même aliment peut différer d’un lot à l’autre. Le contexte, les attentes, le cycle et les fluctuations d’un trouble digestif peuvent aussi intervenir. Une réaction variable reste réelle.",
+      "noter": "Variations déjà observées sans provoquer de nouvel épisode, autres ingrédients du menu, changements de traitement et conséquences des restrictions sur les repas.",
+      "hypotheses": [
+        "attentes",
+        "hormones",
+        "fodmap"
+      ],
+      "fiches": [
+        "revue/allergie-attentes.md",
+        "revue/migraine-hormones.md",
+        "revue/alimentation-v2.md"
+      ]
+    }
+  ]
+}

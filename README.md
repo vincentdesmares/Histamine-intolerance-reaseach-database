@@ -6,7 +6,7 @@ Quelles données permettent d’attribuer des symptômes après un repas à l’
 
 ## Par où commencer
 
-**[Explorer la base sur Atlas Histamine][atlas]** · Recherche, filtres et favoris
+**[Explorer la base sur Atlas Histamine][atlas]** · Carte des mécanismes, aliments, comparateur d’hypothèses, symptômes, chronologie et veille
 
 - Pour comprendre les symptômes et préparer une consultation, lire [l’essentiel](synthese-clinique/01-essentiel.md) et [la page pour le médecin](synthese-clinique/02-page-pour-le-medecin.md).
 - Pour comparer les études, consulter [les résultats et leurs limites](annexes/tableaux-donnees.md) ou [l’index des sources](annexes/index-sources.md).
@@ -24,6 +24,15 @@ Quelles données permettent d’attribuer des symptômes après un repas à l’
 ## La DAO orale améliore-t-elle les symptômes après les repas ?
 
 Sur 94 notices examinées, neuf publications cliniques ont été retenues. Les quatre séries en vie quotidienne rapportent des améliorations sans groupe témoin. L’effet propre du complément reste incertain. [Résultats cliniques](synthese-clinique/04-traitements.md) · [Critères de sélection, exclusions et recalculs](revue/dao-orale.md)
+
+## Sept questions approfondies le 25 décembre 2026
+
+- [FODMAP et conséquences des restrictions](revue/alimentation-v2.md) — quels autres changements du menu peuvent expliquer un soulagement et quels effets faut-il aussi mesurer dans le temps ?
+- [Migraine et CGRP, cycle et grossesse](revue/migraine-hormones.md) — que mesurent les études humaines et que reste-t-il à démontrer sur l’histamine alimentaire ?
+- [Allergie à l’alpha-gal et effet des attentes](revue/allergie-attentes.md) — pourquoi le délai compte-t-il et que signifie une réaction au placebo ?
+- [Fiabilité de la DAO sanguine](revue/fiabilite-dao.md) — deux laboratoires classeraient-ils la même personne de la même façon ?
+
+Les [36 catégories alimentaires](data/aliments.csv) documentent la variabilité des analyses. Le [relevé de veille](data/veille.json) liste des références à examiner séparément des études analysées. Ces compléments exploratoires ne sont pas couverts par les verdicts de relecture du 24 décembre.
 
 ## Données à réutiliser
 

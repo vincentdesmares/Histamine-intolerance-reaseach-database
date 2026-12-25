@@ -75,19 +75,23 @@ else {
 
 function explore(data) {
   const topics = [
-    ["diagnostic", "Diagnostic", ["s01","s02","s03","d04","d17","d14","d11"]],
-    ["alimentation", "Alimentation", ["s05","s04","d06","d07","d12","d16"]],
+    ["diagnostic", "Diagnostic", ["s01","s02","s03","revue/fiabilite-dao.md","revue/allergie-attentes.md","d04","d17","d14","d11"]],
+    ["alimentation", "Alimentation", ["s05","revue/alimentation-v2.md","revue/allergie-attentes.md","s04","d06","d07","d12","d16"]],
     ["traitements", "Traitements", ["s04","revue/dao-orale.md","d20","s07","d18"]],
-    ["mecanismes", "Mécanismes", ["d02","d03","d07","d08","d09","d10","d12","d13","d15"]],
+    ["mecanismes", "Mécanismes", ["d02","revue/migraine-hormones.md","d03","d07","d08","d09","d10","d12","d13","d15"]],
     ["genetique", "Génétique", ["d05","d11","d06","d04"]],
-    ["recherche", "Recherche", ["d01","s06","s07","d18","d19","d21","d22","d23","d24","revue/README.md","methode-de-recherche.md"]]
+    ["recherche", "Recherche", ["d01","revue/fiabilite-dao.md","revue/migraine-hormones.md","revue/alimentation-v2.md","revue/allergie-attentes.md","s06","s07","d18","d19","d21","d22","d23","d24","revue/README.md","methode-de-recherche.md"]]
   ];
   const types = {
     fiches: ["Fiches", "Toutes les fiches", "Retrouvez la synthèse clinique, le dossier de recherche et les documents de méthode.", data.articles],
     etudes: ["Études", "Études clés", "Consultez les résultats et les limites de chaque publication. Les modèles animaux et les observations en laboratoire sont identifiés séparément.", data.studies, "data/etudes.csv"],
     essais: ["Essais", "Essais cliniques", "Les statuts et effectifs correspondent à la dernière vérification de chaque registre. Un essai terminé peut être sans résultats publiés.", data.trials, "data/essais-cliniques.csv"],
     conclusions: ["Conclusions", "Conclusions", "La certitude est une appréciation provisoire des données disponibles. Ouvrez une conclusion pour en consulter les limites et les sources.", data.findings, "revue/conclusions.tsv"],
-    recherche: ["Recherche", "Recherche", "Recherchez dans les fiches, les études, les essais et les conclusions."],
+    aliments: ["Aliments", "Aliments", "", data.aliments.map(food => ({
+      id: "aliment-" + food.id, title: food.aliment, group: food.categorie, url: "#aliments/" + food.id,
+      excerpt: food.n + " échantillons · " + food.provenance, text: food.preparation + " " + food.conservation
+    }))],
+    recherche: ["Recherche", "Recherche", "Recherchez dans les fiches, les études, les essais, les conclusions et les aliments."],
     favoris: ["Favoris", "Mes favoris", "Votre sélection est enregistrée uniquement dans ce navigateur."]
   };
   const status = {
@@ -151,7 +155,7 @@ function explore(data) {
   function result(item, mixed = false, words = []) {
     const excerpt = snippet(item, words);
     const title = esc(item.title);
-    const href = item.kind === "fiches" ? item.url : "#" + item.kind + "/" + item.id;
+    const href = ["fiches","aliments"].includes(item.kind) ? item.url : "#" + item.kind + "/" + item.id;
     const label = mixed ? types[item.kind][0] + " · " + item.group : item.group;
     return `<div class="result">
       <a href="${esc(href)}"><span class="tag">${esc(label)}</span><strong>${title}</strong>
@@ -205,7 +209,7 @@ function explore(data) {
     topic = theme;
     selectedType = "";
     $$(".bar [data-nav]").forEach(a => {
-      if (a.dataset.nav === (["etudes","essais","conclusions","favoris"].includes(name) ? name : "explorer"))
+      if (a.dataset.nav === (["etudes","essais","conclusions","favoris","outils"].includes(name) ? name : "explorer"))
         a.setAttribute("aria-current","page");
       else a.removeAttribute("aria-current");
     });
@@ -285,10 +289,11 @@ function explore(data) {
     dialog.scrollTop = 0;
     $(".close").focus();
   }
+  const tools = createTools(data, articleMap, normalize);
   function route(event) {
     const [page, id] = location.hash.slice(1).split("/");
     const item = byId.get(id);
-    if (item && page === item.kind && page !== "fiches") {
+    if (item && page === item.kind && !["fiches","aliments"].includes(page)) {
       returnTo = event ? new URL(event.oldURL).hash : null;
       if (returnTo == null) browse(page);
       detail(item);
@@ -301,9 +306,16 @@ function explore(data) {
         return;
       }
     }
+    if (tools.open(page, id)) {
+      view = page;
+      return;
+    }
     if (page === "theme" && topicMap.has(id)) browse("fiches", id);
     else browse(page);
-    window.scrollTo(0,0);
+    if (page === "outils") {
+      $("#outils").scrollIntoView();
+      $("#outils a").focus({preventScroll:true});
+    } else window.scrollTo(0,0);
   }
   function closeDetail() {
     if (returnTo != null) history.back();
@@ -359,7 +371,8 @@ function explore(data) {
     if (dialog.open || e.ctrlKey || e.metaKey || e.altKey || e.target.matches("input,select")) return;
     if (e.key === "/") {
       e.preventDefault();
-      query.focus();
+      if ($("#workspace").hidden) query.focus();
+      else $('#panel input[type="search"]')?.focus();
     }
   });
   addEventListener("hashchange", route);
