@@ -86,6 +86,7 @@ def collect(root: Path, index: dict[str, dict]) -> list[dict]:
     # Les historiques de vérification et les résultats de veille restent à part.
     paths.extend(root / "revue" / name for name in (
         "alimentation-v2.md", "allergie-attentes.md", "fiabilite-dao.md", "migraine-hormones.md",
+        "regime-sighi.md", "veille-alimentation.md",
     ))
     for path in paths:
         if not path.is_file():
@@ -224,8 +225,8 @@ def source_index(rows: list[dict]) -> str:
         "# Index des sources extraites",
         "",
         "> Index généré par `scripts/extract_sources.py` à partir de l’accueil, de la synthèse clinique, "
-        "du dossier de recherche, de la méthode et des quatre fiches de questions cliniques. "
-        "Les annexes, les historiques de relecture et les résultats de veille sont exclus.",
+        "du dossier de recherche, de la méthode et des fiches de questions cliniques. "
+        "Les annexes, les historiques de relecture et les listes automatiques de veille sont exclus.",
         "",
         f"**{len(rows)} URL distinctes** pour {sum(r['occurrences'] for r in rows)} liens dans les textes. "
         f"Parmi ces URL, {len(matched)} correspondent à **{len(pmids)} notices PubMed distinctes** "

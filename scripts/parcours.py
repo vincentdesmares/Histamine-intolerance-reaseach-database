@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+from datetime import date
 import math
 import re
 from pathlib import Path
@@ -85,6 +86,16 @@ def references(item, field):
     return values
 
 
+def check_articles(root, routes, item):
+    for name in references(item, "fiches"):
+        path = root / name
+        if (Path(name).is_absolute() or ".." in Path(name).parts or path.suffix != ".md"
+                or not path.is_file()
+                or not path.resolve().is_relative_to(root.resolve())
+                or (routes is not None and name not in routes)):
+            raise ValueError(f"{item['id']} — fiche introuvable ou non publiée {name!r}")
+
+
 def check_paths(data, root, routes):
     if not isinstance(data, dict):
         raise ValueError("Format de parcours.json invalide")
@@ -96,13 +107,7 @@ def check_paths(data, root, routes):
     if len(nodes) != 9:
         raise ValueError("La carte prévoit neuf emplacements de nœuds")
     for item in data["noeuds"] + data["hypotheses"] + data["symptomes"]:
-        for name in references(item, "fiches"):
-            path = root / name
-            if (Path(name).is_absolute() or ".." in Path(name).parts or path.suffix != ".md"
-                    or not path.is_file()
-                    or not path.resolve().is_relative_to(root.resolve())
-                    or (routes is not None and name not in routes)):
-                raise ValueError(f"{item['id']} — fiche introuvable ou non publiée {name!r}")
+        check_articles(root, routes, item)
     for node in data["noeuds"]:
         if node["hypothese"] not in hypotheses:
             raise ValueError(f"{node['id']} — hypothèse inconnue {node['hypothese']!r}")
@@ -126,6 +131,46 @@ def check_paths(data, root, routes):
         seen.add((start, end))
 
 
+def diets(root, routes, food_ids):
+    items = json.loads((root / "data/regimes.json").read_text(encoding="utf-8"))
+    ids = check_entries(items, "régimes", "nom nature principe repere limite")
+    if "sighi" not in ids:
+        raise ValueError("Régime SIGHI absent")
+    for item in items:
+        check_articles(root, routes, item)
+        for doc in item.get("documents", []):
+            text_fields(doc, "nom version url", item["id"])
+            url = urlsplit(doc["url"])
+            if (url.scheme != "https" or not url.hostname or url.username
+                    or not url.path.endswith(".pdf") or re.search(r"\s", doc["url"])):
+                raise ValueError(f"{item['id']} — document invalide")
+        for example in item.get("exemples", []):
+            text_fields(example, "aliment lecture", item["id"])
+            if (example["aliment"] not in food_ids or type(example.get("page")) is not int
+                    or example["page"] <= 0):
+                raise ValueError(f"{item['id']} — exemple ou page invalide")
+    return items
+
+
+def screening(root, watch):
+    # Le relevé du robot reste intact. Le journal conserve les décisions des éditions antérieures.
+    decisions = {}
+    for entry in rows(root / "revue/tri-veille.tsv"):
+        text_fields(entry, "id date decision lecture motif", "tri de veille")
+        key = entry["id"]
+        veille.url(key)
+        date.fromisoformat(entry["date"])
+        if key in decisions or entry["decision"] not in {
+            "analyse", "contexte", "hors_champ", "cite", "registre", "incertain"
+        }:
+            raise ValueError(f"{key} — tri répété ou décision inconnue")
+        if (entry["decision"] == "registre") != key.startswith("NCT"):
+            raise ValueError(f"{key} — type de source incohérent")
+        decisions[key] = entry
+    for candidate in watch["candidats"]:
+        candidate["tri"] = decisions.get(candidate["id"])
+
+
 def build_tools(root: Path, routes: dict | None) -> dict:
     """Sans MkDocs, contrôler les fiches du dépôt indépendamment de la navigation."""
     folder = root / "data"
@@ -133,7 +178,10 @@ def build_tools(root: Path, routes: dict | None) -> dict:
     check_paths(paths, root, routes)
     watch = json.loads((folder / "veille.json").read_text(encoding="utf-8"))
     veille.validate(watch)
-    return dict(aliments=foods(folder / "aliments.csv"), parcours=paths, veille=watch)
+    screening(root, watch)
+    food = foods(folder / "aliments.csv")
+    regimes = diets(root, routes, {row["id"] for row in food})
+    return dict(aliments=food, parcours=paths, veille=watch, regimes=regimes)
 
 
 if __name__ == "__main__":

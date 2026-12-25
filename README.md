@@ -25,6 +25,12 @@ Quelles données permettent d’attribuer des symptômes après un repas à l’
 
 Sur 94 notices examinées, neuf publications cliniques ont été retenues. Les quatre séries en vie quotidienne rapportent des améliorations sans groupe témoin. L’effet propre du complément reste incertain. [Résultats cliniques](synthese-clinique/04-traitements.md) · [Critères de sélection, exclusions et recalculs](revue/dao-orale.md)
 
+## Régime SIGHI et veille sur les régimes
+
+La [fiche SIGHI](revue/regime-sighi.md) renvoie aux deux listes officielles en français. L’explorateur met en regard les [approches alimentaires](data/regimes.json) et les mesures publiées pour cinq aliments ou familles d’aliments. Une note de compatibilité ne se convertit pas en milligrammes.
+
+Le [premier bilan de veille](revue/veille-alimentation.md) détaille les études retenues et les quatre essais ajoutés au suivi. Le [journal des 53 décisions de tri](revue/tri-veille.tsv) conserve aussi les références indirectes et les doublons repérés.
+
 ## Sept questions approfondies le 25 décembre 2026
 
 - [FODMAP et conséquences des restrictions](revue/alimentation-v2.md) — quels autres changements du menu peuvent expliquer un soulagement et quels effets faut-il aussi mesurer dans le temps ?
@@ -32,7 +38,7 @@ Sur 94 notices examinées, neuf publications cliniques ont été retenues. Les q
 - [Allergie à l’alpha-gal et effet des attentes](revue/allergie-attentes.md) — pourquoi le délai compte-t-il et que signifie une réaction au placebo ?
 - [Fiabilité de la DAO sanguine](revue/fiabilite-dao.md) — deux laboratoires classeraient-ils la même personne de la même façon ?
 
-Les [36 catégories alimentaires](data/aliments.csv) documentent la variabilité des analyses. Le [relevé de veille](data/veille.json) liste des références à examiner séparément des études analysées. Ces compléments exploratoires ne sont pas couverts par les verdicts de relecture du 24 décembre.
+Les [36 catégories alimentaires](data/aliments.csv) documentent la variabilité des analyses. Le [relevé de veille](data/veille.json) conserve les références candidates avant tri. Ces compléments exploratoires ne sont pas couverts par les verdicts de relecture du 24 décembre.
 
 ## Données à réutiliser
 

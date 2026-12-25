@@ -25,6 +25,8 @@ extra:
     - data/etudes.csv
     - data/parcours.json
     - data/aliments.csv
+    - data/regimes.json
+    - revue/tri-veille.tsv
     - data/veille.json
     - revue/requetes-dosages.json
     - revue/requetes-veille.json
@@ -109,6 +111,8 @@ nav:
       - 24 — Méthode, sources et limites: dossier-de-recherche/24-methode-sources-limites.md
   - Méthode: methode-de-recherche.md
   - Questions cliniques:
+      - Régime SIGHI et listes alimentaires: revue/regime-sighi.md
+      - Veille sur les régimes et les essais: revue/veille-alimentation.md
       - Histamine, FODMAP et évictions: revue/alimentation-v2.md
       - Migraine, cycle et grossesse: revue/migraine-hormones.md
       - Allergie alpha-gal et effet des attentes: revue/allergie-attentes.md

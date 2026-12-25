@@ -33,7 +33,7 @@ Le registre repère les lignes qui contiennent un lien externe. Un chiffre sans 
 
 ### Veille des publications et des essais
 
-Le workflow [Veille bibliographique](.github/workflows/veille-bibliographique.yml) s’exécute le 2 de chaque mois à 07 h 25 UTC et à la demande. Il complète le suivi des registres déjà connus. Les [requêtes](revue/requetes-veille.json) portent sur PubMed et Europe PMC depuis 2025 et sur ClinicalTrials.gov sans limite de date. Le script rapproche PMID, PMCID, DOI et numéros NCT puis compare les résultats aux CSV PubMed et essais. La différence avec le [relevé publié](data/veille.json) porte sur les identifiants. Elle peut manquer une modification de texte ou de statut, et deux publications distinctes peuvent décrire la même cohorte.
+Le workflow [Veille bibliographique](.github/workflows/veille-bibliographique.yml) s’exécute le 2 de chaque mois à 07 h 25 UTC et à la demande. Il complète le suivi des registres déjà connus. Les [requêtes](revue/requetes-veille.json) portent sur PubMed et Europe PMC depuis 2025 et sur ClinicalTrials.gov sans limite de date. Le script rapproche PMID, PMCID, DOI et numéros NCT puis compare les résultats aux CSV PubMed et essais ainsi qu’aux DOI de l’inventaire des sources. La différence avec le [relevé publié](data/veille.json) porte sur les identifiants. Elle peut manquer une modification de texte ou de statut, et deux publications distinctes peuvent décrire la même cohorte.
 
 - `make veille` écrit un rapport Markdown et un relevé JSON dans un répertoire temporaire dont il indique le chemin. Les sources et le site restent inchangés.
 - `python3 scripts/veille.py` contrôle le relevé publié hors ligne. Pour choisir les destinations lors d’une collecte, utiliser `--collecte` et `--rapport` avec deux chemins hors du dépôt.
@@ -83,10 +83,11 @@ Les six vues sont des fragments de l’adresse de l’accueil. Les liens relatif
 | --- | --- |
 | `#carte/dao` | La carte place les neuf éléments de [parcours.json](data/parcours.json) dans l’ordre de lecture. Chaque relation renvoie à deux identifiants et distingue source, dégradation ou hypothèse. |
 | `#aliments/fromage` | [Teneurs par catégorie](data/aliments.csv). La masse estimée en mg vaut la concentration multipliée par la portion en g ou mL et divisée par 1 000. Le calcul est réservé aux lignes `mesure`. Les valeurs contestées restent dans le CSV pour vérification. |
+| `#regimes/sighi` | [Régimes](data/regimes.json), liens vers les documents SIGHI et commentaires sur les mesures disponibles. Vérifier la date des PDF et les pages citées avant actualisation. Les notes ne sont pas converties en concentrations. |
 | `#hypotheses/dao+microbiote` | Deux pistes distinctes avec résultats, limites, données manquantes et sources. |
 | `#symptomes` | Situations de lecture sans score ni collecte de données de santé. La sélection reste en mémoire pendant la consultation de cette vue. |
 | `#chronologie` | Années, populations et résultats issus des [études clés](data/etudes.csv). La famille du dispositif sert à filtrer les travaux. |
-| `#veille` | Références candidates, isolées de la recherche générale et des conclusions. Le navigateur n’interroge aucune API bibliographique. |
+| `#veille` | Références du relevé initial et [décisions de tri](revue/tri-veille.tsv) associées par identifiant, avec filtres par base et décision. Le navigateur n’interroge aucune API bibliographique. |
 
 `scripts/parcours.py` vérifie les identifiants, unités, valeurs numériques, références et liens vers les fiches. Le hook MkDocs contrôle aussi leur présence dans la navigation publique. Les ajouts aux parcours sont à justifier par des fiches sourcées.
 

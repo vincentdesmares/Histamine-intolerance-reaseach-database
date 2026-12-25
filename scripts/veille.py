@@ -116,6 +116,12 @@ def known(root):
             keys.update(("PMID:" + r["pmid"], r["pmcid"], r["doi"].lower()))
     with (root / "data/essais-cliniques.csv").open(encoding="utf-8", newline="") as stream:
         keys.update(r["nct_ou_registre"] for r in csv.DictReader(stream))
+    # Certains DOI, notamment ceux des prépublications, n'ont pas de PMID.
+    with (root / "data/sources_extraites.csv").open(encoding="utf-8", newline="") as stream:
+        for r in csv.DictReader(stream):
+            identifier = r["identifiant"]
+            if identifier.startswith("DOI:"):
+                keys.add(identifier[4:].lower())
     return keys - {""}
 
 

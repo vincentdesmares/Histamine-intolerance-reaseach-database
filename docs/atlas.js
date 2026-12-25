@@ -76,11 +76,11 @@ else {
 function explore(data) {
   const topics = [
     ["diagnostic", "Diagnostic", ["s01","s02","s03","revue/fiabilite-dao.md","revue/allergie-attentes.md","d04","d17","d14","d11"]],
-    ["alimentation", "Alimentation", ["s05","revue/alimentation-v2.md","revue/allergie-attentes.md","s04","d06","d07","d12","d16"]],
+    ["alimentation", "Alimentation", ["s05","revue/regime-sighi.md","revue/alimentation-v2.md","revue/veille-alimentation.md","revue/allergie-attentes.md","s04","d06","d07","d12","d16"]],
     ["traitements", "Traitements", ["s04","revue/dao-orale.md","d20","s07","d18"]],
     ["mecanismes", "Mécanismes", ["d02","revue/migraine-hormones.md","d03","d07","d08","d09","d10","d12","d13","d15"]],
     ["genetique", "Génétique", ["d05","d11","d06","d04"]],
-    ["recherche", "Recherche", ["d01","revue/fiabilite-dao.md","revue/migraine-hormones.md","revue/alimentation-v2.md","revue/allergie-attentes.md","s06","s07","d18","d19","d21","d22","d23","d24","revue/README.md","methode-de-recherche.md"]]
+    ["recherche", "Recherche", ["d01","revue/veille-alimentation.md","revue/fiabilite-dao.md","revue/migraine-hormones.md","revue/alimentation-v2.md","revue/allergie-attentes.md","s06","s07","d18","d19","d21","d22","d23","d24","revue/README.md","methode-de-recherche.md"]]
   ];
   const types = {
     fiches: ["Fiches", "Toutes les fiches", "Retrouvez la synthèse clinique, le dossier de recherche et les documents de méthode.", data.articles],
@@ -90,11 +90,15 @@ function explore(data) {
     aliments: ["Aliments", "Aliments", "", data.aliments.map(food => ({
       id: "aliment-" + food.id, title: food.aliment, group: food.categorie, url: "#aliments/" + food.id,
       excerpt: food.n + " échantillons · " + food.provenance, text: food.preparation + " " + food.conservation
-    }))],
-    recherche: ["Recherche", "Recherche", "Recherchez dans les fiches, les études, les essais, les conclusions et les aliments."],
+    })).concat(data.regimes.map(diet => ({
+      id: "regime-" + diet.id, title: diet.nom, group: diet.nature, url: "#regimes/" + diet.id,
+      excerpt: diet.principe, text: diet.repere + " " + diet.limite
+    })))],
+    recherche: ["Recherche", "Recherche", "Recherchez dans les fiches, les études, les essais, les conclusions, les aliments et les régimes."],
     favoris: ["Favoris", "Mes favoris", "Votre sélection est enregistrée uniquement dans ce navigateur."]
   };
   const status = {
+    ENROLLING_BY_INVITATION:"Recrutement sur invitation",
     RECRUITING:"Recrutement en cours", NOT_YET_RECRUITING:"Recrutement à venir",
     COMPLETED:"Terminé", UNKNOWN:"Statut inconnu", ACTIVE_NOT_RECRUITING:"En cours, recrutement clos",
     TERMINATED:"Interrompu", WITHDRAWN:"Retiré", SUSPENDED:"Suspendu"

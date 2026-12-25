@@ -73,12 +73,12 @@
 <p>Cette sélection documentaire ne remplace pas un avis médical. Ne modifiez aucun traitement sur cette base.</p>
 </blockquote>
 <ul>
-<li><a href="../../data/etudes.csv">Études clés</a> — 43 publications avec résultats et limites.</li>
-<li><a href="../../data/essais-cliniques.csv">Registres</a> — 18 études suivies, dont 7 avec un article de résultats. Le tableau distingue aussi 1 prépublication.</li>
+<li><a href="../../data/etudes.csv">Études clés</a> — 47 publications avec résultats et limites.</li>
+<li><a href="../../data/essais-cliniques.csv">Registres</a> — 22 études suivies, dont 7 avec un article de résultats. Le tableau distingue aussi 1 prépublication.</li>
 <li><a href="../../data/medicaments.csv">Pharmacologie</a> — 15 observations avec leurs sources.</li>
 </ul>
 <p>Ces ensembles se recoupent. Pour les actualiser, modifier les CSV puis lancer <code>make sync</code>.</p>
-<p>On peut aussi télécharger les <a href="../../data/aliments.csv">teneurs en histamine</a> et lire les <a href="../../revue/alimentation-v2/">limites des données alimentaires</a>. Les <a href="../../data/veille.json">références de veille</a> restent à évaluer avant de rejoindre les études clés.</p>
+<p>On peut aussi télécharger les <a href="../../data/aliments.csv">teneurs en histamine</a> et lire les <a href="../../revue/alimentation-v2/">limites des données alimentaires</a>. Le <a href="../../revue/regime-sighi/">régime SIGHI</a> illustre la différence entre compatibilité et teneur mesurée. Le <a href="../../revue/tri-veille.tsv">journal de tri</a> documente les décisions sur les <a href="../../data/veille.json">références de veille</a>.</p>
 <h2 id="1-etudes-cles">1. Études clés<a class="headerlink" href="#1-etudes-cles" title="Permanent link">&para;</a></h2>
 <p>Les expériences animales, les études sur d’autres maladies et les essais chez les patients répondent à des questions différentes. Le plan de l’étude ne suffit pas à fixer la certitude d’une conclusion. Voir les <a href="../../revue/conclusions.tsv">motifs de la revue</a>.</p>
 <table>
@@ -124,6 +124,22 @@
 <td>Au niveau qualifié de normal, le coefficient de variation était de 5,2 % au sein d’une série et de 9,4 % entre séries.</td>
 <td>La précision de cette méthode ne renseigne ni sur les écarts entre laboratoires ni sur la fiabilité d’un seuil diagnostique.</td>
 <td><a href="../../revue/fiabilite-dao/">fiabilite-dao</a></td>
+</tr>
+<tr>
+<td>Simão Nunes (2026), <a href="https://pubmed.ncbi.nlm.nih.gov/43082019/">PMID:43082019</a></td>
+<td>Mastocytose ou suspicion de syndrome d’activation mastocytaire clonal</td>
+<td>Suivi prospectif sur quatorze jours, 20 personnes, 280 journées</td>
+<td>Pas d’association nette entre apport estimé d’histamine et score quotidien dans les modèles étudiés.</td>
+<td>Apports estimés par photographies. Petit effectif et absence de régime attribué.</td>
+<td><a href="../../revue/veille-alimentation/">veille-alimentation</a></td>
+</tr>
+<tr>
+<td>Stengel (2026), <a href="https://pubmed.ncbi.nlm.nih.gov/43192559/">PMID:43192559</a></td>
+<td>Troubles de l’interaction intestin-cerveau</td>
+<td>Recommandation S1, Groupe de consensus</td>
+<td>Les auteurs recommandent de limiter les évictions aux indications précises et de prévoir un élargissement accompagné.</td>
+<td>Résumé consulté. Cette recommandation ne mesure pas l’efficacité d’une liste particulière.</td>
+<td><a href="../../revue/veille-alimentation/">veille-alimentation</a></td>
 </tr>
 <tr>
 <td>Decraecker (2025), <a href="https://pubmed.ncbi.nlm.nih.gov/39988359/">PMID:39988359</a></td>
@@ -188,6 +204,14 @@
 <td>À six semaines, le score moyen était de 8,80 sous traitement avec éviction et de 10,19 sous traitement seul. La différence restait incertaine (p = 0,07).</td>
 <td>La restriction combinait histamine et pseudo-allergènes. Les parents connaissaient le régime et notaient les symptômes.</td>
 <td><a href="../../revue/alimentation-v2/">alimentation-v2</a></td>
+</tr>
+<tr>
+<td>Fischer (2025), <a href="https://pubmed.ncbi.nlm.nih.gov/40431369/">PMID:40431369</a></td>
+<td>Personnes avec dermatite atopique</td>
+<td>Revue systématique avec méta-analyse, 4 publications, 2 sur l’histamine avec 36 participants chacune</td>
+<td>Estimation de 31 % d’aggravations lors de l’épreuve à l’histamine en aveugle, intervalle à 95 % de 20 à 41 %.</td>
+<td>Faible certitude. Chevauchement possible des échantillons. Aucune estimation du bénéfice du régime SIGHI.</td>
+<td><a href="../../revue/veille-alimentation/">veille-alimentation</a></td>
 </tr>
 <tr>
 <td>Duelo (2024), <a href="https://pubmed.ncbi.nlm.nih.gov/38674832/">PMID:38674832</a></td>
@@ -398,6 +422,14 @@
 <td><a href="../../synthese-clinique/04-traitements/">04-traitements</a></td>
 </tr>
 <tr>
+<td>Siebenhaar (2016), <a href="https://pubmed.ncbi.nlm.nih.gov/27329741/">PMID:27329741</a></td>
+<td>Urticaire chronique spontanée modérée ou sévère</td>
+<td>Étude avant-après puis épreuve en double aveugle, 157</td>
+<td>46 % ont répondu au régime combiné et 17 % à l’épreuve. Deux patients réunissaient ces deux critères et des antécédents rapportés.</td>
+<td>Le placebo concerne uniquement l’épreuve. Plusieurs évictions simultanées.</td>
+<td><a href="../../revue/veille-alimentation/">veille-alimentation</a></td>
+</tr>
+<tr>
 <td>McNeil (2015), <a href="https://pubmed.ncbi.nlm.nih.gov/25517090/">PMID:25517090</a></td>
 <td>Mastocytes et souris</td>
 <td>Modèle animal et cellulaire, Plusieurs expériences</td>
@@ -441,7 +473,7 @@
 </table>
 <h2 id="2-registres-et-publications">2. Registres et publications<a class="headerlink" href="#2-registres-et-publications" title="Permanent link">&para;</a></h2>
 <p>L’effectif et la date de fin sont ceux du registre. Pour ISRCTN, « Article lié » signale un renvoi bibliographique. Un tiret signifie qu’aucun rapport de résultats n’a été identifié ici. L’absence de résultats déposés au registre n’exclut pas une publication. Les rapprochements avec les articles sont manuels. <a href="../../synthese-clinique/07-essais-en-cours/">Méthode</a></p>
-<p><code>COMPLETED</code> 13 · <code>RECRUITING</code> 3 · <code>NOT_YET_RECRUITING</code> 1 · <code>UNKNOWN</code> 1</p>
+<p><code>COMPLETED</code> 15 · <code>RECRUITING</code> 3 · <code>NOT_YET_RECRUITING</code> 1 · <code>UNKNOWN</code> 1 · <code>ENROLLING_BY_INVITATION</code> 1 · <code>TERMINATED</code> 1</p>
 <table>
 <thead>
 <tr>
@@ -654,6 +686,50 @@
 <td><a href="https://pubmed.ncbi.nlm.nih.gov/29475774/">Article</a></td>
 <td>2026-12-24</td>
 <td><a href="../../synthese-clinique/04-traitements/">04-traitements</a>, <a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT07501520">NCT07501520</a></td>
+<td>Régime méditerranéen modifié et sclérose en plaques rémittente (Turquie)</td>
+<td><code>COMPLETED</code></td>
+<td style="text-align: right;">57 inclus</td>
+<td>2025-06-10</td>
+<td>Non</td>
+<td>—</td>
+<td>2026-12-25</td>
+<td><a href="../../revue/veille-alimentation/">veille-alimentation</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT07632040">NCT07632040</a></td>
+<td>Régime et urticaire chronique spontanée chez les enfants de 1 à 18 ans (Turquie)</td>
+<td><code>ENROLLING_BY_INVITATION</code></td>
+<td style="text-align: right;">120 prévus</td>
+<td>2027-01 (prévue)</td>
+<td>Non</td>
+<td>—</td>
+<td>2026-12-25</td>
+<td><a href="../../revue/veille-alimentation/">veille-alimentation</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT05389761">NCT05389761</a></td>
+<td>DAO et magnésium chez les femmes atteintes de fibromyalgie (Espagne)</td>
+<td><code>COMPLETED</code></td>
+<td style="text-align: right;">100 inclus</td>
+<td>2022-11-18</td>
+<td>Non</td>
+<td>—</td>
+<td>2026-12-25</td>
+<td><a href="../../revue/veille-alimentation/">veille-alimentation</a></td>
+</tr>
+<tr>
+<td><a href="https://clinicaltrials.gov/study/NCT02047136">NCT02047136</a></td>
+<td>Régime pauvre en histamine et urticaire chronique idiopathique (Chine (Hong Kong))</td>
+<td><code>TERMINATED</code></td>
+<td style="text-align: right;">8 inclus</td>
+<td>2018-07</td>
+<td>Non</td>
+<td>—</td>
+<td>2026-12-25</td>
+<td><a href="../../revue/veille-alimentation/">veille-alimentation</a></td>
 </tr>
 </tbody>
 </table>

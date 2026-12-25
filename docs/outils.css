@@ -194,3 +194,35 @@
 .reading-grid a:hover strong{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
 .reading-grid .icon{position:absolute;right:4px;top:calc(50% - 10px)}
 @media(max-width:700px){.reading-grid{grid-template-columns:1fr}}
+
+/* Navigation commune aux mesures alimentaires et aux régimes. */
+#food-tabs{display:flex;gap:24px;border-bottom:1px solid var(--line);margin:-7px 0 22px}
+#food-tabs a,#diets a,.diet-docs a,.diet-examples a{text-decoration:none}
+#food-tabs a{padding:9px 0;color:var(--text);font-size:15px;font-weight:580}
+#food-tabs [aria-current],#food-tabs a:hover{color:var(--green);box-shadow:0 2px var(--green)}
+#diets a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:17px;border-bottom:1px solid var(--line);color:var(--ink);font-weight:560}
+#diets a:first-child{border-top:1px solid var(--line)}
+#diets [aria-current=true],#diets a:hover{background:#e5eee4;box-shadow:inset 4px 0 var(--green);color:var(--green)}
+#diets .icon,.diet-docs .icon,.diet-examples .icon{width:18px;height:18px}
+.diet-docs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}
+.diet-docs a{background:var(--sage);border:1px solid #d5e1d3;border-radius:10px;padding:14px}
+.diet-docs a:hover{border-color:var(--green)}
+.diet-docs span,.diet-examples span,.diet-examples small{display:block;color:#475d54;font-size:13px;margin-top:3px}
+#diet-detail h3{margin:27px 0 12px}
+.diet-examples a{display:block;border-top:1px solid var(--line);padding:14px 0}
+.diet-examples p,#candidates p{font-size:15px;color:var(--text);margin-top:5px}
+.diet-link{display:flex}
+.diet-docs a:hover strong,.diet-examples a:hover strong{text-decoration:underline}
+#candidates .screened{display:block;border-top:1px solid var(--line);margin-top:11px;padding-top:10px;color:var(--green);font-weight:650;font-size:14px}
+@media(max-width:760px){
+  #diets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
+  #diets a{font-size:14px;line-height:1.35;padding:12px}
+  #diets a:first-child{border-top:none}
+  #diets .icon{display:none}
+  #food-tabs{gap:15px;margin-bottom:16px}
+  #food-tabs a{font-size:14px;line-height:1.4}
+}
+@media(max-width:570px){
+  .diet-docs{grid-template-columns:1fr}
+  .diet-docs a{padding:11px 14px}
+}

@@ -38,6 +38,14 @@ class ParcoursTests(unittest.TestCase):
                          provenance="Étude", source="https://example.org/article#table")
         self.csv = self.data / "aliments.csv"
         self.write_foods(self.food)
+        (self.root / "revue").mkdir()
+        self.journal = self.root / "revue/tri-veille.tsv"
+        self.journal.write_text("id\tdate\tdecision\tlecture\tmotif\n", encoding="utf-8")
+        self.diet = dict(id="sighi", nom="SIGHI", nature="Guide", principe="Tolérance",
+                         repere="Liste", limite="Portée", fiches=["fiche.md"],
+                         exemples=[dict(aliment="a", page=2, lecture="Commentaire")])
+        self.regimes = self.data / "regimes.json"
+        self.regimes.write_text(json.dumps([self.diet]), encoding="utf-8")
 
     def write_foods(self, *items):
         with self.csv.open("w", newline="", encoding="utf-8") as stream:
@@ -111,6 +119,31 @@ class ParcoursTests(unittest.TestCase):
         self.paths["hypotheses"].pop()
         with self.assertRaisesRegex(ValueError, "comparateur"):
             self.build()
+
+    def test_diet_cross_references(self):
+        self.assertEqual(self.build()["regimes"], [self.diet])
+        for extra in [dict(exemples=[dict(aliment="b", page=1, lecture="Inconnu")]),
+                      dict(fiches=["absente.md"]),
+                      dict(documents=[dict(nom="Source", version="1", url="javascript:invalid")])]:
+            self.regimes.write_text(json.dumps([{**self.diet, **extra}]), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                self.build()
+
+    def test_screening_is_independent_of_collection(self):
+        header = self.journal.read_text()
+        line = "PMID:1\t2026-12-25\tcontexte\ttitre\tPopulation différente\n"
+        self.journal.write_text(header + line)
+        self.watch.update(distincts=2, candidats=[dict(id=f"PMID:{i}", titre="Article",
+                          url=f"https://pubmed.ncbi.nlm.nih.gov/{i}/", annee="2026",
+                          origines=["PubMed"]) for i in [1, 2]])
+        self.watch["totaux"]["pubmed"] = 2
+        a, b = self.build()["veille"]["candidats"]
+        self.assertEqual(a["tri"]["decision"], "contexte")
+        self.assertIsNone(b["tri"])
+        for bad in [line + line, line.replace("contexte", "registre"), line.replace("contexte", "oui")]:
+            self.journal.write_text(header + bad)
+            with self.assertRaises(ValueError):
+                self.build()
 
     def test_invalid_snapshot(self):
         self.watch["connus"] = 1

@@ -1,0 +1,89 @@
+[
+  {
+    "id": "sighi",
+    "nom": "Régime SIGHI",
+    "nature": "Guide associatif suisse",
+    "principe": "La SIGHI classe les ingrédients selon la tolérance rapportée. Sa liste détaillée tient aussi compte de la fraîcheur, des autres amines et de mécanismes supposés.",
+    "repere": "De 0 à 3, la compatibilité estimée diminue. Le signe « ? » marque une incertitude et le tiret l’absence de réponse générale. Une note de 2 ne correspond pas à 2 mg d’histamine.",
+    "limite": "La capacité des notes à prédire une réaction individuelle reste inconnue. Une note de 0 ne garantit pas l’absence d’allergie.",
+    "fiches": [
+      "revue/regime-sighi.md",
+      "revue/veille-alimentation.md"
+    ],
+    "documents": [
+      {
+        "nom": "Liste détaillée",
+        "version": "29 août 2024",
+        "url": "https://www.mastzellaktivierung.info/downloads/foodlist/SIGHI-FoodList_FR_Histamin_alphabetisch_inKategorien.pdf"
+      },
+      {
+        "nom": "Feuille simplifiée",
+        "version": "17 novembre 2021",
+        "url": "https://www.histaminintoleranz.ch/downloads/Feuille_di%C3%A9t%C3%A9tique_histamine_SIGHI_(FR).pdf"
+      }
+    ],
+    "exemples": [
+      {
+        "aliment": "banane",
+        "page": 12,
+        "lecture": "La SIGHI évoque d’autres amines. Le dosage d’histamine seul ne permet pas de vérifier leur rôle."
+      },
+      {
+        "aliment": "tomate",
+        "page": 11,
+        "lecture": "La SIGHI évoque aussi une libération de médiateurs. Une analyse de l’aliment ne mesure pas cette réaction."
+      },
+      {
+        "aliment": "fromage",
+        "page": 5,
+        "lecture": "La catégorie mesurée regroupe plusieurs types de fromages. Une appréciation générale ne décrit pas la teneur d’un lot."
+      },
+      {
+        "aliment": "avocat",
+        "page": 12,
+        "lecture": "La SIGHI évoque une teneur élevée. Les cinq échantillons espagnols ne confirment pas cette généralisation."
+      },
+      {
+        "aliment": "oeuf",
+        "page": 4,
+        "lecture": "La SIGHI distingue le blanc du jaune. Les mesures espagnoles ne séparent pas les deux."
+      }
+    ]
+  },
+  {
+    "id": "histamine",
+    "nom": "Régime pauvre en histamine",
+    "nature": "Comparaison alimentaire en Suède",
+    "principe": "L’étude de Rentzos a comparé deux périodes de trois semaines, dans un ordre tiré au sort. Le menu mixte comportait chaque jour des aliments réputés riches en histamine.",
+    "repere": "Les 18 patients ayant terminé l’essai rapportaient moins de douleurs digestives et de symptômes cutanés pendant la période pauvre en histamine.",
+    "limite": "Les participants connaissaient le menu. Plusieurs ingrédients changeaient simultanément. Ce résultat ne valide pas une liste de compatibilité précise.",
+    "fiches": [
+      "revue/alimentation-v2.md",
+      "synthese-clinique/05-alimentation.md"
+    ]
+  },
+  {
+    "id": "fodmap",
+    "nom": "Régime pauvre en FODMAP",
+    "nature": "Syndrome de l’intestin irritable",
+    "principe": "Ce régime cible des glucides fermentescibles, dont les fructanes et le mannitol. Certains changements de menu peuvent aussi modifier les apports en histamine.",
+    "repere": "Dans l’essai de McIntosh, l’histamine urinaire a diminué dans le groupe pauvre en FODMAP. Ce marqueur ne permet pas d’identifier la source de l’histamine.",
+    "limite": "Les participants avaient un intestin irritable. Les résultats ne justifient pas de cumuler les restrictions. Les apports et la qualité de vie comptent aussi.",
+    "fiches": [
+      "revue/alimentation-v2.md",
+      "dossier-de-recherche/07-bacteries.md"
+    ]
+  },
+  {
+    "id": "pseudoallergenes",
+    "nom": "Éviction des pseudo-allergènes",
+    "nature": "Urticaire chronique spontanée",
+    "principe": "Certaines études associent une restriction des aliments riches en histamine à celle de composants alimentaires dits pseudo-allergènes. Les listes varient selon les protocoles.",
+    "repere": "Dans un essai ouvert chez 140 enfants, l’écart d’activité de l’urticaire à six semaines entre traitement habituel seul ou accompagné de cette double éviction était statistiquement incertain.",
+    "limite": "Cette comparaison ne permet pas d’isoler l’effet de l’histamine ni d’en déduire une conduite individuelle chez l’enfant.",
+    "fiches": [
+      "revue/alimentation-v2.md",
+      "revue/veille-alimentation.md"
+    ]
+  }
+]
