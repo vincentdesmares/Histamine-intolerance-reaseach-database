@@ -1,0 +1,54 @@
+id	date	decision	lecture	motif
+PMID:43192559	2026-12-25	analyse	résumé	La recommandation DGNM précise la place des évictions pour les troubles de l’interaction intestin-cerveau.
+PMID:41939641	2026-12-25	contexte	titre et notice	Cas pédiatrique d’allergie à l’alpha-gal. Ne permet pas d’évaluer la fréquence des réactions.
+PMID:43093454	2026-12-25	contexte	titre et notice	Revue des méthodes de dosage de la DAO, sans évaluation clinique des listes d’aliments.
+PMID:41943512	2026-12-25	hors_champ	titre et notice	Réaction transfusionnelle. La voie d’exposition diffère de celle d’un repas.
+PMID:43099717	2026-12-25	contexte	titre et notice	Série de réactions aux œufs de poisson dans l’allergie à l’alpha-gal. Mécanisme incertain.
+PMID:43082019	2026-12-25	analyse	texte intégral	DREAMS observe les repas et les symptômes dans les maladies mastocytaires clonales pendant 14 jours.
+PMID:42650803	2026-12-25	contexte	titre et notice	Revue de la DAO dans différentes maladies digestives. Les populations ne sont pas interchangeables.
+PMID:42491458	2026-12-25	analyse	texte intégral	Cas d’intestin irritable avec changements alimentaires et supplémentation successifs. Les effets ne peuvent être isolés.
+NCT07501520	2026-12-25	registre	registre	Sclérose en plaques et régimes méditerranéens. Vérifier la chronologie de l’enregistrement.
+PMID:41475505	2026-12-25	hors_champ	titre et notice	Modèle cellulaire pour l’analyse de produits fermentés, sans mesure de symptômes chez des personnes.
+PMID:41241218	2026-12-25	contexte	titre et notice	Les tests respiratoires au fructose portent sur plusieurs troubles associés, sans comparaison des régimes.
+PMID:42880128	2026-12-25	contexte	titre et notice	Troubles digestifs et thyroïdite de Hashimoto. Le recrutement sélectionné limite l’extrapolation.
+PPR1263704	2026-12-25	contexte	titre et DOI	Cas pédiatrique d’alpha-gal. Prépublication à distinguer d’un article relu par les pairs.
+PMID:41704248	2026-12-25	hors_champ	titre et notice	Étude animale chez le yak sur les effets de la restriction de nourriture.
+PMID:42222207	2026-12-25	incertain	titre	Pas de résumé disponible dans la notice PubMed consultée. Le titre seul ne suffit pas pour apprécier les données.
+PMID:42370768	2026-12-25	contexte	titre et notice	Revue de l’anaphylaxie idiopathique et de l’histamine. Une allergie nécessite une évaluation spécifique.
+PMID:41914534	2026-12-25	contexte	titre et notice	Marquage tissulaire de la DAO dans l’allergie digestive. Ce résultat ne valide pas un test sanguin d’intolérance.
+PPR1152596	2026-12-25	contexte	titre et DOI	Prépublication familiale sur la tryptasémie alpha. La tolérance à un aliment n’est pas le critère annoncé.
+PMID:41656705	2026-12-25	contexte	titre et notice	Revue de la prise en charge de l’intestin irritable avec diarrhée. Comparaison alimentaire indirecte.
+PMID:42311333	2026-12-25	contexte	titre et notice	Audit du dépistage de l’alpha-gal en consultation digestive australienne. Sélection des patients testés.
+PMID:42801160	2026-12-25	contexte	titre et notice	Revue narrative sur alimentation et endométriose, indications différentes.
+PMID:43174861	2026-12-25	contexte	titre et notice	Revue sur la nutrition dans les syndromes d’Ehlers-Danlos. Pas de validation spécifique de la liste.
+PMID:42439652	2026-12-25	hors_champ	titre et notice	Réponse de cellules intestinales en laboratoire, sans résultat clinique après un repas.
+PMID:42696872	2026-12-25	hors_champ	titre et notice	Syndrome post-orgasmique. Déclencheur différent de celui étudié ici.
+PPR1345523	2026-12-25	cite	titre et DOI	DOI déjà cité dans l’audit des sources mondiales. Prépublication sur les variants de la DAO.
+NCT07632040	2026-12-25	registre	registre	Essai pédiatrique d’Istanbul sur l’urticaire distinct de NCT07765979. Incohérences à vérifier.
+PMID:41950737	2026-12-25	hors_champ	titre et notice	Prurit après brûlure et réponse au traitement. Pas de comparaison alimentaire.
+PMID:42459899	2026-12-25	contexte	titre et notice	Cas d’anaphylaxie récurrente. Le mécanisme ne peut être extrapolé à toute réaction après un repas.
+PMID:41392404	2026-12-25	hors_champ	titre et notice	Dispositif de détection en laboratoire. Aucun résultat de tolérance alimentaire individuelle.
+PMID:42807181	2026-12-25	analyse	texte intégral	Revue sur les régimes dans l’urticaire. Les mêmes études figurent dans plusieurs synthèses.
+PMID:41553273	2026-12-25	contexte	titre et notice	Synthèse des manifestations de l’allergie à l’alpha-gal, sans évaluation d’un régime pauvre en histamine.
+PMID:40336389	2026-12-25	contexte	titre et notice	Revue générale des intolérances alimentaires et des évictions inutiles.
+PMID:40627139	2026-12-25	analyse	texte intégral	Revue sur l’éviction combinée dans l’urticaire. L’effet propre de l’histamine reste incertain.
+PPR1063367	2026-12-25	cite	titre et DOI	DOI déjà cité dans l’audit des sources mondiales. Prépublication sur une enzyme pour l’alimentation.
+PMID:40507120	2026-12-25	hors_champ	titre et notice	Modèle murin d’exposition alimentaire. Ne mesure pas la tolérance humaine.
+PMID:39927113	2026-12-25	contexte	titre et notice	Revue narrative des signes digestifs de l’allergie à l’alpha-gal.
+PMID:39615839	2026-12-25	contexte	titre et notice	Revue clinique générale sur l’allergie à l’alpha-gal.
+PMID:39601456	2026-12-25	contexte	titre et notice	Cas d’une adolescente avec mucoviscidose et allergie à l’alpha-gal. Situation particulière.
+PMID:39857121	2026-12-25	contexte	titre et notice	Un cas associant allergies multiples et suspicion d’intolérance. Attribution incertaine.
+PMID:40449879	2026-12-25	hors_champ	titre et notice	Mécanismes inflammatoires associés à la DAO, sans comparaison clinique de régimes.
+PPR1044739	2026-12-25	contexte	titre et DOI	Prépublication sur les maladies inflammatoires intestinales. Titre identique au PMID 40806058, versions à rapprocher.
+PMID:40806058	2026-12-25	contexte	titre et notice	Revue sur les maladies inflammatoires intestinales. Ne pas compter deux fois avec PPR1044739 sur le seul titre.
+PMID:40342122	2026-12-25	contexte	titre et notice	Revue générale des réactions à l’histamine, sans évaluation de la valeur prédictive de la grille.
+PMID:41037842	2026-12-25	hors_champ	titre et notice	Production d’une enzyme végétale, sans comparaison chez des patients.
+PMID:40431369	2026-12-25	analyse	texte intégral	Synthèse sur la dermatite atopique. Distinguer réponse au régime et réaction en aveugle.
+PMID:40339651	2026-12-25	hors_champ	titre et notice	Travail sur une enzyme en laboratoire, sans mesure de symptômes humains.
+PMID:40294029	2026-12-25	hors_champ	titre et notice	Physiologie du moustique, hors population.
+PMID:40028674	2026-12-25	hors_champ	titre et notice	Mastocytes et endométriose, sans intervention alimentaire pertinente.
+PMID:40948629	2026-12-25	hors_champ	titre et notice	Nutrition animale chez le porcelet.
+PMID:40343124	2026-12-25	hors_champ	titre et notice	Évolution de familles d’enzymes, sans évaluation clinique d’un régime.
+PMID:41343140	2026-12-25	hors_champ	titre et notice	Travail technologique sur la production d’une enzyme sans résultat chez des patients.
+NCT05389761	2026-12-25	registre	registre	Fibromyalgie et DAO avec magnésium. Les articles génétiques ne permettent pas de conclure à l’efficacité.
+NCT02047136	2026-12-25	registre	registre	Urticaire à Hong Kong. Essai arrêté après huit inclusions, références antérieures à l’essai.

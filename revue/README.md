@@ -4,7 +4,9 @@ Chaque contrôle porte sur une version précise du texte et sur les sources cons
 
 ## Questions cliniques du 25 décembre 2026
 
-Quatre lectures ciblées examinent sept pistes complémentaires. Chaque fiche précise les populations, les résultats utilisables, les limites et la portée de lecture.
+La [fiche sur le régime SIGHI](regime-sighi.md) compare les documents officiels aux analyses alimentaires. Le [bilan de veille](veille-alimentation.md) examine six publications et quatre essais. Le [journal de tri](tri-veille.tsv) indique la portée de lecture et le motif retenu pour chacune des 53 notices initiales.
+
+Quatre autres lectures ciblées examinent sept pistes complémentaires. Chaque fiche précise les populations, les résultats utilisables, les limites et la portée de lecture.
 
 - [Histamine, FODMAP et conséquences des évictions](alimentation-v2.md)
 - [Migraine, CGRP, cycle et grossesse](migraine-hormones.md)

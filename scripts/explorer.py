@@ -20,6 +20,8 @@ GROUPS = {
 # Quelques introductions dépendent des chapitres précédents ou commencent par
 # un tableau. Donner à ces fiches un résumé compréhensible hors contexte.
 SUMMARIES = {
+    "regime-sighi.md": "Comment lire les notes de compatibilité de la SIGHI et les comparer aux teneurs mesurées ? Accès aux deux documents en français.",
+    "veille-alimentation.md": "Le premier tri de la veille identifie six publications à approfondir et quatre essais à suivre. Que peut-on en conclure sur les régimes ?",
     "migraine-hormones.md": "Le repas précède-t-il les premiers signes de la migraine ? Que nous apprennent le cycle et la grossesse sur les marqueurs sanguins ?",
     "allergie-attentes.md": "Une allergie peut se manifester par des troubles digestifs seuls. Une réaction au placebo mérite aussi une interprétation prudente.",
     "alimentation-v2.md": "Comment distinguer les effets des FODMAP et de l’histamine ? Quels risques et contraintes accompagnent les restrictions ?",

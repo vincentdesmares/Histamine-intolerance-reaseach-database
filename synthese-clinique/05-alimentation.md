@@ -51,6 +51,10 @@ Une [intoxication à l’histamine](https://pmc.ncbi.nlm.nih.gov/articles/PMC851
 
 **En France, en cas de gêne respiratoire, de gonflement du visage ou de la gorge, ou de malaise, [appelez immédiatement le 15 ou le 112](https://www.ameli.fr/assure/sante/themes/urticaire/que-faire-cas-faut-consulter).** En cas de suspicion d’intoxication à l’histamine sans ces signes, [consultez immédiatement un médecin](https://agriculture.gouv.fr/lhistamine).
 
+## Comment lire les listes alimentaires ?
+
+La [fiche du régime SIGHI](../revue/regime-sighi.md) explique ce que représentent les notes de compatibilité. Le [bilan des études alimentaires](../revue/veille-alimentation.md) distingue dépistage, amélioration sous régime et réactions en aveugle.
+
 ---
 
 Précédent : [Traitements : ce que montrent les études](04-traitements.md)\

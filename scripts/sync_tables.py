@@ -128,8 +128,9 @@ def build_dashboard(root: Path) -> str:
         "Ces ensembles se recoupent. Pour les actualiser, modifier les CSV puis lancer `make sync`.",
         "",
         "On peut aussi télécharger les [teneurs en histamine](../data/aliments.csv) et lire les "
-        "[limites des données alimentaires](../revue/alimentation-v2.md). Les [références de veille](../data/veille.json) "
-        "restent à évaluer avant de rejoindre les études clés.",
+        "[limites des données alimentaires](../revue/alimentation-v2.md). Le [régime SIGHI](../revue/regime-sighi.md) "
+        "illustre la différence entre compatibilité et teneur mesurée. Le [journal de tri](../revue/tri-veille.tsv) "
+        "documente les décisions sur les [références de veille](../data/veille.json).",
         "",
         "## 1. Études clés",
         "",

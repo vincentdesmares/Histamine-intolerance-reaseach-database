@@ -60,6 +60,8 @@ La [version 3 de la recommandation AWMF 061-030](https://www.awmf.org/aktuelles/
 
 Pour refaire la vérification, consulter le [tableau des études suivies](../annexes/tableaux-donnees.md) et les [limites de la littérature](../dossier-de-recherche/18-solidite-de-la-litterature.md).
 
+**Complément du 25 décembre 2026.** [Quatre essais supplémentaires](../revue/veille-alimentation.md) ont rejoint le suivi, dont un deuxième essai pédiatrique à Istanbul.
+
 ---
 
 Précédent : [Ce que publient les différents pays](06-travaux-par-pays.md)\

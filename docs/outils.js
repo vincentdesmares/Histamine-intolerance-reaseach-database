@@ -115,6 +115,8 @@ function createTools(data, articles, normalize) {
       <p><strong>Préparation.</strong> ${esc(food.preparation)}</p>
       <p><strong>Limites.</strong> ${esc(food.limites)}</p>
       <a class="next" href="${esc(food.source)}" rel="noopener noreferrer" target="_blank">${esc(food.provenance)} ${icon("link")}</a>
+      ${byId(data.regimes,"sighi").exemples?.some(e => e.aliment === food.id) ?
+        `<a class="next diet-link" href="#regimes/sighi">Lire cet exemple dans la fiche SIGHI ${icon("arrow")}</a>` : ""}
       ${references(["revue/alimentation-v2.md","synthese-clinique/05-alimentation.md"])}`;
     if (measured) {
       const field = $("#portion");
@@ -172,6 +174,38 @@ function createTools(data, articles, normalize) {
       } else $("#food-detail").replaceChildren();
     }
     render(id, false);
+  }
+
+  function diets(id) {
+    const diet = byId(data.regimes, id) || data.regimes[0];
+    if (!$("#diet-detail")) {
+      panel.innerHTML = `<div class="duo foods-view">
+        <div id="diets">${data.regimes.map(item => `
+          <a href="#regimes/${item.id}"><span>${esc(item.nom)}</span>${icon("arrow")}</a>`).join("")}
+        </div><div class="sheet" id="diet-detail" aria-live="polite"></div></div>`;
+    }
+    $$("#diets a").forEach(a => a.setAttribute("aria-current", a.hash === "#regimes/" + diet.id));
+    const documents = (diet.documents || []).map(doc => `
+      <a target="_blank" rel="noopener noreferrer" href="${esc(doc.url)}">
+        <strong>${esc(doc.nom)} ${icon("link")}</strong>
+        <span>PDF en français · ${esc(doc.version)}</span>
+        <span>${esc(new URL(doc.url).hostname)}</span></a>`).join("");
+    const examples = (diet.exemples || []).map(item => {
+      const food = byId(data.aliments,item.aliment);
+      const result = food.statut === "mesure" ? "Moyenne de " + number(food.moyenne) + " " + food.unite
+        : foodStatus[food.statut];
+      return `<a href="#aliments/${food.id}">
+        <strong>${esc(food.aliment)} ${icon("arrow")}</strong>
+        <span>${result} · ${food.n} échantillons</span>
+        <p>${esc(item.lecture)} <small>Liste détaillée, p. ${item.page}.</small></p></a>`;
+    }).join("");
+    $("#diet-detail").innerHTML = `<p class="tag">${esc(diet.nature)}</p>
+      <h2>${esc(diet.nom)}</h2><p>${esc(diet.principe)}</p>
+      ${documents ? `<div class="diet-docs">${documents}</div>` : ""}
+      <p>${esc(diet.repere)}</p>
+      <p class="caution">${esc(diet.limite)}</p>
+      ${examples ? `<h3>Comparer avec les teneurs mesurées</h3><div class="diet-examples">${examples}</div>` : ""}
+      ${references(diet.fiches)}`;
   }
 
   function compare(id) {
@@ -264,12 +298,23 @@ function createTools(data, articles, normalize) {
 
   function watch() {
     const w = data.veille;
+    const labels = {
+      analyse:"Retenue pour le bilan", registre:"Essai ajouté au suivi", contexte:"Contexte",
+      cite:"Déjà cité par DOI", hors_champ:"Hors périmètre", incertain:"À vérifier", attente:"À trier"
+    };
+    const decision = row => row.tri?.decision || "attente";
+    const choices = Object.entries(labels).flatMap(([key,label]) => {
+      const n = w.candidats.filter(r => decision(r) === key).length;
+      return n ? [[key, label + " (" + n + ")"]] : [];
+    });
+    const screened = w.candidats.filter(r => r.tri).length;
     const date = new Date(w.date).toLocaleDateString("fr-FR",{dateStyle:"long",timeZone:"UTC"});
     const origins = {pubmed:"PubMed", europe_pmc:"Europe PMC", clinicaltrials:"ClinicalTrials.gov"};
     panel.innerHTML = `<div class="watch-summary">
         <div><p class="tag">Relevé du ${esc(date)}</p>
-          <h2>${w.candidats.length} références à examiner</h2>
-          <p>Sur ${w.distincts} résultats distincts, ${w.connus} étaient déjà répertoriés. Une notice peut apparaître dans plusieurs bases.</p></div>
+          <h2>${screened} sur ${w.candidats.length} références triées</h2>
+          <p>Sur ${w.distincts} résultats distincts, ${w.connus} ont été reconnus automatiquement lors de ce relevé. Les autres figurent ci-dessous avec leur statut de lecture.</p>
+          <a class="next" href="${esc(articles.get("revue/veille-alimentation.md").url)}">Lire le bilan sur les régimes ${icon("arrow")}</a></div>
         <div class="counts">${Object.entries(origins).map(([key,title]) =>
           `<span><strong>${w.totaux[key]}</strong>${title}</span>`).join("")}</div></div>
       <details class="queries"><summary>Comment fonctionne la veille mensuelle ?</summary>
@@ -281,30 +326,36 @@ function createTools(data, articles, normalize) {
         <a href="${esc(workspace.dataset.workflow)}">Consulter les exécutions</a></p>
         ${Object.entries(origins).map(([key,title]) => `<h3>${title}</h3><code>${esc(w.requetes[key])}</code>`).join("")}
       </details><div class="tool-filters">${search("watch-search","Titre, DOI ou identifiant…")}
-      ${filter("watch-origin","Toutes les bases",Object.values(origins).map(v => [v,v]))}</div>
-      <div class="tally"><span id="watch-count" role="status"></span>${download("data/veille.json","Relevé JSON")}</div>
+      ${filter("watch-origin","Toutes les bases",Object.values(origins).map(v => [v,v]))}
+      ${filter("watch-decision","Toutes les décisions",choices)}</div>
+      <div class="tally"><span id="watch-count" role="status"></span>
+        <div class="links">${download("revue/tri-veille.tsv","Journal TSV")} ${download("data/veille.json","Relevé JSON")}</div></div>
       <div id="candidates"></div>`;
     function render() {
       const origin = $("#watch-origin").value;
       const candidates = w.candidats.filter(r => (!origin || r.origines.includes(origin))
-        && matches("#watch-search",r.titre,r.annee,r.id,r.doi,r.pmcid));
+        && (!$("#watch-decision").value || decision(r) === $("#watch-decision").value)
+        && matches("#watch-search",r.titre,r.annee,r.id,r.doi,r.pmcid,r.tri?.motif));
       $("#watch-count").textContent = count(candidates.length, "référence");
       $("#candidates").innerHTML = candidates.map(r => `<a href="${esc(r.url)}" rel="noopener noreferrer" target="_blank">
         <span class="tag">${esc(r.origines.join(" · "))}${r.annee ? " · " + esc(r.annee) : ""}</span>
         <strong>${esc(r.titre)} ${icon("link")}</strong>
-        <span class="muted">${esc(r.id)}${r.doi ? " · " + esc(r.doi) : ""}</span></a>`).join("");
+        <span class="muted">${esc(r.id)}${r.doi ? " · " + esc(r.doi) : ""}</span>
+        <span class="screened">${labels[decision(r)]}${r.tri ? " · " + esc(r.tri.lecture) : ""}</span>
+        ${r.tri ? `<p>${esc(r.tri.motif)}</p>` : ""}</a>`).join("");
     }
-    $("#watch-search").oninput = $("#watch-origin").onchange = render;
+    $("#watch-search").oninput = $("#watch-origin").onchange = $("#watch-decision").onchange = render;
     render();
   }
 
   const views = {
     carte:["Carte des mécanismes","Sélectionnez un élément pour suivre ses liens avec l’histamine. Les flèches décrivent des rôles biologiques ou des hypothèses. Elles ne prédisent pas vos symptômes.", map],
     aliments:["Histamine dans les aliments",`Explorez ${data.aliments.length} catégories de produits analysés en Espagne. Les concentrations varient d’un échantillon à l’autre. Aucune valeur ne détermine ce que vous pouvez manger.`, foods],
+    regimes:["Régimes alimentaires","Les listes de compatibilité et les analyses alimentaires répondent à des questions différentes. Ces repères ne prescrivent aucun régime.", diets],
     hypotheses:["Comparer deux hypothèses","Choisissez deux pistes pour confronter les résultats et leurs limites. Plusieurs mécanismes peuvent coexister. La comparaison ne donne pas de probabilité individuelle.", compare],
     symptomes:["Explorer les symptômes","Choisissez une situation pour préparer une consultation. Cet outil ne pose aucun diagnostic et n’enregistre pas votre sélection.", symptoms],
     chronologie:["Chronologie des études","Parcourez une sélection de travaux par année de publication. Ouvrez une étude pour voir les limites, la population et les sources.", timeline],
-    veille:["Veille bibliographique","Ces résultats de recherche sont en attente d’évaluation. Ils ne modifient pas les conclusions de l’Atlas.", watch]
+    veille:["Veille bibliographique","Le tri indique pourquoi une référence a été retenue ou écartée. Une sélection par titre ne suffit pas à valider un résultat clinique.", watch]
   };
   function open(page, id) {
     const active = Object.hasOwn(views, page);
@@ -319,8 +370,14 @@ function createTools(data, articles, normalize) {
     $("#home").hidden = $("#browse").hidden = true;
     $$(".bar [data-nav]").forEach(a => a.removeAttribute("aria-current"));
     $('[data-nav="outils"]').setAttribute("aria-current","page");
+    const section = page === "regimes" ? "aliments" : page;
+    $("#food-tabs").hidden = section !== "aliments";
+    $$("#food-tabs a").forEach(a => {
+      if (a.hash.split("/")[0] === "#" + page) a.setAttribute("aria-current","page");
+      else a.removeAttribute("aria-current");
+    });
     $$("#workspace nav a").forEach(a => {
-      if (a.hash === "#" + page) a.setAttribute("aria-current","page");
+      if (a.hash === "#" + section) a.setAttribute("aria-current","page");
       else a.removeAttribute("aria-current");
     });
     const [title, intro, render] = views[page];

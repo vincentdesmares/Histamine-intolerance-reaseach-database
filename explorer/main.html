@@ -72,6 +72,9 @@
         <details open><summary>Sur cette page</summary>
 {% for item in toc %}<a href="{{ item.url }}">{{ item.title|striptags|e }}</a>{% endfor %}
         </details>
+{% endif %}{% if article.id in ["revue/regime-sighi.md", "revue/alimentation-v2.md", "revue/veille-alimentation.md", "synthese-clinique/05-alimentation.md"] %}
+        <a class="related" href="{{ home }}#regimes/sighi">Régimes et liste SIGHI {{ icon('arrow') }}</a>
+        <a class="related" href="{{ home }}#aliments">Teneurs mesurées {{ icon('arrow') }}</a>
 {% endif %}
         <a class="back" href="{{ home }}#fiches">← Toutes les fiches</a>
       </aside>

@@ -36,6 +36,8 @@ class VeilleTests(unittest.TestCase):
         (root / "revue/requetes-veille.json").write_text(json.dumps(queries), encoding="utf-8")
         (root / "data/pubmed.csv").write_text("pmid,pmcid,doi\n1,PMC11,10.1234/AB\n", encoding="utf-8")
         (root / "data/essais-cliniques.csv").write_text("nct_ou_registre\nNCT00000001\n", encoding="utf-8")
+        (root / "data/sources_extraites.csv").write_text(
+            "identifiant\nDOI:10.1234/PrePrint.1\nPMID:1\n", encoding="utf-8")
         self.saved = root / "data/veille.json"
         previous = dict(date="2025-01-01", requetes=queries,
                         totaux=dict(pubmed=0, europe_pmc=1, clinicaltrials=0),
@@ -104,6 +106,13 @@ class VeilleTests(unittest.TestCase):
         self.assertEqual(result[0]["id"], "PMID:1")
         self.assertEqual(result[0]["origines"], ["PubMed", "Europe PMC"])
         self.assertTrue({"PMC11", "10.1234/ab"} <= veille.known(self.ROOT))
+
+    def test_preprint_already_cited_outside_pubmed(self):
+        cited = veille.notice("europe_pmc", "PPR10", "Essai", doi="10.1234/preprint.1")
+        different = veille.notice("europe_pmc", "PPR11", "Essai", doi="10.1234/preprint.2")
+        keys = veille.known(self.ROOT)
+        self.assertTrue(veille.aliases(cited) & keys)
+        self.assertFalse(veille.aliases(different) & keys)
 
     def test_failed_or_incomplete_run_does_not_create_outputs(self):
         for responses in [

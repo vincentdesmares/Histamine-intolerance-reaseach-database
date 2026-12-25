@@ -64,6 +64,8 @@
     <div class="row"><h2>Questions cliniques</h2><a href="revue/">Méthode de lecture {{ icon('arrow') }}</a></div>
     <div class="reading-grid">
 {% for slug, category, question in [
+  ('regime-sighi','Régime SIGHI','Que signifie la note de compatibilité d’un aliment ?'),
+  ('veille-alimentation','Veille scientifique','Quels régimes ont vraiment été étudiés ?'),
   ('alimentation-v2','FODMAP et évictions','Qu’est-ce qui a changé dans l’assiette ?'),
   ('migraine-hormones','Migraine, cycle et grossesse','Le repas précède-t-il les premiers signes de la crise ?'),
   ('fiabilite-dao','Diagnostic','Deux laboratoires donneraient-ils le même résultat de DAO ?'),
@@ -98,6 +100,10 @@
   </nav>
   <h1 id="tool-heading" tabindex="-1"></h1>
   <p id="tool-intro"></p>
+  <div id="food-tabs" hidden>
+    <a href="#aliments">Teneurs par aliment</a>
+    <a href="#regimes/sighi">Régimes et liste SIGHI</a>
+  </div>
   <div id="panel"></div>
 </section>
 <dialog aria-labelledby="modal-heading">
