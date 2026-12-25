@@ -28,8 +28,16 @@ Le registre repère les lignes qui contiennent un lien externe. Un chiffre sans 
 - `make pubmed` résout les identifiants PMC dans NCBI ESummary puis récupère les notices PubMed par lots avec EFetch. Le [cache](data/pubmed.csv) contient uniquement des métadonnées. L’année vient du numéro de la revue quand elle est disponible. La publication en ligne peut être antérieure. Certains documents de PMC n’ont pas de PMID.
 - `make recherche-dao` relance les [trois requêtes](revue/requetes-dao.json) et compare les identifiants de chaque base avec la [sélection](revue/selection-dao.tsv) et les [enregistrements](revue/registres-dao.tsv) d’origine « requête ». Les écarts sont signalés sans réécriture. La commande relaie les avertissements de PubMed et échoue en cas de réponse incomplète. Elle ne repère pas les corrections apportées à une notice qui conserve son identifiant.
 - `make trials` compare le [tableau des études enregistrées](data/essais-cliniques.csv) à ClinicalTrials.gov v2 sans le modifier. `make trials-update` écrit seulement si toutes les fiches NCT ont été consultées avec succès. Les dates et les effectifs sont marqués `ACTUAL` ou `ESTIMATED`. La date de fin est celle de l’étude entière. Pour ISRCTN, `NON_RENSEIGNE` indique un effectif absent et impose une cellule vide. Le champ `resultats_registre` précise si des résultats ont été déposés. La valeur « Article lié » signale un lien bibliographique sur ISRCTN. Les colonnes `publication` et `prepublication` distinguent les deux types de diffusion après vérification manuelle. Une cellule vide signifie que le lien reste à établir.
-- Le premier jour du mois, `.github/workflows/watch-trials.yml` signale les changements des NCT suivis. La vérification d’ISRCTN, la recherche de nouveaux essais, l’identification des publications et la mise à jour des textes restent manuelles. Les erreurs de consultation font échouer la veille.
+- Le premier jour du mois, `.github/workflows/watch-trials.yml` signale les changements des NCT suivis. La vérification d’ISRCTN, le tri des nouveaux essais, l’identification des publications et la mise à jour des textes restent manuelles. Les erreurs de consultation font échouer la veille.
 - `make urls` teste la disponibilité HTTP. Une réponse HTTP valide ne démontre ni l’accès au texte, ni l’accord avec l’affirmation.
+
+### Veille des publications et des essais
+
+Le workflow [Veille bibliographique](.github/workflows/veille-bibliographique.yml) s’exécute le 2 de chaque mois à 07 h 25 UTC et à la demande. Il complète le suivi des registres déjà connus. Les [requêtes](revue/requetes-veille.json) portent sur PubMed et Europe PMC depuis 2025 et sur ClinicalTrials.gov sans limite de date. Le script rapproche PMID, PMCID, DOI et numéros NCT puis compare les résultats aux CSV PubMed et essais. La différence avec le [relevé publié](data/veille.json) porte sur les identifiants. Elle peut manquer une modification de texte ou de statut, et deux publications distinctes peuvent décrire la même cohorte.
+
+- `make veille` écrit un rapport Markdown et un relevé JSON dans un répertoire temporaire dont il indique le chemin. Les sources et le site restent inchangés.
+- `python3 scripts/veille.py` contrôle le relevé publié hors ligne. Pour choisir les destinations lors d’une collecte, utiliser `--collecte` et `--rapport` avec deux chemins hors du dépôt.
+- Une réponse incomplète fait échouer la collecte. Le workflow dispose uniquement d’un accès en lecture au contenu. Il dépose les résultats dans le résumé GitHub et une archive disponible 60 jours. Le site conserve la dernière version relue jusqu’à [validation par une personne](CONTRIBUTING.md) et fusion.
 
 ## Tableaux intégrés
 
@@ -60,12 +68,27 @@ make docs-serve
 - `make docs-check` construit une seconde copie dans `_site/`, vérifie les liens, les ancres et les téléchargements, puis compare les fichiers à ceux de `docs/`. Le workflow GitHub applique ce contrôle aux demandes de fusion. GitHub Pages assure la publication après fusion.
 - `make docs-serve` lance un serveur de développement. Vérifier également l’affichage étroit, le retour arrière, les filtres et les favoris.
 
-Pour tester les parcours dans Chromium, installer en option `playwright` avec `python -m pip install playwright`. Si Chromium est absent, exécuter `python -m playwright install chromium`. Les deux commandes suivantes servent la copie locale sous le même préfixe que GitHub Pages et testent la recherche, les filtres, les favoris et le retour arrière.
+Pour tester les parcours dans Chromium, installer en option `playwright` avec `python -m pip install playwright`. Si Chromium est absent, exécuter `python -m playwright install chromium`. Les deux commandes suivantes servent la copie locale sous le même préfixe que GitHub Pages et testent la recherche, les filtres, les favoris, le retour arrière et les six outils. Le workflow de vérification du site utilise ces mêmes parcours avec Chrome.
 
 ```bash
 python3 scripts/check_explorer_ui.py
 python3 scripts/check_explorer_ui.py --mobile
 ```
+
+### Outils de la V2
+
+Les six vues sont des fragments de l’adresse de l’accueil. Les liens relatifs fonctionnent sous le préfixe du dépôt GitHub Pages.
+
+| Fragment | Contenu et contrôle |
+| --- | --- |
+| `#carte/dao` | La carte place les neuf éléments de [parcours.json](data/parcours.json) dans l’ordre de lecture. Chaque relation renvoie à deux identifiants et distingue source, dégradation ou hypothèse. |
+| `#aliments/fromage` | [Teneurs par catégorie](data/aliments.csv). La masse estimée en mg vaut la concentration multipliée par la portion en g ou mL et divisée par 1 000. Le calcul est réservé aux lignes `mesure`. Les valeurs contestées restent dans le CSV pour vérification. |
+| `#hypotheses/dao+microbiote` | Deux pistes distinctes avec résultats, limites, données manquantes et sources. |
+| `#symptomes` | Situations de lecture sans score ni collecte de données de santé. La sélection reste en mémoire pendant la consultation de cette vue. |
+| `#chronologie` | Années, populations et résultats issus des [études clés](data/etudes.csv). La famille du dispositif sert à filtrer les travaux. |
+| `#veille` | Références candidates, isolées de la recherche générale et des conclusions. Le navigateur n’interroge aucune API bibliographique. |
+
+`scripts/parcours.py` vérifie les identifiants, unités, valeurs numériques, références et liens vers les fiches. Le hook MkDocs contrôle aussi leur présence dans la navigation publique. Les ajouts aux parcours sont à justifier par des fiches sourcées.
 
 ### Contenu et confidentialité
 

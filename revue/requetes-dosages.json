@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-25",
+  "base": "Europe PMC",
+  "recherches": [
+    {
+      "requete": "TITLE_ABS:(\"diamine oxidase\" AND (reproducibility OR interassay OR intraindividual OR comparability OR repeatability OR \"analytical validation\" OR \"interlaboratory\") AND (histamine OR serum))",
+      "total": 9
+    },
+    {
+      "requete": "TITLE_ABS:(\"histamine intolerance\" AND (\"assay\" OR \"diagnostic accuracy\" OR \"validation\" OR \"measurement\" OR \"variation\"))",
+      "total": 25
+    },
+    {
+      "requete": "TITLE_ABS:(\"diamine oxidase\" AND (\"assays\" OR \"methods\" OR \"comparative\" OR \"correlation\") AND (\"histamine intolerance\" OR \"suspected histamine\" OR \"adverse reactions to histamine\"))",
+      "total": 37
+    },
+    {
+      "requete": "TITLE_ABS:(\"serum diamine oxidase\" AND (\"ELISA\" OR \"radioextraction\" OR \"assay\"))",
+      "total": 24
+    }
+  ]
+}

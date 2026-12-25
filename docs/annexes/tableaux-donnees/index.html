@@ -13,6 +13,7 @@
   <link rel="icon" type="image/svg+xml" href="../../atlas.svg">
   <link rel="preload" href="../../fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../atlas.css">
+
   <script src="../../atlas.js" defer></script>
 </head>
 <body>
@@ -37,6 +38,7 @@
     <a class="brand" href="../../"><img alt="" src="../../atlas.svg" width="39" height="39">Atlas Histamine</a>
     <nav id="nav" aria-label="Navigation principale">
       <a href="../../" data-nav="explorer">Explorer</a>
+      <a href="../../#outils" data-nav="outils">Outils</a>
       <a href="../../#etudes" data-nav="etudes">Études</a>
       <a href="../../#essais" data-nav="essais">Essais cliniques</a>
       <a href="../../#conclusions" data-nav="conclusions">Conclusions</a>
@@ -71,11 +73,12 @@
 <p>Cette sélection documentaire ne remplace pas un avis médical. Ne modifiez aucun traitement sur cette base.</p>
 </blockquote>
 <ul>
-<li><a href="../../data/etudes.csv">Études clés</a> — 27 publications avec résultats et limites.</li>
+<li><a href="../../data/etudes.csv">Études clés</a> — 43 publications avec résultats et limites.</li>
 <li><a href="../../data/essais-cliniques.csv">Registres</a> — 18 études suivies, dont 7 avec un article de résultats. Le tableau distingue aussi 1 prépublication.</li>
 <li><a href="../../data/medicaments.csv">Pharmacologie</a> — 15 observations avec leurs sources.</li>
 </ul>
 <p>Ces ensembles se recoupent. Pour les actualiser, modifier les CSV puis lancer <code>make sync</code>.</p>
+<p>On peut aussi télécharger les <a href="../../data/aliments.csv">teneurs en histamine</a> et lire les <a href="../../revue/alimentation-v2/">limites des données alimentaires</a>. Les <a href="../../data/veille.json">références de veille</a> restent à évaluer avant de rejoindre les études clés.</p>
 <h2 id="1-etudes-cles">1. Études clés<a class="headerlink" href="#1-etudes-cles" title="Permanent link">&para;</a></h2>
 <p>Les expériences animales, les études sur d’autres maladies et les essais chez les patients répondent à des questions différentes. Le plan de l’étude ne suffit pas à fixer la certitude d’une conclusion. Voir les <a href="../../revue/conclusions.tsv">motifs de la revue</a>.</p>
 <table>
@@ -105,6 +108,22 @@
 <td>Pas de différence significative sur la proportion de participants gagnant au moins un point d’ISI à J28.</td>
 <td>Analyse selon le protocole. Population indirecte.</td>
 <td><a href="../../synthese-clinique/04-traitements/">04-traitements</a>, <a href="../../synthese-clinique/07-essais-en-cours/">07-essais-en-cours</a>, <a href="../../dossier-de-recherche/18-solidite-de-la-litterature/">18-solidite-de-la-litterature</a></td>
+</tr>
+<tr>
+<td>Hoehne (2026), <a href="https://pubmed.ncbi.nlm.nih.gov/43150013/">PMID:43150013</a></td>
+<td>Femmes atteintes de migraine sans aura</td>
+<td>Essai croisé randomisé en double aveugle, 38</td>
+<td>Après CGRP intraveineux, 8 femmes sur 19 ont eu une crise autour des règles contre 5 sur 19 autour de l’ovulation (p = 0,50).</td>
+<td>La comparaison des phases sous CGRP porte sur deux petits groupes distincts. Aucune exposition à l’histamine alimentaire n’a été évaluée.</td>
+<td><a href="../../revue/migraine-hormones/">migraine-hormones</a></td>
+</tr>
+<tr>
+<td>Sozmen (2026), <a href="https://pubmed.ncbi.nlm.nih.gov/42205225/">PMID:42205225</a></td>
+<td>Échantillons de sérum à deux niveaux d’activité</td>
+<td>Validation analytique en laboratoire, Non précisé dans le résumé</td>
+<td>Au niveau qualifié de normal, le coefficient de variation était de 5,2 % au sein d’une série et de 9,4 % entre séries.</td>
+<td>La précision de cette méthode ne renseigne ni sur les écarts entre laboratoires ni sur la fiabilité d’un seuil diagnostique.</td>
+<td><a href="../../revue/fiabilite-dao/">fiabilite-dao</a></td>
 </tr>
 <tr>
 <td>Decraecker (2025), <a href="https://pubmed.ncbi.nlm.nih.gov/39988359/">PMID:39988359</a></td>
@@ -139,6 +158,38 @@
 <td><a href="../../synthese-clinique/04-traitements/">04-traitements</a>, <a href="../../dossier-de-recherche/22-audit-des-sources-mondiales/">22-audit-des-sources-mondiales</a></td>
 </tr>
 <tr>
+<td>Duvančić (2025), <a href="https://pubmed.ncbi.nlm.nih.gov/40943687/">PMID:40943687</a></td>
+<td>Adultes signalant des réactions alimentaires</td>
+<td>Étude comparative transversale, 61 dont 29 avec dosage des IgE spécifiques</td>
+<td>La DAO ne différait pas significativement selon les résultats des tests cutanés ou des dosages d’IgE spécifiques.</td>
+<td>Un test de sensibilisation positif ne suffit pas à établir une allergie clinique. Seuls 29 adultes ont eu les deux tests.</td>
+<td><a href="../../revue/fiabilite-dao/">fiabilite-dao</a></td>
+</tr>
+<tr>
+<td>de Mora (2025), <a href="https://pubmed.ncbi.nlm.nih.gov/41233718/">PMID:41233718</a></td>
+<td>Souris mâles et femelles recevant deux aliments de base avec ou sans ajout d’histamine</td>
+<td>Modèle animal, 60 souris</td>
+<td>La corrélation globale était modeste (r = 0,32). À aliment de base identique, l’ajout d’histamine n’a pas modifié significativement la concentration de CGRP.</td>
+<td>La teneur en histidine variait entre aliments de base. Aucune mesure des crises de migraine chez l’humain.</td>
+<td><a href="../../revue/migraine-hormones/">migraine-hormones</a></td>
+</tr>
+<tr>
+<td>Duelo (2025), <a href="https://pubmed.ncbi.nlm.nih.gov/40648942/">PMID:40648942</a></td>
+<td>Femmes avec symptômes attribués à l’histamine suivies avant et pendant la grossesse</td>
+<td>Cohorte observationnelle, 30 puis 26 après l’accouchement</td>
+<td>27 femmes sur 30 ont signalé une amélioration pendant la grossesse. L’activité moyenne est passée de 7,69 à 80,18 U/mL.</td>
+<td>Aucun groupe témoin. Les variations individuelles de DAO et de symptômes étaient faiblement corrélées.</td>
+<td><a href="../../revue/migraine-hormones/">migraine-hormones</a></td>
+</tr>
+<tr>
+<td>Kapat (2025), <a href="https://pubmed.ncbi.nlm.nih.gov/40880715/">PMID:40880715</a></td>
+<td>Enfants de 2 à 12 ans avec urticaire chronique spontanée</td>
+<td>Essai randomisé ouvert, 140 randomisés</td>
+<td>À six semaines, le score moyen était de 8,80 sous traitement avec éviction et de 10,19 sous traitement seul. La différence restait incertaine (p = 0,07).</td>
+<td>La restriction combinait histamine et pseudo-allergènes. Les parents connaissaient le régime et notaient les symptômes.</td>
+<td><a href="../../revue/alimentation-v2/">alimentation-v2</a></td>
+</tr>
+<tr>
 <td>Duelo (2024), <a href="https://pubmed.ncbi.nlm.nih.gov/38674832/">PMID:38674832</a></td>
 <td>Patients symptomatiques et témoins</td>
 <td>Étude pilote cas-témoins, 100 + 100</td>
@@ -161,6 +212,30 @@
 <td>Réponse composite chez 12/92 sous ébastine et 4/87 sous placebo (p = 0,047).</td>
 <td>Dénominateurs variables. Écarts entre registre et article. Autre indication.</td>
 <td><a href="../../dossier-de-recherche/22-audit-des-sources-mondiales/">22-audit-des-sources-mondiales</a></td>
+</tr>
+<tr>
+<td>McGill (2024), <a href="https://pubmed.ncbi.nlm.nih.gov/36728603/">PMID:36728603</a></td>
+<td>Enfants et adultes ayant réagi à la viande de mammifère lors d’une épreuve d’allergie à l’alpha-gal</td>
+<td>Analyse groupée de deux cohortes de provocation, 91 sur 126 évalués</td>
+<td>37 des 91 personnes ayant réagi ont eu uniquement des symptômes digestifs. Le délai médian dans ce groupe était de 1 h 30.</td>
+<td>La proportion concerne les personnes ayant réagi sous surveillance. Elle ne mesure pas la fréquence de l’allergie en consultation digestive.</td>
+<td><a href="../../revue/allergie-attentes/">allergie-attentes</a></td>
+</tr>
+<tr>
+<td>de Graaf (2024), <a href="https://pubmed.ncbi.nlm.nih.gov/38040019/">PMID:38040019</a></td>
+<td>Adultes se disant sensibles au gluten sans maladie cœliaque ni allergie au blé</td>
+<td>Essai randomisé en double aveugle, 84 randomisés, 83 analysés</td>
+<td>Parmi les participants qui ont reçu du gluten, le score était de 16,6 mm chez ceux qui s’y attendaient contre 6,9 mm chez les autres.</td>
+<td>Avec le pain sans gluten, la différence restait incertaine. L’essai ne chiffre pas l’effet des attentes pour l’histamine.</td>
+<td><a href="../../revue/allergie-attentes/">allergie-attentes</a></td>
+</tr>
+<tr>
+<td>Van den Houte (2024), <a href="https://pubmed.ncbi.nlm.nih.gov/38401741/">PMID:38401741</a></td>
+<td>Patients avec syndrome de l’intestin irritable</td>
+<td>Essai de réintroduction randomisé en aveugle, 117 recrutés</td>
+<td>Les symptômes ont récidivé avec les fructanes dans 56 % des cas, le mannitol dans 54 % et le glucose témoin dans 26 %.</td>
+<td>Seuls les patients améliorés après six semaines de régime pauvre en FODMAP ont participé à la réintroduction. L’histamine n’a pas été testée.</td>
+<td><a href="../../revue/alimentation-v2/">alimentation-v2</a></td>
 </tr>
 <tr>
 <td>van Odijk (2023), <a href="https://pubmed.ncbi.nlm.nih.gov/37447214/">PMID:37447214</a></td>
@@ -227,6 +302,22 @@
 <td><a href="../../synthese-clinique/04-traitements/">04-traitements</a></td>
 </tr>
 <tr>
+<td>García-Martín (2022), <a href="https://pubmed.ncbi.nlm.nih.gov/35113457/">PMID:35113457</a></td>
+<td>99 patients migraineux et 115 témoins</td>
+<td>Étude cas-témoins, 214 pour le dosage</td>
+<td>L’indice moyen était plus élevé chez les patients migraineux que chez les témoins (4,24 contre 3,60). L’histamine sérique était comparable.</td>
+<td>Sous-groupe sélectionné pour le dosage. Cet indice ne se compare pas directement à une activité en HDU/mL.</td>
+<td><a href="../../revue/fiabilite-dao/">fiabilite-dao</a></td>
+</tr>
+<tr>
+<td>Melchior (2022), <a href="https://pubmed.ncbi.nlm.nih.gov/34229035/">PMID:34229035</a></td>
+<td>Patients avec syndrome de l’intestin irritable</td>
+<td>Étude observationnelle transversale, 955 dont 246 avec journal alimentaire</td>
+<td>13,2 % signalaient de fortes restrictions, associées à des symptômes plus sévères et à une qualité de vie plus basse.</td>
+<td>Les symptômes peuvent eux-mêmes conduire à restreindre l’alimentation. Seul un sous-groupe a documenté ses apports.</td>
+<td><a href="../../revue/alimentation-v2/">alimentation-v2</a></td>
+</tr>
+<tr>
 <td>Sánchez-Pérez (2021), <a href="https://pubmed.ncbi.nlm.nih.gov/33919293/">PMID:33919293</a></td>
 <td>Listes d’éviction</td>
 <td>Revue critique de régimes, 10 publications</td>
@@ -249,6 +340,14 @@
 <td>Duplication chez 5 % des échantillons.</td>
 <td>Fréquence du trait, sans attribution de symptômes alimentaires.</td>
 <td><a href="../../dossier-de-recherche/11-terrains/">11-terrains</a></td>
+</tr>
+<tr>
+<td>Beltrán-Ortiz (2020), <a href="https://pubmed.ncbi.nlm.nih.gov/32922624/">PMID:32922624</a></td>
+<td>22 patients avec diagnostic clinique d’intolérance à l’histamine et 22 témoins sains</td>
+<td>Étude diagnostique cas-témoins, 44</td>
+<td>Les deux mesures avaient une sensibilité de 63 %. La spécificité était de 90 % pour la concentration et de 68 % pour l’activité.</td>
+<td>Petit effectif. La comparaison à des témoins sains ne mesure pas la capacité à distinguer plusieurs causes de symptômes.</td>
+<td><a href="../../revue/fiabilite-dao/">fiabilite-dao</a></td>
 </tr>
 <tr>
 <td>Schnedl (2019), <a href="https://pubmed.ncbi.nlm.nih.gov/31807350/">PMID:31807350</a></td>
@@ -275,6 +374,22 @@
 <td><a href="../../synthese-clinique/04-traitements/">04-traitements</a></td>
 </tr>
 <tr>
+<td>Izquierdo-Casas (2018), <a href="https://pubmed.ncbi.nlm.nih.gov/28624934/">PMID:28624934</a></td>
+<td>137 patients migraineux et 61 témoins</td>
+<td>Étude cas-témoins, 198</td>
+<td>L’activité moyenne était de 64,5 HDU/mL chez les patients migraineux contre 91,9 chez les témoins.</td>
+<td>Le seuil choisi de 80 HDU/mL classait aussi 44 % des témoins comme déficitaires.</td>
+<td><a href="../../revue/fiabilite-dao/">fiabilite-dao</a></td>
+</tr>
+<tr>
+<td>McIntosh (2017), <a href="https://pubmed.ncbi.nlm.nih.gov/26976734/">PMID:26976734</a></td>
+<td>Patients avec syndrome de l’intestin irritable</td>
+<td>Essai randomisé en simple aveugle, 40 randomisés, 37 suivis jusqu’au terme</td>
+<td>Après trois semaines de régime pauvre en FODMAP, le score de symptômes a baissé et l’histamine urinaire a été divisée par huit.</td>
+<td>La baisse d’histamine est une comparaison avant et après le régime. Elle n’établit pas la cause du soulagement.</td>
+<td><a href="../../revue/alimentation-v2/">alimentation-v2</a></td>
+</tr>
+<tr>
 <td>Manzotti (2016), <a href="https://pubmed.ncbi.nlm.nih.gov/26574488/">PMID:26574488</a></td>
 <td>Patients symptomatiques en allergologie</td>
 <td>Série rétrospective, 14</td>
@@ -291,6 +406,14 @@
 <td><a href="../../dossier-de-recherche/09-degranulation-sans-ige/">09-degranulation-sans-ige</a></td>
 </tr>
 <tr>
+<td>Hamada (2013), <a href="https://pubmed.ncbi.nlm.nih.gov/23099198/">PMID:23099198</a></td>
+<td>Femmes en bonne santé de 20 à 29 ans</td>
+<td>Étude observationnelle à mesures répétées, 36</td>
+<td>La DAO sérique était plus élevée après l’ovulation, en phase lutéale, qu’en phase folliculaire.</td>
+<td>Écart non chiffré dans le résumé. Les réactions à un repas n’ont pas été évaluées.</td>
+<td><a href="../../revue/migraine-hormones/">migraine-hormones</a></td>
+</tr>
+<tr>
 <td>Komericki (2011), <a href="https://pubmed.ncbi.nlm.nih.gov/21165702/">PMID:21165702</a></td>
 <td>Patients réactifs en ouvert</td>
 <td>Essai croisé randomisé en double aveugle, 39</td>
@@ -305,6 +428,14 @@
 <td>Cinq réactions sous histamine et aucune sous placebo. Quatre réactions tardives.</td>
 <td>Très petit effectif. Suivi sanguin plus court que le suivi clinique.</td>
 <td><a href="../../synthese-clinique/03-diagnostic/">03-diagnostic</a>, <a href="../../dossier-de-recherche/21-experience-proposee/">21-experience-proposee</a>, <a href="../../dossier-de-recherche/22-audit-des-sources-mondiales/">22-audit-des-sources-mondiales</a></td>
+</tr>
+<tr>
+<td>Corazza (1988), <a href="https://pubmed.ncbi.nlm.nih.gov/3134178/">PMID:3134178</a></td>
+<td>46 patients cœliaques dont 25 non traités, 16 avec une autre maladie intestinale et 18 témoins sains</td>
+<td>Étude comparative après stimulation, 80</td>
+<td>Chez les patients cœliaques non traités, la moyenne après stimulation était de 1,53 U/mL contre 5,85 chez les témoins sains.</td>
+<td>Les valeurs de base distinguaient mal les groupes. L’étude porte sur les lésions de la muqueuse intestinale.</td>
+<td><a href="../../dossier-de-recherche/04-dosage-sanguin-dao/">04-dosage-sanguin-dao</a></td>
 </tr>
 </tbody>
 </table>

@@ -28,4 +28,11 @@ jobs:
       - name: Vérifier les liens et la copie publique dans docs/
         run: make docs-check
       - name: Vérifier le JavaScript
-        run: node --check explorer/atlas.js
+        run: |
+          node --check explorer/atlas.js
+          node --check explorer/outils.js
+      - name: Tester les six outils sur ordinateur et mobile
+        run: |
+          python -m pip install playwright==1.62.0
+          python scripts/check_explorer_ui.py
+          python scripts/check_explorer_ui.py --mobile

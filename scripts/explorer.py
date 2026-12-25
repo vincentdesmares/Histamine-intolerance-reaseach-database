@@ -20,6 +20,9 @@ GROUPS = {
 # Quelques introductions dépendent des chapitres précédents ou commencent par
 # un tableau. Donner à ces fiches un résumé compréhensible hors contexte.
 SUMMARIES = {
+    "migraine-hormones.md": "Le repas précède-t-il les premiers signes de la migraine ? Que nous apprennent le cycle et la grossesse sur les marqueurs sanguins ?",
+    "allergie-attentes.md": "Une allergie peut se manifester par des troubles digestifs seuls. Une réaction au placebo mérite aussi une interprétation prudente.",
+    "alimentation-v2.md": "Comment distinguer les effets des FODMAP et de l’histamine ? Quels risques et contraintes accompagnent les restrictions ?",
     "03-resultat-qui-casse-le-modele.md": "Que peut nous apprendre une expérience menée chez des souris sans DAO sur les symptômes humains ?",
     "08-production-endogene-hdc.md": "Comment le corps fabrique l’histamine et pourquoi sa production locale reste difficile à mesurer.",
     "10-hnmt.md": "La DAO et la HNMT agissent à des endroits différents. Quel rôle joue le transport de l’histamine dans les cellules ?",

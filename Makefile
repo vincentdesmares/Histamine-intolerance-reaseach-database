@@ -1,4 +1,4 @@
-.PHONY: all check test extract sync registre couverture quantifier pubmed recherche-dao trials trials-update urls docs-serve docs-build docs-check
+.PHONY: all check test extract sync registre couverture quantifier pubmed recherche-dao veille trials trials-update urls docs-serve docs-build docs-check
 
 PYTHON ?= python3
 MKDOCS ?= mkdocs
@@ -13,6 +13,8 @@ all: sync
 check:
 	$(PYTHON) scripts/check_repo.py --strict
 	$(PYTHON) scripts/recherche_dao.py
+	$(PYTHON) scripts/veille.py
+	$(PYTHON) scripts/parcours.py
 	$(PYTHON) scripts/sync_tables.py --check
 	$(PYTHON) scripts/extract_sources.py --check
 	$(REGISTRE) --check revue/registre.tsv
@@ -42,6 +44,11 @@ pubmed: extract
 
 recherche-dao:
 	$(PYTHON) scripts/recherche_dao.py --compare
+
+veille:
+	@sortie=$$(mktemp -d) && \
+	$(PYTHON) scripts/veille.py --collecte "$$sortie/veille.json" --rapport "$$sortie/veille.md" && \
+	echo "Veille à relire dans $$sortie"
 
 trials:
 	$(PYTHON) scripts/check_trials.py

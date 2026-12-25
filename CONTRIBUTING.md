@@ -22,6 +22,13 @@ Lancer `make recherche-dao` pour identifier les nouvelles notices et celles qui 
 
 Pour chaque publication retenue, renseigner l’identifiant de l’étude de [data/etudes.csv](data/etudes.csv) dans la [sélection](revue/selection-dao.tsv). Pour les registres, préciser [l’origine de la fiche](revue/registres-dao.tsv) et séparer les prépublications des articles publiés. Lors d’une vérification, relier les [repères de lecture](revue/lectures-cliniques.tsv) aux [verdicts](revue/verifications.tsv) par l’identifiant de la phrase vérifiée.
 
+## Examiner les résultats de la veille
+
+1. Lire le bilan du workflow [Veille bibliographique](.github/workflows/veille-bibliographique.yml) et télécharger l’archive `veille-a-relire` ou lancer `make veille` pour une collecte locale. Seules les références absentes du relevé précédent et des CSV sont signalées comme nouvelles.
+2. Contrôler les identifiants, les doublons, les corrections, le statut de publication et les documents associés aux essais. Consulter la publication ou signaler une lecture limitée au résumé. Une inscription au registre et une prépublication demandent chacune une vérification distincte.
+3. Pour chaque travail retenu, décrire la population, le comparateur, le critère et les limites dans la fiche appropriée, puis suivre la procédure d’ajout d’étude. Les liens des quatre fiches de questions cliniques sont inclus dans `scripts/extract_sources.py`. Le registre historique des affirmations conserve son périmètre.
+4. Si les CSV ont changé, relancer la collecte pour retirer les références intégrées. Après relecture, proposer le nouveau [relevé daté](data/veille.json) avec ses [requêtes](revue/requetes-veille.json) et le site régénéré dans une PR. Le relevé inclut les résultats encore à évaluer, y compris les travaux indirects. Ne pas transférer automatiquement une notice dans les conclusions.
+
 ## Actualiser la version publique
 
 Pour tout changement de contenu ou du thème, exécuter `make docs-build`, puis `make docs-check` après [installation de MkDocs](OUTILLAGE.md). Inclure la version régénérée de `docs/` dans la même demande de fusion. GitHub Pages publie ce dossier sur `main`.

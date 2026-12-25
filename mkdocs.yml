@@ -23,6 +23,11 @@ extra:
   downloads:
     - data/essais-cliniques.csv
     - data/etudes.csv
+    - data/parcours.json
+    - data/aliments.csv
+    - data/veille.json
+    - revue/requetes-dosages.json
+    - revue/requetes-veille.json
     - data/medicaments.csv
     - data/pubmed.csv
     - data/genotypes-duelo.csv
@@ -103,6 +108,11 @@ nav:
       - 23 — Questions ouvertes: dossier-de-recherche/23-questions-ouvertes.md
       - 24 — Méthode, sources et limites: dossier-de-recherche/24-methode-sources-limites.md
   - Méthode: methode-de-recherche.md
+  - Questions cliniques:
+      - Histamine, FODMAP et évictions: revue/alimentation-v2.md
+      - Migraine, cycle et grossesse: revue/migraine-hormones.md
+      - Allergie alpha-gal et effet des attentes: revue/allergie-attentes.md
+      - Fiabilité des dosages de DAO: revue/fiabilite-dao.md
   - Relecture:
       - Revue du dossier: revue/README.md
       - DAO orale et symptômes après les repas: revue/dao-orale.md
