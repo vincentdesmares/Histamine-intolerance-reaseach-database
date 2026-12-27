@@ -25,9 +25,11 @@ Quelles données permettent d’attribuer des symptômes après un repas à l’
 
 Sur 94 notices examinées, neuf publications cliniques ont été retenues. Les quatre séries en vie quotidienne rapportent des améliorations sans groupe témoin. L’effet propre du complément reste incertain. [Résultats cliniques](synthese-clinique/04-traitements.md) · [Critères de sélection, exclusions et recalculs](revue/dao-orale.md)
 
-## Régime SIGHI et veille sur les régimes
+## Régimes et référentiels internationaux
 
 La [fiche SIGHI](revue/regime-sighi.md) renvoie aux deux listes officielles en français. L’explorateur met en regard les [approches alimentaires](data/regimes.json) et les mesures publiées pour cinq aliments ou familles d’aliments. Une note de compatibilité ne se convertit pas en milligrammes.
+
+Les [référentiels internationaux](revue/referentiels-internationaux.md) distinguent les documents qui citent la SIGHI, les protocoles hospitaliers comme celui de Sydney (RPAH) et les recommandations sur l’urticaire. Dans l’explorateur, ouvrez **Aliments → Référentiels** pour filtrer les [documents](data/referentiels.json) par pays, sujet et mention de la SIGHI.
 
 Le [premier bilan de veille](revue/veille-alimentation.md) détaille les études retenues et les quatre essais ajoutés au suivi. Le [journal des 53 décisions de tri](revue/tri-veille.tsv) conserve aussi les références indirectes et les doublons repérés.
 

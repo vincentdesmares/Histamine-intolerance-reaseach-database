@@ -2,20 +2,20 @@
 
 > Index généré par `scripts/extract_sources.py` à partir de l’accueil, de la synthèse clinique, du dossier de recherche, de la méthode et des fiches de questions cliniques. Les annexes, les historiques de relecture et les listes automatiques de veille sont exclus.
 
-**365 URL distinctes** pour 552 liens dans les textes. Parmi ces URL, 242 correspondent à **222 notices PubMed distinctes** par PMID, PMCID ou DOI. Une étude peut donner lieu à plusieurs publications.
+**384 URL distinctes** pour 575 liens dans les textes. Parmi ces URL, 254 correspondent à **227 notices PubMed distinctes** par PMID, PMCID ou DOI. Une étude peut donner lieu à plusieurs publications.
 
 Télécharger l’[inventaire des liens](../data/sources_extraites.csv), les [notices PubMed](../data/pubmed.csv) ou la [bibliographie BibTeX](../data/references.bib). Dans la bibliographie, chaque PMID reconnu a une seule entrée. Chaque autre URL conserve son libellé en note, sans titre ni année attribués.
 
 | Catégorie | URL distinctes |
 | --- | ---: |
 | PubMed (PMID) | 186 |
-| PubMed Central (PMC) | 58 |
+| PubMed Central (PMC) | 70 |
 | ClinicalTrials.gov (NCT) | 20 |
 | ISRCTN | 3 |
-| Liens avec DOI | 17 |
+| Liens avec DOI | 20 |
 | Prépublications | 2 |
 | Recommandations et agences sanitaires | 5 |
-| Autres sources institutionnelles et web | 74 |
+| Autres sources institutionnelles et web | 78 |
 
 ## URL citées dans au moins deux fichiers
 
@@ -42,6 +42,7 @@ Télécharger l’[inventaire des liens](../data/sources_extraites.csv), les [no
 | [www.awmf.org](https://www.awmf.org/aktuelles/awmf-aktuell/vorgehen-bei-verdacht-auf-unvertraeglichkeit-gegenueber-histamin-in-nahrungsmitteln-/-nahrungshistamin) | annoncée depuis août 2026 | [methode-de-recherche](../methode-de-recherche.md), [02-page-pour-le-medecin](../synthese-clinique/02-page-pour-le-medecin.md), [07-essais-en-cours](../synthese-clinique/07-essais-en-cours.md) |
 | [PMC10607251](https://pmc.ncbi.nlm.nih.gov/articles/PMC10607251/) | Exogenous Supplementation with DAO Enzyme in Women with Fibromyalgia: A Double-Blind Placebo-Controlled Clinical Trial. | [18-solidite-de-la-litterature](../dossier-de-recherche/18-solidite-de-la-litterature.md), [veille-alimentation](../revue/veille-alimentation.md), [04-traitements](../synthese-clinique/04-traitements.md) |
 | [PMC12249752](https://pmc.ncbi.nlm.nih.gov/articles/PMC12249752/) | Improvement of Histamine Intolerance Symptoms in Pregnant Women with Diamine Oxidase Deficiency: An Exploratory Study. | [19-hypotheses](../dossier-de-recherche/19-hypotheses.md), [migraine-hormones](../revue/migraine-hormones.md), [04-traitements](../synthese-clinique/04-traitements.md) |
+| [PMC12347017](https://pmc.ncbi.nlm.nih.gov/articles/PMC12347017/) | Effect of Dietary Intervention in Paediatric Patients with Chronic Spontaneous Urticaria: Open Labelled Randomised Controlled Trial. | [alimentation-v2](../revue/alimentation-v2.md), [referentiels-internationaux](../revue/referentiels-internationaux.md), [regime-sighi](../revue/regime-sighi.md) |
 | [PMID:27624921](https://pubmed.ncbi.nlm.nih.gov/27624921/) | A Popular myth - low-histamine diet improves chronic spontaneous urticaria - fact or fiction? | [alimentation-v2](../revue/alimentation-v2.md), [veille-alimentation](../revue/veille-alimentation.md), [04-traitements](../synthese-clinique/04-traitements.md) |
 | [PMID:29475774](https://pubmed.ncbi.nlm.nih.gov/29475774/) | Diamine oxidase (DAO) supplement reduces headache in episodic migraine patients with DAO deficiency: A randomized double-blind trial. | [migraine-hormones](../revue/migraine-hormones.md), [04-traitements](../synthese-clinique/04-traitements.md), [07-essais-en-cours](../synthese-clinique/07-essais-en-cours.md) |
 | [PMID:31476322](https://pubmed.ncbi.nlm.nih.gov/31476322/) | AAAAI Mast Cell Disorders Committee Work Group Report: Mast cell activation syndrome (MCAS) diagnosis and management. | [11-terrains](../dossier-de-recherche/11-terrains.md), [13-voie-par-voie](../dossier-de-recherche/13-voie-par-voie.md), [19-hypotheses](../dossier-de-recherche/19-hypotheses.md) |
@@ -62,12 +63,13 @@ Télécharger l’[inventaire des liens](../data/sources_extraites.csv), les [no
 | [PMC10574399](https://pmc.ncbi.nlm.nih.gov/articles/PMC10574399/) | Evaluation of Serum Diamine Oxidase as a Diagnostic Test for Histamine Intolerance. | [fiabilite-dao](../revue/fiabilite-dao.md), [03-diagnostic](../synthese-clinique/03-diagnostic.md) |
 | [PMC11054051](https://pmc.ncbi.nlm.nih.gov/articles/PMC11054051/) | Pilot Study on the Prevalence of Diamine Oxidase Gene Variants in Patients with Symptoms of Histamine Intolerance. | [05-genetique](../dossier-de-recherche/05-genetique.md), [03-diagnostic](../synthese-clinique/03-diagnostic.md) |
 | [PMC11855045](https://pmc.ncbi.nlm.nih.gov/articles/PMC11855045/) | The Prevalence of Single Nucleotide Polymorphisms of the AOC1 Gene Associated with Diamine Oxidase (DAO) Enzyme Deficiency in Healthy Newborns: A Prospective Population-Based Cohort Study. | [18-solidite-de-la-litterature](../dossier-de-recherche/18-solidite-de-la-litterature.md), [07-essais-en-cours](../synthese-clinique/07-essais-en-cours.md) |
-| [PMC12347017](https://pmc.ncbi.nlm.nih.gov/articles/PMC12347017/) | Effect of Dietary Intervention in Paediatric Patients with Chronic Spontaneous Urticaria: Open Labelled Randomised Controlled Trial. | [alimentation-v2](../revue/alimentation-v2.md), [regime-sighi](../revue/regime-sighi.md) |
 | [PMC12594094](https://pmc.ncbi.nlm.nih.gov/articles/PMC12594094/) | A case series of diamine oxidase deficiency misdiagnosed as anxiety or panic attacks in patients with tachycardia. | [22-audit-des-sources-mondiales](../dossier-de-recherche/22-audit-des-sources-mondiales.md), [04-traitements](../synthese-clinique/04-traitements.md) |
 | [PMC12721298](https://pmc.ncbi.nlm.nih.gov/articles/PMC12721298/) | Effect of diamine oxidase (DAO) enzyme dietary supplementation in subjects with insomnia symptoms and single nucleotide polymorphisms of the AOC1 gene: a randomized double-blind placebo-controlled study. | [04-traitements](../synthese-clinique/04-traitements.md), [07-essais-en-cours](../synthese-clinique/07-essais-en-cours.md) |
+| [PMC13447341](https://pmc.ncbi.nlm.nih.gov/articles/PMC13447341/#Sec25) | Guidance on Home-Based Care for People with Severe ME/CFS: A Transdisciplinary Expert Statement. | [referentiels-internationaux](../revue/referentiels-internationaux.md), [regime-sighi](../revue/regime-sighi.md) |
 | [PMC5155086](https://pmc.ncbi.nlm.nih.gov/articles/PMC5155086) | Concomitant Prevalence of Low Serum Diamine Oxidase Activity and Carbohydrate Malabsorption. | [02-page-pour-le-medecin](../synthese-clinique/02-page-pour-le-medecin.md), [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
 | [PMC5705351](https://pmc.ncbi.nlm.nih.gov/articles/PMC5705351) | Effect of Different Cooking Methods on Histamine Levels in Selected Foods. | [05-alimentation](../synthese-clinique/05-alimentation.md), [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
 | [PMC5839887](https://pmc.ncbi.nlm.nih.gov/articles/PMC5839887) | A Histamine-Free Diet Is Helpful for Treatment of Adult Patients with Chronic Spontaneous Urticaria. | [04-traitements](../synthese-clinique/04-traitements.md), [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
+| [PMC6306728](https://pmc.ncbi.nlm.nih.gov/articles/PMC6306728/#B8-foods-07-00205) | Biogenic Amines in Plant-Origin Foods: Are They Frequently Underestimated in Low-Histamine Diets? | [referentiels-internationaux](../revue/referentiels-internationaux.md), [regime-sighi](../revue/regime-sighi.md) |
 | [PMC8143338](https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338/#nutrients-13-01395-t001) | Low-Histamine Diets: Is the Exclusion of Foods Justified by Their Histamine Content? | [alimentation-v2](../revue/alimentation-v2.md), [regime-sighi](../revue/regime-sighi.md) |
 | [PMC8308327](https://pmc.ncbi.nlm.nih.gov/articles/PMC8308327) | Histamine Intolerance-The More We Know the Less We Know. A Review. | [04-traitements](../synthese-clinique/04-traitements.md), [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
 | [PMC9003468](https://pmc.ncbi.nlm.nih.gov/articles/PMC9003468) | Basal Serum Diamine Oxidase Levels as a Biomarker of Histamine Intolerance: A Retrospective Cohort Study. | [04-traitements](../synthese-clinique/04-traitements.md), [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
@@ -119,6 +121,7 @@ Télécharger l’[inventaire des liens](../data/sources_extraites.csv), les [no
 | [kiss.kstudy.com](https://kiss.kstudy.com/thesis/thesis-view.asp?key=3311968) | étude coréenne de 2015 | [04-traitements](../synthese-clinique/04-traitements.md), [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
 | [ouci.dntb.gov.ua](https://ouci.dntb.gov.ua/works/4MgVoZN9) | Revue Française d’Allergologie, 2017 | [methode-de-recherche](../methode-de-recherche.md), [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
 | [www.fda.gov](https://www.fda.gov/food/hfp-constituent-updates/fda-issues-final-compliance-policy-guide-scombrotoxin-histamine-forming-fish-and-fishery-products) | FDA, guide de 2024 | [16-sources-chinoises](../dossier-de-recherche/16-sources-chinoises.md), [22-audit-des-sources-mondiales](../dossier-de-recherche/22-audit-des-sources-mondiales.md) |
+| [www.mastzellaktivierung.info](https://www.mastzellaktivierung.info/downloads/foodlist/SIGHI-FoodList_FR_Histamin_alphabetisch_inKategorien.pdf) | liste française du 29 août 2024, pages 1 à 3 | [referentiels-internationaux](../revue/referentiels-internationaux.md), [regime-sighi](../revue/regime-sighi.md) |
 | [www.termedia.pl](https://www.termedia.pl/Wytyczne-diagnostyki-i-postepowania-w-nietolerancji-histaminy,123,51503,0,0.html) | Recommandations polonaises, 2023 | [methode-de-recherche](../methode-de-recherche.md), [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
 
 ## PubMed (PMID) (186)
@@ -312,7 +315,7 @@ Télécharger l’[inventaire des liens](../data/sources_extraites.csv), les [no
 | [PMID:8768808](https://pubmed.ncbi.nlm.nih.gov/8768808/) | Histamine in wine. Bronchoconstriction after a double-blind placebo-controlled red wine provocation test. | [22-audit-des-sources-mondiales](../dossier-de-recherche/22-audit-des-sources-mondiales.md) |
 | [PMID:9399025](https://pubmed.ncbi.nlm.nih.gov/9399025/) | Plasma diamine oxidase activities in renal dialysis patients, a human with spontaneous copper deficiency and marginally copper deficient rats. | [06-cofacteurs](../dossier-de-recherche/06-cofacteurs.md) |
 
-## PubMed Central (PMC) (58)
+## PubMed Central (PMC) (70)
 
 | Identifiant | Titre PubMed ou libellé du lien | Fichiers citants |
 | --- | --- | --- |
@@ -323,22 +326,25 @@ Télécharger l’[inventaire des liens](../data/sources_extraites.csv), les [no
 | [PMC8511827](https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827/) | Guideline on management of suspected adverse reactions to ingested histamine: Guideline of the German Society for Allergology and Clinical Immunology (DGAKI), the Society for Pediatric Allergology and Environmental Medicine (GPA), the Medical Association of German Allergologists (AeDA) as well as the Swiss Society for Allergology and Immunology (SGAI) and the Austrian Society for Allergology and Immunology (ÖGAI). | [17-diagnostics-voisins](../dossier-de-recherche/17-diagnostics-voisins.md), [22-audit-des-sources-mondiales](../dossier-de-recherche/22-audit-des-sources-mondiales.md), [alimentation-v2](../revue/alimentation-v2.md), [regime-sighi](../revue/regime-sighi.md) |
 | [PMC10607251](https://pmc.ncbi.nlm.nih.gov/articles/PMC10607251/) | Exogenous Supplementation with DAO Enzyme in Women with Fibromyalgia: A Double-Blind Placebo-Controlled Clinical Trial. | [18-solidite-de-la-litterature](../dossier-de-recherche/18-solidite-de-la-litterature.md), [veille-alimentation](../revue/veille-alimentation.md), [04-traitements](../synthese-clinique/04-traitements.md) |
 | [PMC12249752](https://pmc.ncbi.nlm.nih.gov/articles/PMC12249752/) | Improvement of Histamine Intolerance Symptoms in Pregnant Women with Diamine Oxidase Deficiency: An Exploratory Study. | [19-hypotheses](../dossier-de-recherche/19-hypotheses.md), [migraine-hormones](../revue/migraine-hormones.md), [04-traitements](../synthese-clinique/04-traitements.md) |
+| [PMC12347017](https://pmc.ncbi.nlm.nih.gov/articles/PMC12347017/) | Effect of Dietary Intervention in Paediatric Patients with Chronic Spontaneous Urticaria: Open Labelled Randomised Controlled Trial. | [alimentation-v2](../revue/alimentation-v2.md), [referentiels-internationaux](../revue/referentiels-internationaux.md), [regime-sighi](../revue/regime-sighi.md) |
 | [PMC8143338](https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338) | Low-Histamine Diets: Is the Exclusion of Foods Justified by Their Histamine Content? | [01-essentiel](../synthese-clinique/01-essentiel.md), [05-alimentation](../synthese-clinique/05-alimentation.md) |
 | [PMC10574399](https://pmc.ncbi.nlm.nih.gov/articles/PMC10574399/) | Evaluation of Serum Diamine Oxidase as a Diagnostic Test for Histamine Intolerance. | [fiabilite-dao](../revue/fiabilite-dao.md), [03-diagnostic](../synthese-clinique/03-diagnostic.md) |
 | [PMC11054051](https://pmc.ncbi.nlm.nih.gov/articles/PMC11054051/) | Pilot Study on the Prevalence of Diamine Oxidase Gene Variants in Patients with Symptoms of Histamine Intolerance. | [05-genetique](../dossier-de-recherche/05-genetique.md), [03-diagnostic](../synthese-clinique/03-diagnostic.md) |
 | [PMC11855045](https://pmc.ncbi.nlm.nih.gov/articles/PMC11855045/) | The Prevalence of Single Nucleotide Polymorphisms of the AOC1 Gene Associated with Diamine Oxidase (DAO) Enzyme Deficiency in Healthy Newborns: A Prospective Population-Based Cohort Study. | [18-solidite-de-la-litterature](../dossier-de-recherche/18-solidite-de-la-litterature.md), [07-essais-en-cours](../synthese-clinique/07-essais-en-cours.md) |
-| [PMC12347017](https://pmc.ncbi.nlm.nih.gov/articles/PMC12347017/) | Effect of Dietary Intervention in Paediatric Patients with Chronic Spontaneous Urticaria: Open Labelled Randomised Controlled Trial. | [alimentation-v2](../revue/alimentation-v2.md), [regime-sighi](../revue/regime-sighi.md) |
 | [PMC12594094](https://pmc.ncbi.nlm.nih.gov/articles/PMC12594094/) | A case series of diamine oxidase deficiency misdiagnosed as anxiety or panic attacks in patients with tachycardia. | [22-audit-des-sources-mondiales](../dossier-de-recherche/22-audit-des-sources-mondiales.md), [04-traitements](../synthese-clinique/04-traitements.md) |
 | [PMC12721298](https://pmc.ncbi.nlm.nih.gov/articles/PMC12721298/) | Effect of diamine oxidase (DAO) enzyme dietary supplementation in subjects with insomnia symptoms and single nucleotide polymorphisms of the AOC1 gene: a randomized double-blind placebo-controlled study. | [04-traitements](../synthese-clinique/04-traitements.md), [07-essais-en-cours](../synthese-clinique/07-essais-en-cours.md) |
+| [PMC13447341](https://pmc.ncbi.nlm.nih.gov/articles/PMC13447341/#Sec25) | Guidance on Home-Based Care for People with Severe ME/CFS: A Transdisciplinary Expert Statement. | [referentiels-internationaux](../revue/referentiels-internationaux.md), [regime-sighi](../revue/regime-sighi.md) |
 | [PMC5155086](https://pmc.ncbi.nlm.nih.gov/articles/PMC5155086) | Concomitant Prevalence of Low Serum Diamine Oxidase Activity and Carbohydrate Malabsorption. | [02-page-pour-le-medecin](../synthese-clinique/02-page-pour-le-medecin.md), [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
 | [PMC5705351](https://pmc.ncbi.nlm.nih.gov/articles/PMC5705351) | Effect of Different Cooking Methods on Histamine Levels in Selected Foods. | [05-alimentation](../synthese-clinique/05-alimentation.md), [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
 | [PMC5839887](https://pmc.ncbi.nlm.nih.gov/articles/PMC5839887) | A Histamine-Free Diet Is Helpful for Treatment of Adult Patients with Chronic Spontaneous Urticaria. | [04-traitements](../synthese-clinique/04-traitements.md), [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
+| [PMC6306728](https://pmc.ncbi.nlm.nih.gov/articles/PMC6306728/#B8-foods-07-00205) | Biogenic Amines in Plant-Origin Foods: Are They Frequently Underestimated in Low-Histamine Diets? | [referentiels-internationaux](../revue/referentiels-internationaux.md), [regime-sighi](../revue/regime-sighi.md) |
 | [PMC8143338](https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338/#nutrients-13-01395-t001) | Low-Histamine Diets: Is the Exclusion of Foods Justified by Their Histamine Content? | [alimentation-v2](../revue/alimentation-v2.md), [regime-sighi](../revue/regime-sighi.md) |
 | [PMC8308327](https://pmc.ncbi.nlm.nih.gov/articles/PMC8308327) | Histamine Intolerance-The More We Know the Less We Know. A Review. | [04-traitements](../synthese-clinique/04-traitements.md), [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
 | [PMC9003468](https://pmc.ncbi.nlm.nih.gov/articles/PMC9003468) | Basal Serum Diamine Oxidase Levels as a Biomarker of Histamine Intolerance: A Retrospective Cohort Study. | [04-traitements](../synthese-clinique/04-traitements.md), [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
 | [PMC9597364](https://pmc.ncbi.nlm.nih.gov/articles/PMC9597364/) | 1-methylhistamine as a potential biomarker of food histamine intolerance. A pilot study. | [04-dosage-sanguin-dao](../dossier-de-recherche/04-dosage-sanguin-dao.md), [03-diagnostic](../synthese-clinique/03-diagnostic.md) |
 | [PMC4374381](https://pmc.ncbi.nlm.nih.gov/articles/PMC4374381/) | Should we search Chinese biomedical databases when performing systematic reviews? | [methode-de-recherche](../methode-de-recherche.md) |
 | [PMC9778485](https://pmc.ncbi.nlm.nih.gov/articles/PMC9778485/) | Development of Histamine in Fresh and Canned Tuna Steaks Stored under Different Experimental Temperature Conditions. | [05-alimentation](../synthese-clinique/05-alimentation.md) |
+| [PMC10043650](https://pmc.ncbi.nlm.nih.gov/articles/PMC10043650/#sec3-7) | Diagnosis and Management of Urticaria in Indian Settings: Skin Allergy Research Society's Guideline-2022. | [referentiels-internationaux](../revue/referentiels-internationaux.md) |
 | [PMC10044988](https://pmc.ncbi.nlm.nih.gov/articles/PMC10044988/) | Prevalence of Genetic Diamine Oxidase (DAO) Deficiency in Female Patients with Fibromyalgia in Spain. | [veille-alimentation](../revue/veille-alimentation.md) |
 | [PMC10136010](https://pmc.ncbi.nlm.nih.gov/articles/PMC10136010/) | Sex Hormones and Calcitonin Gene-Related Peptide in Women With Migraine: A Cross-sectional, Matched Cohort Study. | [migraine-hormones](../revue/migraine-hormones.md) |
 | [PMC10288193](https://pmc.ncbi.nlm.nih.gov/articles/PMC10288193/) | Cumulative effect of AOC1 gene variants on symptoms and pathological conditions in adult women with fibromyalgia: a pilot study. | [veille-alimentation](../revue/veille-alimentation.md) |
@@ -349,8 +355,15 @@ Télécharger l’[inventaire des liens](../data/sources_extraites.csv), les [no
 | [PMC12616900](https://pmc.ncbi.nlm.nih.gov/articles/PMC12616900/) | Histamine plasma levels from dietary histidine/histamine intake correlate with CGRP in trigeminal tissues. | [migraine-hormones](../revue/migraine-hormones.md) |
 | [PMC13377774](https://pmc.ncbi.nlm.nih.gov/articles/PMC13377774/) | Diamine Oxidase Supplementation for Histamine Regulation in Constipation-Predominant Irritable Bowel Syndrome: A Case Report. | [veille-alimentation](../revue/veille-alimentation.md) |
 | [PMC13447341](https://pmc.ncbi.nlm.nih.gov/articles/PMC13447341/) | Guidance on Home-Based Care for People with Severe ME/CFS: A Transdisciplinary Expert Statement. | [regime-sighi](../revue/regime-sighi.md) |
+| [PMC13466004](https://pmc.ncbi.nlm.nih.gov/articles/PMC13466004/#all70210-sec-0016) | The International Guideline for the Definition, Classification, Diagnosis and Management of Urticaria. | [referentiels-internationaux](../revue/referentiels-internationaux.md) |
+| [PMC13466004](https://pmc.ncbi.nlm.nih.gov/articles/PMC13466004/#all70210-sec-0037) | The International Guideline for the Definition, Classification, Diagnosis and Management of Urticaria. | [referentiels-internationaux](../revue/referentiels-internationaux.md) |
 | [PMC13550526](https://pmc.ncbi.nlm.nih.gov/articles/PMC13550526/) | Disordered Eating Behaviors Many Years After Education in a Low FODMAP Diet in Patients With Irritable Bowel Syndrome. | [alimentation-v2](../revue/alimentation-v2.md) |
 | [PMC13617321](https://pmc.ncbi.nlm.nih.gov/articles/PMC13617321/) | The Role of Diet in the Management of Chronic Idiopathic Urticaria: A Scoping Review. | [veille-alimentation](../revue/veille-alimentation.md) |
+| [PMC13666893](https://pmc.ncbi.nlm.nih.gov/articles/PMC13666893/) | The Diagnostic Elimination Diet and Challenge Protocol for Management of Patients with Food Intolerance-Purpose and Development. | [referentiels-internationaux](../revue/referentiels-internationaux.md) |
+| [PMC13666893](https://pmc.ncbi.nlm.nih.gov/articles/PMC13666893/#nutrients-18-03220-t005) | The Diagnostic Elimination Diet and Challenge Protocol for Management of Patients with Food Intolerance-Purpose and Development. | [referentiels-internationaux](../revue/referentiels-internationaux.md) |
+| [PMC13666893](https://pmc.ncbi.nlm.nih.gov/articles/PMC13666893/#nutrients-18-03220-t006) | The Diagnostic Elimination Diet and Challenge Protocol for Management of Patients with Food Intolerance-Purpose and Development. | [referentiels-internationaux](../revue/referentiels-internationaux.md) |
+| [PMC13666893](https://pmc.ncbi.nlm.nih.gov/articles/PMC13666893/#nutrients-18-03220-t0A1) | The Diagnostic Elimination Diet and Challenge Protocol for Management of Patients with Food Intolerance-Purpose and Development. | [referentiels-internationaux](../revue/referentiels-internationaux.md) |
+| [PMC13666893](https://pmc.ncbi.nlm.nih.gov/articles/PMC13666893/#sec3dot4-nutrients-18-03220) | The Diagnostic Elimination Diet and Challenge Protocol for Management of Patients with Food Intolerance-Purpose and Development. | [referentiels-internationaux](../revue/referentiels-internationaux.md) |
 | [PMC13846326](https://pmc.ncbi.nlm.nih.gov/articles/PMC13846326/) | Migraine induction via CGRP across the menstrual cycle: a randomised placebo-controlled double-blind human provocation trial. | [migraine-hormones](../revue/migraine-hormones.md) |
 | [PMC2584035](https://pmc.ncbi.nlm.nih.gov/articles/PMC2584035) | Hispanic Latin America, Spain and the Spanish-speaking Caribbean: a rich source of reference material for public health, epidemiology and tropical medicine. | [methode-de-recherche](../methode-de-recherche.md) |
 | [PMC2644266](https://pmc.ncbi.nlm.nih.gov/articles/PMC2644266/table/T1) | Randomized clinical trials on acupuncture in korean literature: a systematic review. | [methode-de-recherche](../methode-de-recherche.md) |
@@ -361,6 +374,7 @@ Télécharger l’[inventaire des liens](../data/sources_extraites.csv), les [no
 | [PMC5705351](https://pmc.ncbi.nlm.nih.gov/articles/PMC5705351/) | Effect of Different Cooking Methods on Histamine Levels in Selected Foods. | [alimentation-v2](../revue/alimentation-v2.md) |
 | [PMC5806734](https://pmc.ncbi.nlm.nih.gov/articles/PMC5806734) | Serum diamine oxidase activity in patients with histamine intolerance. | [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
 | [PMC5806734](https://pmc.ncbi.nlm.nih.gov/articles/PMC5806734/) | Serum diamine oxidase activity in patients with histamine intolerance. | [04-traitements](../synthese-clinique/04-traitements.md) |
+| [PMC5839887](https://pmc.ncbi.nlm.nih.gov/articles/PMC5839887/) | A Histamine-Free Diet Is Helpful for Treatment of Adult Patients with Chronic Spontaneous Urticaria. | [referentiels-internationaux](../revue/referentiels-internationaux.md) |
 | [PMC5947167](https://pmc.ncbi.nlm.nih.gov/articles/PMC5947167/) | Circadian profiling reveals higher histamine plasma levels and lower diamine oxidase serum activities in 24% of patients with suspected histamine intolerance compared to food allergy and controls. | [03-diagnostic](../synthese-clinique/03-diagnostic.md) |
 | [PMC6643056](https://pmc.ncbi.nlm.nih.gov/articles/PMC6643056) | Proposed Diagnostic Algorithm for Patients with Suspected Mast Cell Activation Syndrome. | [02-page-pour-le-medecin](../synthese-clinique/02-page-pour-le-medecin.md) |
 | [PMC6859183](https://pmc.ncbi.nlm.nih.gov/articles/PMC6859183) | Diamine oxidase supplementation improves symptoms in patients with histamine intolerance. | [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
@@ -371,6 +385,7 @@ Télécharger l’[inventaire des liens](../data/sources_extraites.csv), les [no
 | [PMC8068686](https://pmc.ncbi.nlm.nih.gov/articles/PMC8068686/) | Are some patient-perceived migraine triggers simply early manifestations of the attack? | [migraine-hormones](../revue/migraine-hormones.md) |
 | [PMC8270366](https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366) | PRISMA-S: an extension to the PRISMA statement for reporting literature searches in systematic reviews. | [methode-de-recherche](../methode-de-recherche.md) |
 | [PMC8551945](https://pmc.ncbi.nlm.nih.gov/articles/PMC8551945) | eLIBRARY.RU | [methode-de-recherche](../methode-de-recherche.md) |
+| [PMC8945898](https://pmc.ncbi.nlm.nih.gov/articles/PMC8945898/#sec7dot2-biomolecules-12-00454) | Histamine Intolerance-A Kind of Pseudoallergic Reaction. | [referentiels-internationaux](../revue/referentiels-internationaux.md) |
 | [PMC9547800](https://pmc.ncbi.nlm.nih.gov/articles/PMC9547800) | Recent advances in the application of microbial diamine oxidases and other histamine-oxidizing enzymes. | [04-traitements](../synthese-clinique/04-traitements.md) |
 | [PMC9633985](https://pmc.ncbi.nlm.nih.gov/articles/PMC9633985/) | The dietary treatment of histamine intolerance reduces the abundance of some histamine-secreting bacteria of the gut microbiota in histamine intolerant women. A pilot study. | [04-traitements](../synthese-clinique/04-traitements.md) |
 | [PMC5624441](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5624441/) | Epistemonikos | [methode-de-recherche](../methode-de-recherche.md) |
@@ -408,11 +423,12 @@ Télécharger l’[inventaire des liens](../data/sources_extraites.csv), les [no
 | [ISRCTN10091019](https://www.isrctn.com/pdf/ISRCTN10091019) | registre ISRCTN10091019 | [04-traitements](../synthese-clinique/04-traitements.md), [07-essais-en-cours](../synthese-clinique/07-essais-en-cours.md) |
 | [ISRCTN64888465](https://www.isrctn.com/ISRCTN64888465) | ISRCTN64888465 | [18-solidite-de-la-litterature](../dossier-de-recherche/18-solidite-de-la-litterature.md) |
 
-## Liens avec DOI (17)
+## Liens avec DOI (20)
 
 | Identifiant | Titre PubMed ou libellé du lien | Fichiers citants |
 | --- | --- | --- |
 | [DOI:10.62727/DSalut.ASPC/13959](https://doi.org/10.62727/DSalut.ASPC/13959) | Efectos adversos de la histamina y otras aminas biógenas: de la intoxicación escombroidea a la intolerancia a la histamina | [22-audit-des-sources-mondiales](../dossier-de-recherche/22-audit-des-sources-mondiales.md) |
+| [DOI:10.5935/2526-5393.20250003/pdf/aaai-9-1-5.pdf](https://aaai-asbai.org.br/article/10.5935/2526-5393.20250003/pdf/aaai-9-1-5.pdf#page=37) | prise de position conjointe de 2025, tableau 9, pages 40 et 41 | [referentiels-internationaux](../revue/referentiels-internationaux.md) |
 | [DOI:10.1007/s15007-013-0063-x](https://doi.org/10.1007/s15007-013-0063-x) | travail de Schnoor et coll. | [fiabilite-dao](../revue/fiabilite-dao.md) |
 | [DOI:10.1016/j.foohum.2026.101272](https://doi.org/10.1016/j.foohum.2026.101272) | Food and Humanity 2026 | [22-audit-des-sources-mondiales](../dossier-de-recherche/22-audit-des-sources-mondiales.md) |
 | [DOI:10.1101/2023.04.13.536689](https://doi.org/10.1101/2023.04.13.536689) | bioRxiv 2023 | [22-audit-des-sources-mondiales](../dossier-de-recherche/22-audit-des-sources-mondiales.md) |
@@ -424,6 +440,8 @@ Télécharger l’[inventaire des liens](../data/sources_extraites.csv), les [no
 | [DOI:10.21203/rs.3.rs-2350667/v2](https://doi.org/10.21203/rs.3.rs-2350667/v2) | prépublication | [veille-alimentation](../revue/veille-alimentation.md) |
 | [DOI:10.2340/00015555-0565](https://doi.org/10.2340/00015555-0565) | Exogenous histamine aggravates eczema in a subgroup of patients with atopic dermatitis. | [03-diagnostic](../synthese-clinique/03-diagnostic.md) |
 | [DOI:10.2903/j.efsa.2011.2393](https://doi.org/10.2903/j.efsa.2011.2393) | EFSA, 2011 | [22-audit-des-sources-mondiales](../dossier-de-recherche/22-audit-des-sources-mondiales.md) |
+| [DOI:10.35541/cjd.20220609](https://doi.org/10.35541/cjd.20220609) | guide de 2022, page 1045 | [referentiels-internationaux](../revue/referentiels-internationaux.md) |
+| [DOI:10.35541/cjd.20230004](https://doi.org/10.35541/cjd.20230004) | consensus de 2023, page 490 | [referentiels-internationaux](../revue/referentiels-internationaux.md) |
 | [DOI:10.59290/978-65-6029-105-8.3](https://doi.org/10.59290/978-65-6029-105-8.3) | titre de 2024 | [methode-de-recherche](../methode-de-recherche.md) |
 | [DOI:10.66825/2949-4664-apps-4-1-4-9](https://doi.org/10.66825/2949-4664-apps-4-1-4-9) | Archives of Pediatrics 2026 | [22-audit-des-sources-mondiales](../dossier-de-recherche/22-audit-des-sources-mondiales.md) |
 | [DOI:10.1007/s10654-020-00703-7](https://link.springer.com/article/10.1007/s10654-020-00703-7) | Bradford Hill | [methode-de-recherche](../methode-de-recherche.md) |
@@ -447,7 +465,7 @@ Télécharger l’[inventaire des liens](../data/sources_extraites.csv), les [no
 | [www.has-sante.fr](https://www.has-sante.fr/upload/docs/application/pdf/2013-06/etat_des_lieux_niveau_preuve_gradation.pdf) | HAS | [methode-de-recherche](../methode-de-recherche.md) |
 | [www.who.int](https://www.who.int/tools/clinical-trials-registry-platform/network/data-providers) | ICTRP | [methode-de-recherche](../methode-de-recherche.md) |
 
-## Autres sources institutionnelles et web (74)
+## Autres sources institutionnelles et web (78)
 
 | Identifiant | Titre PubMed ou libellé du lien | Fichiers citants |
 | --- | --- | --- |
@@ -460,12 +478,14 @@ Télécharger l’[inventaire des liens](../data/sources_extraites.csv), les [no
 | [kiss.kstudy.com](https://kiss.kstudy.com/thesis/thesis-view.asp?key=3311968) | étude coréenne de 2015 | [04-traitements](../synthese-clinique/04-traitements.md), [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
 | [ouci.dntb.gov.ua](https://ouci.dntb.gov.ua/works/4MgVoZN9) | Revue Française d’Allergologie, 2017 | [methode-de-recherche](../methode-de-recherche.md), [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
 | [www.fda.gov](https://www.fda.gov/food/hfp-constituent-updates/fda-issues-final-compliance-policy-guide-scombrotoxin-histamine-forming-fish-and-fishery-products) | FDA, guide de 2024 | [16-sources-chinoises](../dossier-de-recherche/16-sources-chinoises.md), [22-audit-des-sources-mondiales](../dossier-de-recherche/22-audit-des-sources-mondiales.md) |
+| [www.mastzellaktivierung.info](https://www.mastzellaktivierung.info/downloads/foodlist/SIGHI-FoodList_FR_Histamin_alphabetisch_inKategorien.pdf) | liste française du 29 août 2024, pages 1 à 3 | [referentiels-internationaux](../revue/referentiels-internationaux.md), [regime-sighi](../revue/regime-sighi.md) |
 | [www.termedia.pl](https://www.termedia.pl/Wytyczne-diagnostyki-i-postepowania-w-nietolerancji-histaminy,123,51503,0,0.html) | Recommandations polonaises, 2023 | [methode-de-recherche](../methode-de-recherche.md), [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
 | [www.bristol.ac.uk](https://www.bristol.ac.uk/population-health-sciences/centres/beam-centre/barr/riskofbias/) | ROBINS-I | [methode-de-recherche](../methode-de-recherche.md) |
 | [www.cochrane.org](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04) | obligatoire pour Cochrane | [methode-de-recherche](../methode-de-recherche.md) |
 | [www.foodstandards.gov.au](https://www.foodstandards.gov.au/sites/default/files/2023-11/Fish%20and%20fish%20products%20and%20histamine.pdf) | FSANZ, Imported food risk statement | [22-audit-des-sources-mondiales](../dossier-de-recherche/22-audit-des-sources-mondiales.md) |
 | [www.mastzellaktivierung.info](https://www.mastzellaktivierung.info/fr/telechargements.html#listealiments) | Page officielle de téléchargement | [regime-sighi](../revue/regime-sighi.md) |
 | [acervomais.com.br](https://acervomais.com.br/index.php/medico/article/download/9419/5700/) | Retour d’expérience, 2021 | [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
+| [allergy.org.au](https://allergy.org.au/wp-content/uploads/pc/ASCIA_PC_Food_intolerance_FAQ_2024.pdf) | fiche pour les patients de 2024, questions 4 et 6 | [referentiels-internationaux](../revue/referentiels-internationaux.md) |
 | [arxiv.org](https://arxiv.org/pdf/2507.19302) | indexe très mal le chinois | [methode-de-recherche](../methode-de-recherche.md) |
 | [assets.cureus.com](https://assets.cureus.com/uploads/review_article/pdf/550394/20261210-172604-sv4s78.pdf) | Ismatova, 2026 | [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
 | [base.ub.uni-bielefeld.de](https://base.ub.uni-bielefeld.de/about_sources_english.html) | BASE | [methode-de-recherche](../methode-de-recherche.md) |
@@ -498,6 +518,7 @@ Télécharger l’[inventaire des liens](../data/sources_extraites.csv), les [no
 | [storage.wjgnet.com](https://storage.wjgnet.com/ejournals-1009-3079/WCJDv30i20.pdf) | numéro complet en accès libre | [16-sources-chinoises](../dossier-de-recherche/16-sources-chinoises.md) |
 | [trdizin.gov.tr](https://trdizin.gov.tr/en/) | TR Dizin | [methode-de-recherche](../methode-de-recherche.md) |
 | [uwaterloo.ca](https://uwaterloo.ca/library/find-and-use-resources/theses-and-dissertations) | OATD | [methode-de-recherche](../methode-de-recherche.md) |
+| [www.allergyfoundation.co.za](https://www.allergyfoundation.co.za/intolerance/food-intolerance/) | Allergy Foundation of South Africa, fiche d’information de 2020, point 3 | [referentiels-internationaux](../revue/referentiels-internationaux.md) |
 | [www.ameli.fr](https://www.ameli.fr/assure/sante/themes/accident-vasculaire-cerebral-avc/avc-symptomes-evolution) | Reconnaître les signes d’AVC | [migraine-hormones](../revue/migraine-hormones.md) |
 | [www.ameli.fr](https://www.ameli.fr/assure/sante/themes/urticaire/que-faire-cas-faut-consulter) | appelez immédiatement le 15 ou le 112 | [05-alimentation](../synthese-clinique/05-alimentation.md) |
 | [www.bmj.com](https://www.bmj.com/content/350/bmj.h1793) | essai N-of-1 | [methode-de-recherche](../methode-de-recherche.md) |
@@ -512,12 +533,13 @@ Télécharger l’[inventaire des liens](../data/sources_extraites.csv), les [no
 | [www.ebi.ac.uk](https://www.ebi.ac.uk/training/online/courses/europepmc-quick-tour/what-is-europe-pmc/) | Europe PMC | [methode-de-recherche](../methode-de-recherche.md) |
 | [www.eurannallergyimm.com](https://www.eurannallergyimm.com/wp-content/uploads/2026/11/Rama.pdf) | texte intégral, figure 4 | [veille-alimentation](../revue/veille-alimentation.md) |
 | [www.fiercehealthcare.com](https://www.fiercehealthcare.com/hospitals-health-systems/study-google-translate-accurate-enough-for-abstracting-data) | près de 90 % d’accord | [methode-de-recherche](../methode-de-recherche.md) |
+| [www.healthdirect.gov.au](https://www.healthdirect.gov.au/conditions/allergies/food-intolerance-and-testing#treated) | Healthdirect, rubrique traitement, 2025 | [referentiels-internationaux](../revue/referentiels-internationaux.md) |
 | [www.histaminintoleranz.ch](https://www.histaminintoleranz.ch/downloads/Feuille_di%C3%A9t%C3%A9tique_histamine_SIGHI_(FR).pdf) | Feuille simplifiée en français, 17 novembre 2021 | [regime-sighi](../revue/regime-sighi.md) |
 | [www.histaminintoleranz.ch](https://www.histaminintoleranz.ch/fr/telechargements.html) | www.histaminintoleranz.ch | [regime-sighi](../revue/regime-sighi.md) |
 | [www.histaminintoleranz.ch](https://www.histaminintoleranz.ch/fr/therapie_regimealimentaire.html) | présentation du régime par la SIGHI | [regime-sighi](../revue/regime-sighi.md) |
+| [www.jstage.jst.go.jp](https://www.jstage.jst.go.jp/article/dermatol/128/12/128_2503/_pdf/-char/ja#page=2) | Société japonaise de dermatologie, 2018, tableau 1, page 2504 | [referentiels-internationaux](../revue/referentiels-internationaux.md) |
 | [www.lib.u-tokyo.ac.jp](https://www.lib.u-tokyo.ac.jp/en/node/47386) | Ichushi-Web | [methode-de-recherche](../methode-de-recherche.md) |
 | [www.lib.unb.ca](https://www.lib.unb.ca/sites/default/files/media/documents/Databases%20covering%20research%20outputs%20from%20the%20global%20south%20AG%202024-05-03.pdf) | Garuda, Vietnam Journals Online, PakMediNet | [methode-de-recherche](../methode-de-recherche.md) |
-| [www.mastzellaktivierung.info](https://www.mastzellaktivierung.info/downloads/foodlist/SIGHI-FoodList_FR_Histamin_alphabetisch_inKategorien.pdf) | Liste détaillée en français, 29 août 2024 | [regime-sighi](../revue/regime-sighi.md) |
 | [www.mdpi.com](https://www.mdpi.com/2072-6643/15/19/4246) | Arih, 2023 | [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
 | [www.mediasphera.ru](https://www.mediasphera.ru/issues/profilakticheskaya-meditsina/2023/6/1230549482023061130) | revue de 2023 | [06-travaux-par-pays](../synthese-clinique/06-travaux-par-pays.md) |
 | [www.nature.com](https://www.nature.com/articles/s41430-018-0260-5) | Lackner, Autriche, 2019 | [04-traitements](../synthese-clinique/04-traitements.md) |

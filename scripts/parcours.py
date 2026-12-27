@@ -12,9 +12,11 @@ from urllib.parse import urlsplit
 if __package__:
     from . import veille
     from .explorer import rows
+    from .extract_sources import LINK_RE
 else:
     import veille
     from explorer import rows
+    from extract_sources import LINK_RE
 
 
 def text_fields(item, fields, label):
@@ -38,16 +40,26 @@ def check_entries(items, label, fields):
     return seen
 
 
+def check_source(value, uid):
+    try:
+        source = urlsplit(value)
+        # urlsplit ne valide le port qu’à la lecture de cet attribut.
+        _ = source.port
+    except ValueError as exc:
+        raise ValueError(f"{uid} — URL source invalide") from exc
+    if (source.scheme != "https" or not source.hostname or source.username is not None
+            or re.search(r"[\s\\]", value)):
+        raise ValueError(f"{uid} — URL source invalide")
+    return source
+
+
 def foods(path):
     items = rows(path)
     check_entries(items, path.name, "aliment categorie n unite statut moyenne conservation "
                   "preparation limites provenance source")
     for item in items:
         uid = item["id"]
-        source = urlsplit(item["source"])
-        if (source.scheme != "https" or not source.hostname or source.username is not None
-                or re.search(r"\s", item["source"])):
-            raise ValueError(f"{uid} — URL source invalide")
+        check_source(item["source"], uid)
         if item["unite"] not in ("mg/kg", "mg/L") or not re.fullmatch(r"[1-9][0-9]*", item["n"]):
             raise ValueError(f"{uid} — unité ou effectif invalide")
         item["n"] = int(item["n"])
@@ -80,7 +92,8 @@ def foods(path):
 
 def references(item, field):
     values = item.get(field)
-    if (not isinstance(values, list) or not values or not all(isinstance(v, str) for v in values)
+    if (not isinstance(values, list) or not values
+            or not all(isinstance(v, str) and v and v == v.strip() for v in values)
             or len(set(values)) != len(values)):
         raise ValueError(f"{item['id']} — liste {field} absente, invalide ou avec doublons")
     return values
@@ -140,15 +153,40 @@ def diets(root, routes, food_ids):
         check_articles(root, routes, item)
         for doc in item.get("documents", []):
             text_fields(doc, "nom version url", item["id"])
-            url = urlsplit(doc["url"])
-            if (url.scheme != "https" or not url.hostname or url.username
-                    or not url.path.endswith(".pdf") or re.search(r"\s", doc["url"])):
+            url = check_source(doc["url"], item["id"])
+            if not url.path.endswith(".pdf"):
                 raise ValueError(f"{item['id']} — document invalide")
         for example in item.get("exemples", []):
             text_fields(example, "aliment lecture", item["id"])
             if (example["aliment"] not in food_ids or type(example.get("page")) is not int
                     or example["page"] <= 0):
                 raise ValueError(f"{item['id']} — exemple ou page invalide")
+    return items
+
+
+def guidelines(root, routes):
+    items = json.loads((root / "data/referentiels.json").read_text(encoding="utf-8"))
+    check_entries(items, "référentiels", "nom type sujet sighi apport limite repere url")
+    # Les liens exacts, y compris les ancres, doivent entrer dans l’inventaire bibliographique.
+    review = "revue/referentiels-internationaux.md"
+    if routes is not None and review not in routes:
+        raise ValueError(f"Fiche non publiée {review}")
+    citations = {url for _, url in LINK_RE.findall((root / review).read_text(encoding="utf-8"))}
+    seen = set()
+    for item in items:
+        uid = item["id"]
+        references(item, "pays")
+        if type(item.get("annee")) is not int or not 1000 <= item["annee"] <= 9999:
+            raise ValueError(f"{uid} — année invalide")
+        if item["sighi"] not in {"Source SIGHI", "Liste citée", "Fiche citée", "Non citée"}:
+            raise ValueError(f"{uid} — statut SIGHI inconnu")
+        url = item["url"]
+        check_source(url, uid)
+        if url in seen:
+            raise ValueError(f"{uid} — URL répétée")
+        if url not in citations:
+            raise ValueError(f"{uid} — URL non citée dans {review}")
+        seen.add(url)
     return items
 
 
@@ -181,7 +219,8 @@ def build_tools(root: Path, routes: dict | None) -> dict:
     screening(root, watch)
     food = foods(folder / "aliments.csv")
     regimes = diets(root, routes, {row["id"] for row in food})
-    return dict(aliments=food, parcours=paths, veille=watch, regimes=regimes)
+    return dict(aliments=food, parcours=paths, veille=watch, regimes=regimes,
+                referentiels=guidelines(root, routes))
 
 
 if __name__ == "__main__":

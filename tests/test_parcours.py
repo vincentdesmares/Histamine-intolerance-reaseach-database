@@ -46,6 +46,15 @@ class ParcoursTests(unittest.TestCase):
                          exemples=[dict(aliment="a", page=2, lecture="Commentaire")])
         self.regimes = self.data / "regimes.json"
         self.regimes.write_text(json.dumps([self.diet]), encoding="utf-8")
+        self.guide = dict(id="ascia", nom="ASCIA", pays=["Australie", "Nouvelle-Zélande"],
+                          annee=2024, type="Fiche", sujet="Amines", sighi="Non citée",
+                          apport="Éviction temporaire", limite="Portée", repere="Q. 6",
+                          url="https://example.org/faq(2024).pdf#page=3")
+        self.guides = [self.guide]
+        review = "revue/referentiels-internationaux.md"
+        self.routes[review] = "revue/referentiels-internationaux/"
+        self.review = self.root / review
+        self.review.write_text(f"[Fiche]({self.guide['url']})", encoding="utf-8")
 
     def write_foods(self, *items):
         with self.csv.open("w", newline="", encoding="utf-8") as stream:
@@ -54,7 +63,8 @@ class ParcoursTests(unittest.TestCase):
             writer.writerows(items)
 
     def build(self, standalone=False):
-        for name, value in [("parcours", self.paths), ("veille", self.watch)]:
+        for name, value in [("parcours", self.paths), ("veille", self.watch),
+                            ("referentiels", self.guides)]:
             (self.data / f"{name}.json").write_text(json.dumps(value), encoding="utf-8")
         return build_tools(self.root, None if standalone else self.routes)
 
@@ -127,6 +137,36 @@ class ParcoursTests(unittest.TestCase):
                       dict(documents=[dict(nom="Source", version="1", url="javascript:invalid")])]:
             self.regimes.write_text(json.dumps([{**self.diet, **extra}]), encoding="utf-8")
             with self.assertRaises(ValueError):
+                self.build()
+
+    def test_guidelines_require_published_citations(self):
+        self.assertEqual(self.build()["referentiels"], self.guides)
+        del self.routes["revue/referentiels-internationaux.md"]
+        with self.assertRaisesRegex(ValueError, "non publiée"):
+            self.build()
+        self.assertEqual(self.build(standalone=True)["referentiels"], self.guides)
+        url = self.guide["url"]
+        for text in [url, f"[Autre page]({url.replace('page=3', 'page=2')})"]:
+            self.review.write_text(text, encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "non citée"):
+                self.build(standalone=True)
+
+    def test_invalid_guidelines(self):
+        for change in [dict(pays=[]), dict(pays="Chine"), dict(pays=["  "]),
+                       dict(pays=["Chine", "Chine"]), dict(pays=[None]),
+                       dict(annee="2024"), dict(annee=2024.0), dict(annee=999), dict(annee=10000),
+                       dict(sighi="Validée"), dict(repere=" "), dict(limite=None)]:
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                self.guides = [dict(self.guide, **change)]
+                self.build()
+        self.guides = [self.guide, dict(self.guide, id="doublon")]
+        with self.assertRaisesRegex(ValueError, "URL répétée"):
+            self.build()
+        for url in ["http://example.org", "https:///fiche", "https://nom:secret@example.org",
+                    "https://example.org:abc/guide", "https://example.org:99999/guide"]:
+            self.guides = [dict(self.guide, url=url)]
+            self.review.write_text(f"[Lien]({url})", encoding="utf-8")
+            with self.subTest(url=url), self.assertRaisesRegex(ValueError, "URL source invalide"):
                 self.build()
 
     def test_screening_is_independent_of_collection(self):

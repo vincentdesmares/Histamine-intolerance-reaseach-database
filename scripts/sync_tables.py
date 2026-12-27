@@ -129,7 +129,9 @@ def build_dashboard(root: Path) -> str:
         "",
         "On peut aussi télécharger les [teneurs en histamine](../data/aliments.csv) et lire les "
         "[limites des données alimentaires](../revue/alimentation-v2.md). Le [régime SIGHI](../revue/regime-sighi.md) "
-        "illustre la différence entre compatibilité et teneur mesurée. Le [journal de tri](../revue/tri-veille.tsv) "
+        "illustre la différence entre compatibilité et teneur mesurée. Les [référentiels par pays](../data/referentiels.json) "
+        "renvoient aux documents de la [synthèse internationale](../revue/referentiels-internationaux.md). "
+        "Le [journal de tri](../revue/tri-veille.tsv) "
         "documente les décisions sur les [références de veille](../data/veille.json).",
         "",
         "## 1. Études clés",

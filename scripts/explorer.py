@@ -20,6 +20,7 @@ GROUPS = {
 # Quelques introductions dépendent des chapitres précédents ou commencent par
 # un tableau. Donner à ces fiches un résumé compréhensible hors contexte.
 SUMMARIES = {
+    "referentiels-internationaux.md": "Qui cite la SIGHI ? Du protocole australien RPAH aux guides asiatiques sur l’urticaire, que peut-on en déduire sur les intolérances ?",
     "regime-sighi.md": "Comment lire les notes de compatibilité de la SIGHI et les comparer aux teneurs mesurées ? Accès aux deux documents en français.",
     "veille-alimentation.md": "Le premier tri de la veille identifie six publications à approfondir et quatre essais à suivre. Que peut-on en conclure sur les régimes ?",
     "migraine-hormones.md": "Le repas précède-t-il les premiers signes de la migraine ? Que nous apprennent le cycle et la grossesse sur les marqueurs sanguins ?",

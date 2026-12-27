@@ -132,48 +132,103 @@ function createTools(data, articles, normalize) {
     }
   }
 
+  // La recherche garde le document sélectionné tant qu’il reste dans les résultats.
+  function picker(id, {key, route, rows, noun, defaultId, include, label, describe}) {
+    const list = $("#" + key + "-list"), detail = $("#" + key + "-detail");
+    const filters = $("#panel .tool-filters");
+    const clear = $("#" + key + "-reset");
+    const fields = [...filters.querySelectorAll("input,select")];
+    const reset = () => fields.forEach(field => field.value = "");
+    function render(identifier, filtered) {
+      let results = rows.filter(include);
+      // Un lien direct ou un retour dans l’historique a priorité sur les filtres locaux.
+      if (!filtered && byId(rows,identifier) && !byId(results,identifier)) {
+        reset();
+        results = rows;
+      }
+      if (clear) clear.hidden = !fields.some(field => field.value);
+      const selected = byId(results,identifier) || byId(results,defaultId) || results[0];
+      if (filtered) history.replaceState(null, "", "#" + route + (selected ? "/" + selected.id : ""));
+      $("#" + key + "-count").textContent = count(results.length,noun);
+      list.innerHTML = results.map(row => `
+        <a href="#${route}/${row.id}" aria-current="${row === selected}">${label(row)}</a>`).join("");
+      list.hidden = detail.hidden = !selected;
+      if (!selected) {
+        detail.replaceChildren();
+        return;
+      }
+      describe(selected);
+      const link = list.querySelector('[aria-current="true"]');
+      if (link.offsetTop < list.scrollTop || link.offsetTop + link.clientHeight > list.scrollTop + list.clientHeight) {
+        list.scrollTop = link.offsetTop - list.clientHeight / 3;
+      }
+      if (!filtered && identifier) link.focus({preventScroll:true});
+    }
+    filters.oninput = () => render(list.querySelector('[aria-current="true"]')?.hash.split("/")[1],true);
+    if (clear) clear.onclick = () => {
+      reset();
+      render(null,true);
+      filters.querySelector("input").focus();
+    };
+    render(id,false);
+  }
+
+  const uniqueChoices = (values, labels = {}) => [...new Set(values)].sort((a,b) => a.localeCompare(b,"fr"))
+    .map(v => [v,labels[v] || v]);
+
   function foods(id) {
     const rows = data.aliments;
     if (!$("#food-list")) {
-      const categories = [...new Set(rows.map(f => f.categorie))].sort((a,b) => a.localeCompare(b,"fr"));
       panel.innerHTML = `<div class="tool-filters">${search("food-search","Rechercher un aliment…")}
-        ${filter("food-category","Toutes les catégories",categories.map(c => [c,c]))}
+        ${filter("food-category","Toutes les catégories",uniqueChoices(rows.map(f => f.categorie)))}
         ${filter("food-status","Tous les résultats",Object.entries(foodStatus))}</div>
         <div class="tally"><span id="food-count" role="status"></span>${download("data/aliments.csv","Données CSV")}</div>
-        <div class="duo foods-view"><div id="food-list"></div><div class="sheet" id="food-detail" aria-live="polite"></div></div>`;
-      $("#food-search").oninput = $("#food-status").onchange = $("#food-category").onchange = () => {
-        const current = $("#food-list a[aria-current=true]")?.hash.split("/")[1];
-        render(current, true);
-      };
+        <div class="duo foods-view"><div class="picker-list" id="food-list"></div><div class="sheet" id="food-detail" aria-live="polite"></div></div>`;
     }
-    function render(identifier, filtered) {
-      const category = $("#food-category").value, status = $("#food-status").value;
-      let list = rows.filter(f => (!category || f.categorie === category) && (!status || f.statut === status)
-        && matches("#food-search",f.aliment,f.id));
-      if (!filtered && identifier && byId(rows,identifier) && !byId(list,identifier)) {
-        $("#food-search").value = $("#food-category").value = $("#food-status").value = "";
-        list = rows;
+    const category = $("#food-category"), status = $("#food-status");
+    picker(id, {
+      key:"food", route:"aliments", rows, noun:"aliment", defaultId:"fromage",
+      include:f => (!category.value || f.categorie === category.value) && (!status.value || f.statut === status.value)
+        && matches("#food-search",f.aliment,f.id),
+      label:f => `<strong>${esc(f.aliment)}</strong>
+        <span>${f.statut === "mesure" ? "Moy. " + number(f.moyenne) + " " + f.unite : foodStatus[f.statut]}</span>`,
+      describe:foodDetail
+    });
+  }
+
+  function guidelines(id) {
+    const rows = data.referentiels;
+    if (!$("#ref-list")) {
+      panel.innerHTML = `<div class="tool-filters" id="ref-filters">
+        ${search("ref-search","Rechercher…")}
+        ${filter("ref-country","Tous les pays",uniqueChoices(rows.flatMap(r => r.pays)))}
+        ${filter("ref-subject","Tous les sujets",uniqueChoices(rows.map(r => r.sujet),{"Intolérances alimentaires":"Intolérances"}))}
+        ${filter("ref-mention","Mention SIGHI",[["cite","Cite la SIGHI"],["Source SIGHI","Source SIGHI"],["Non citée","SIGHI non citée"]])}
+        </div><div class="tally"><span id="ref-count" role="status"></span>
+          <button type="button" id="ref-reset">Effacer les filtres</button>
+          ${download("data/referentiels.json","Données JSON")}</div>
+        <div class="duo foods-view"><div class="picker-list" id="ref-list"></div>
+          <div class="sheet" id="ref-detail" aria-live="polite"></div></div>`;
+    }
+    const country = $("#ref-country"), subject = $("#ref-subject"), mention = $("#ref-mention");
+    const cites = r => ["Liste citée","Fiche citée"].includes(r.sighi);
+    picker(id, {
+      key:"ref", route:"referentiels", rows, noun:"document",
+      include:r => (!country.value || r.pays.includes(country.value)) && (!subject.value || r.sujet === subject.value)
+        && (!mention.value || (mention.value === "cite" ? cites(r) : r.sighi === mention.value))
+        && matches("#ref-search",r.nom,r.type,r.sujet,r.pays.join(" "),r.annee,r.apport,r.limite),
+      label:r => `<strong>${esc(r.nom)}</strong><span>${esc(r.pays.join(" · "))} · ${r.annee}</span>`,
+      describe:r => {
+        const diet = byId(data.regimes, cites(r) ? "sighi" : r.id);
+        $("#ref-detail").innerHTML = `<p class="tag">${esc(r.pays.join(" · "))} · ${r.annee} · ${esc(r.type)}</p>
+          <h2>${esc(r.nom)}</h2>
+          <div class="source-role">${esc(r.sujet)}<span>${r.sighi === "Source SIGHI" ? r.sighi : "SIGHI · " + esc(r.sighi)}</span></div>
+          <p>${esc(r.apport)}</p><p class="caution">${esc(r.limite)}</p>
+          <a class="next" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Source originale · ${esc(r.repere)} ${icon("link")}</a>
+          ${diet ? `<div><a class="next" href="#regimes/${diet.id}">${esc(diet.nom)} ${icon("arrow")}</a></div>` : ""}
+          ${references(["revue/referentiels-internationaux.md"])}`;
       }
-      const selected = byId(list, identifier) || byId(list, "fromage") || list[0];
-      if (filtered) history.replaceState(null, "", selected ? "#aliments/" + selected.id : "#aliments");
-      $("#food-count").textContent = count(list.length,"aliment");
-      $("#food-list").innerHTML = list.map(f => `
-        <a href="#aliments/${f.id}" aria-current="${f === selected}">
-          <strong>${esc(f.aliment)}</strong>
-          <span>${f.statut === "mesure" ? "Moy. " + number(f.moyenne) + " " + f.unite : foodStatus[f.statut]}</span>
-        </a>`).join("");
-      $("#food-detail").hidden = !selected;
-      if (selected) {
-        foodDetail(selected);
-        const link = $("#food-list a[aria-current=true]");
-        const parent = $("#food-list");
-        if (link.offsetTop < parent.scrollTop || link.offsetTop + link.clientHeight > parent.scrollTop + parent.clientHeight) {
-          parent.scrollTop = link.offsetTop - parent.clientHeight / 3;
-        }
-        if (!filtered && identifier) link.focus({preventScroll:true});
-      } else $("#food-detail").replaceChildren();
-    }
-    render(id, false);
+    });
   }
 
   function diets(id) {
@@ -205,6 +260,7 @@ function createTools(data, articles, normalize) {
       <p>${esc(diet.repere)}</p>
       <p class="caution">${esc(diet.limite)}</p>
       ${examples ? `<h3>Comparer avec les teneurs mesurées</h3><div class="diet-examples">${examples}</div>` : ""}
+      ${byId(data.referentiels,diet.id) ? `<a class="next" href="#referentiels/${diet.id}">Situer cette source parmi les référentiels ${icon("arrow")}</a>` : ""}
       ${references(diet.fiches)}`;
   }
 
@@ -352,6 +408,7 @@ function createTools(data, articles, normalize) {
     carte:["Carte des mécanismes","Sélectionnez un élément pour suivre ses liens avec l’histamine. Les flèches décrivent des rôles biologiques ou des hypothèses. Elles ne prédisent pas vos symptômes.", map],
     aliments:["Histamine dans les aliments",`Explorez ${data.aliments.length} catégories de produits analysés en Espagne. Les concentrations varient d’un échantillon à l’autre. Aucune valeur ne détermine ce que vous pouvez manger.`, foods],
     regimes:["Régimes alimentaires","Les listes de compatibilité et les analyses alimentaires répondent à des questions différentes. Ces repères ne prescrivent aucun régime.", diets],
+    referentiels:["Référentiels internationaux","Explorez les guides et études par pays. Citer la liste SIGHI ne suffit pas à valider ses notes de tolérance.", guidelines],
     hypotheses:["Comparer deux hypothèses","Choisissez deux pistes pour confronter les résultats et leurs limites. Plusieurs mécanismes peuvent coexister. La comparaison ne donne pas de probabilité individuelle.", compare],
     symptomes:["Explorer les symptômes","Choisissez une situation pour préparer une consultation. Cet outil ne pose aucun diagnostic et n’enregistre pas votre sélection.", symptoms],
     chronologie:["Chronologie des études","Parcourez une sélection de travaux par année de publication. Ouvrez une étude pour voir les limites, la population et les sources.", timeline],
@@ -370,7 +427,7 @@ function createTools(data, articles, normalize) {
     $("#home").hidden = $("#browse").hidden = true;
     $$(".bar [data-nav]").forEach(a => a.removeAttribute("aria-current"));
     $('[data-nav="outils"]').setAttribute("aria-current","page");
-    const section = page === "regimes" ? "aliments" : page;
+    const section = ["regimes","referentiels"].includes(page) ? "aliments" : page;
     $("#food-tabs").hidden = section !== "aliments";
     $$("#food-tabs a").forEach(a => {
       if (a.hash.split("/")[0] === "#" + page) a.setAttribute("aria-current","page");

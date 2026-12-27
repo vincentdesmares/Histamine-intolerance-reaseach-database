@@ -1,0 +1,244 @@
+[
+  {
+    "id": "rpah",
+    "nom": "Royal Prince Alfred Hospital (RPAH)",
+    "pays": [
+      "Australie"
+    ],
+    "annee": 2026,
+    "type": "Protocole hospitalier",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "À Sydney, l’équipe étudie plusieurs familles de substances alimentaires, dont les amines, les salicylates, le glutamate et des additifs. En 48 ans, elle a recueilli les dossiers de 14 119 participants.",
+    "limite": "Près de la moitié des participants ont été perdus de vue dès la phase d’éviction (48,5 %). Les amines testées en aveugle étaient la tyramine et la β-phényléthylamine. L’effet propre de l’histamine reste inconnu.",
+    "repere": "Résultats et annexe C, tableau A1",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13666893/"
+  },
+  {
+    "id": "sighi",
+    "nom": "Liste de tolérance SIGHI",
+    "pays": [
+      "Suisse"
+    ],
+    "annee": 2024,
+    "type": "Guide associatif",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Source SIGHI",
+    "apport": "La Communauté suisse d’intérêts pour l’intolérance à l’histamine classe des ingrédients de 0 à 3 selon la tolérance rapportée. La préparation, la quantité et la fraîcheur comptent.",
+    "limite": "Une note ne renseigne ni sur la concentration en histamine ni sur la probabilité individuelle d’une réaction. La liste seule ne suffit pas pour conduire un régime.",
+    "repere": "Liste française, p. 1 à 3",
+    "url": "https://www.mastzellaktivierung.info/downloads/foodlist/SIGHI-FoodList_FR_Histamin_alphabetisch_inKategorien.pdf"
+  },
+  {
+    "id": "urticaire",
+    "nom": "Guide international de l’urticaire",
+    "pays": [
+      "International"
+    ],
+    "annee": 2026,
+    "type": "Recommandation clinique",
+    "sujet": "Urticaire",
+    "sighi": "Non citée",
+    "apport": "Des représentants de 59 pays ont participé à ce guide. Pour certains patients atteints d’urticaire chronique spontanée, les auteurs envisagent un essai alimentaire pauvre en histamine à visée diagnostique, généralement deux à trois semaines.",
+    "limite": "Le guide met en garde contre le surdiagnostic d’intolérance et les retards de traitement. Cette durée se rapporte à l’urticaire chronique spontanée.",
+    "repere": "Section 4.2.3",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13466004/#all70210-sec-0016"
+  },
+  {
+    "id": "ascia",
+    "nom": "Société d’allergologie et d’immunologie clinique (ASCIA)",
+    "pays": [
+      "Australie",
+      "Nouvelle-Zélande"
+    ],
+    "annee": 2024,
+    "type": "Information des patients",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "L’ASCIA classe l’histamine parmi les amines vasoactives. Elle décrit une éviction temporaire encadrée puis, en cas d’amélioration, une réintroduction contrôlée.",
+    "limite": "La société conseille d’explorer les autres causes avant de restreindre les amines. Cette fiche porte sur plusieurs intolérances.",
+    "repere": "Questions 4 et 6, p. 2 et 3",
+    "url": "https://allergy.org.au/wp-content/uploads/pc/ASCIA_PC_Food_intolerance_FAQ_2024.pdf"
+  },
+  {
+    "id": "healthdirect",
+    "nom": "Healthdirect Australia",
+    "pays": [
+      "Australie"
+    ],
+    "annee": 2025,
+    "type": "Information des patients",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "Le portail public cite le régime pauvre en histamine. Il présente l’ajustement des quantités à la tolérance avec l’aide d’un diététicien.",
+    "limite": "La fiche présente plusieurs exemples de régimes sans comparer leur efficacité ni classer les aliments.",
+    "repere": "Rubrique sur le traitement",
+    "url": "https://www.healthdirect.gov.au/conditions/allergies/food-intolerance-and-testing#treated"
+  },
+  {
+    "id": "chine-consensus",
+    "nom": "Consensus chinois sur l’urticaire chronique spontanée",
+    "pays": [
+      "Chine"
+    ],
+    "annee": 2023,
+    "type": "Consensus d’experts",
+    "sujet": "Urticaire",
+    "sighi": "Non citée",
+    "apport": "Deux sociétés chinoises de dermatologie citent les repas riches en histamine parmi les déclencheurs possibles de l’urticaire chronique spontanée.",
+    "limite": "Un déclencheur possible ne suffit pas à diagnostiquer une intolérance à l’histamine ingérée.",
+    "repere": "Section I, p. 490",
+    "url": "https://doi.org/10.35541/cjd.20230004"
+  },
+  {
+    "id": "chine-guide",
+    "nom": "Guide chinois de prise en charge de l’urticaire",
+    "pays": [
+      "Chine"
+    ],
+    "annee": 2022,
+    "type": "Recommandation clinique",
+    "sujet": "Urticaire",
+    "sighi": "Non citée",
+    "apport": "En cas de lien suspecté entre alimentation et urticaire, le guide propose un journal alimentaire pour repérer les déclencheurs.",
+    "limite": "Le guide déconseille d’écarter des aliments à l’aveugle. Un lien temporel ne suffit pas à établir la cause.",
+    "repere": "Prise en charge, p. 1045",
+    "url": "https://doi.org/10.35541/cjd.20220609"
+  },
+  {
+    "id": "zhao",
+    "nom": "Revue de Zhao et coll. sur l’intolérance à l’histamine",
+    "pays": [
+      "Chine"
+    ],
+    "annee": 2022,
+    "type": "Revue narrative",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "L’équipe de Suzhou relève que les listes d’éviction divergent sur beaucoup d’aliments. Les aliments fermentés font plus souvent l’objet d’un accord.",
+    "limite": "Cette synthèse universitaire ne constitue pas une recommandation nationale. Elle ne mesure pas la capacité des listes à prédire les symptômes.",
+    "repere": "Section 7.2",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8945898/#sec7dot2-biomolecules-12-00454"
+  },
+  {
+    "id": "japon",
+    "nom": "Société japonaise de dermatologie",
+    "pays": [
+      "Japon"
+    ],
+    "annee": 2018,
+    "type": "Recommandation clinique",
+    "sujet": "Urticaire",
+    "sighi": "Non citée",
+    "apport": "Le tableau des facteurs impliqués dans l’urticaire mentionne l’histamine des aliments parmi les déclencheurs directs possibles.",
+    "limite": "Ce tableau décrit des facteurs déclenchants. Il ne fournit ni liste de tolérance ni seuil individuel.",
+    "repere": "Tableau 1, p. 2504",
+    "url": "https://www.jstage.jst.go.jp/article/dermatol/128/12/128_2503/_pdf/-char/ja#page=2"
+  },
+  {
+    "id": "inde",
+    "nom": "Skin Allergy Research Society",
+    "pays": [
+      "Inde"
+    ],
+    "annee": 2022,
+    "type": "Recommandation clinique",
+    "sujet": "Urticaire",
+    "sighi": "Non citée",
+    "apport": "La société indienne déconseille les évictions systématiques dans l’urticaire chronique. Elle invite à rechercher un lien plausible entre les aliments et les symptômes.",
+    "limite": "La discussion d’un régime adapté chez certains patients ne permet pas de généraliser une liste d’aliments à exclure.",
+    "repere": "Rubrique « Role of diet »",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10043650/#sec3-7"
+  },
+  {
+    "id": "afsa",
+    "nom": "Allergy Foundation of South Africa",
+    "pays": [
+      "Afrique du Sud"
+    ],
+    "annee": 2020,
+    "type": "Information des patients",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "La fondation décrit les réactions aux amines alimentaires et prend l’exemple de l’intoxication par l’histamine du poisson.",
+    "limite": "Une intoxication peut aussi toucher des personnes sans intolérance connue. Elle ne permet pas d’estimer une tolérance individuelle.",
+    "repere": "Rubrique sur les composés naturels, point 3",
+    "url": "https://www.allergyfoundation.co.za/intolerance/food-intolerance/"
+  },
+  {
+    "id": "asbai",
+    "nom": "Sociétés brésiliennes d’allergologie et de pédiatrie (ASBAI et SBP)",
+    "pays": [
+      "Brésil"
+    ],
+    "annee": 2025,
+    "type": "Prise de position",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "Le tableau des diagnostics à distinguer d’une allergie alimentaire sépare l’intoxication par le poisson des intolérances pharmacologiques. Il cite l’histamine dans les deux contextes.",
+    "limite": "Les exemples alimentaires illustrent des mécanismes possibles. Ils ne constituent pas une prescription d’éviction.",
+    "repere": "Tableau 9, p. 40 et 41",
+    "url": "https://aaai-asbai.org.br/article/10.5935/2526-5393.20250003/pdf/aaai-9-1-5.pdf#page=37"
+  },
+  {
+    "id": "soins-domicile",
+    "nom": "Guide de soins à domicile dans l’EM/SFC sévère",
+    "pays": [
+      "Autriche",
+      "Allemagne"
+    ],
+    "annee": 2026,
+    "type": "Avis d’experts",
+    "sujet": "Soins à domicile",
+    "sighi": "Liste citée",
+    "apport": "Dans un guide consacré à l’encéphalomyélite myalgique ou syndrome de fatigue chronique, les auteurs citent la liste SIGHI de 2024 pour aider au choix des aliments en cas d’intolérance à l’histamine.",
+    "limite": "Cet usage pratique ne renseigne pas sur les réactions observées pour chaque note de la liste.",
+    "repere": "Aides pratiques, référence 31",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13447341/#Sec25"
+  },
+  {
+    "id": "amines-vegetales",
+    "nom": "Amines dans les aliments végétaux",
+    "pays": [
+      "Espagne"
+    ],
+    "annee": 2018,
+    "type": "Revue de la littérature",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Fiche citée",
+    "apport": "Les auteurs incluent une fiche d’éviction de la SIGHI parmi huit références décrivant des régimes pauvres en histamine. Ils examinent les teneurs en amines de produits végétaux.",
+    "limite": "Les dosages portent sur les aliments. Les chercheurs ont consulté la fiche en 2018, avant la publication de la liste détaillée de 2024.",
+    "repere": "Tableau 4 et référence 8",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6306728/#B8-foods-07-00205"
+  },
+  {
+    "id": "kapat",
+    "nom": "Essai pédiatrique de Kapat et coll.",
+    "pays": [
+      "Inde"
+    ],
+    "annee": 2025,
+    "type": "Essai randomisé",
+    "sujet": "Urticaire",
+    "sighi": "Non citée",
+    "apport": "Les chercheurs ont comparé le traitement habituel seul ou associé à un régime limitant l’histamine et les pseudo-allergènes chez 140 enfants. La liste tenait compte des habitudes de l’est de l’Inde.",
+    "limite": "À six semaines, l’écart entre groupes n’était pas statistiquement significatif. L’essai ouvert ne permet pas d’isoler l’effet de l’histamine.",
+    "repere": "Tableaux 1 et 5",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12347017/"
+  },
+  {
+    "id": "son",
+    "nom": "Menus hospitaliers de Son et coll.",
+    "pays": [
+      "Corée du Sud"
+    ],
+    "annee": 2018,
+    "type": "Étude avant et après",
+    "sujet": "Urticaire",
+    "sighi": "Non citée",
+    "apport": "Un service de nutrition a préparé des menus adaptés aux habitudes locales. Les chercheurs ont suivi 22 adultes pendant quatre semaines et observé une diminution de l’activité de l’urticaire.",
+    "limite": "Le traitement antihistaminique a été maintenu. Sans groupe témoin, on ignore la part de l’amélioration attribuable au régime.",
+    "repere": "Méthodes et résultats",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5839887/"
+  }
+]

@@ -33,6 +33,10 @@ La recherche clinique trouvée vient presque toute d’Europe. Les équipes ne s
 
 En chinois, japonais, arabe et persan, les recherches du 22 décembre 2026 sur OpenAlex, PubMed et le web n’ont donné aucune étude clinique originale. Les travaux de ces pays trouvés ici sont publiés en anglais. Les bases nationales (CNKI, Ichushi, SID) n’ont pas été interrogées : cette absence n’est pas une preuve.
 
+## Guides cliniques et protocoles hospitaliers
+
+La [revue complémentaire des référentiels internationaux](../revue/referentiels-internationaux.md) inclut des guides en chinois et en japonais, les recommandations australiennes et néo-zélandaises sur les amines et le protocole RPAH de Sydney. Elle distingue les documents qui citent la SIGHI de ceux qui évoquent plus largement l’alimentation.
+
 ---
 
 Précédent : [Alimentation : où est vraiment l’histamine](05-alimentation.md)\
