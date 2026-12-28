@@ -8,6 +8,7 @@
     "limite": "La capacité des notes à prédire une réaction individuelle reste inconnue. Une note de 0 ne garantit pas l’absence d’allergie.",
     "fiches": [
       "revue/regime-sighi.md",
+      "revue/referentiels-internationaux.md",
       "revue/veille-alimentation.md"
     ],
     "documents": [
@@ -51,6 +52,18 @@
     ]
   },
   {
+    "id": "rpah",
+    "nom": "Protocole RPAH",
+    "nature": "Royal Prince Alfred Hospital · Sydney",
+    "principe": "L’équipe australienne étudie les réactions aux amines, aux salicylates, au glutamate et à des additifs. Elle cherche à identifier les déclencheurs propres à chaque personne.",
+    "repere": "Parmi 14 119 personnes, 47,1 % ont rapporté une nette amélioration après la première phase et 48,5 % ont été perdues de vue. L’évolution de près de la moitié du groupe reste donc inconnue.",
+    "limite": "Plusieurs composants du menu changeaient ensemble. Les tests en double aveugle sur les amines portaient sur la tyramine et la β-phényléthylamine. Ils ne permettent pas de conclure sur l’histamine ou les notes SIGHI.",
+    "fiches": [
+      "revue/referentiels-internationaux.md",
+      "revue/alimentation-v2.md"
+    ]
+  },
+  {
     "id": "histamine",
     "nom": "Régime pauvre en histamine",
     "nature": "Comparaison alimentaire en Suède",
@@ -59,6 +72,7 @@
     "limite": "Les participants connaissaient le menu. Plusieurs ingrédients changeaient simultanément. Ce résultat ne valide pas une liste de compatibilité précise.",
     "fiches": [
       "revue/alimentation-v2.md",
+      "revue/referentiels-internationaux.md",
       "synthese-clinique/05-alimentation.md"
     ]
   },
@@ -83,6 +97,7 @@
     "limite": "Cette comparaison ne permet pas d’isoler l’effet de l’histamine ni d’en déduire une conduite individuelle chez l’enfant.",
     "fiches": [
       "revue/alimentation-v2.md",
+      "revue/referentiels-internationaux.md",
       "revue/veille-alimentation.md"
     ]
   }

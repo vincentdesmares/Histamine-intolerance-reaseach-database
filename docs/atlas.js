@@ -76,11 +76,11 @@ else {
 function explore(data) {
   const topics = [
     ["diagnostic", "Diagnostic", ["s01","s02","s03","revue/fiabilite-dao.md","revue/allergie-attentes.md","d04","d17","d14","d11"]],
-    ["alimentation", "Alimentation", ["s05","revue/regime-sighi.md","revue/alimentation-v2.md","revue/veille-alimentation.md","revue/allergie-attentes.md","s04","d06","d07","d12","d16"]],
+    ["alimentation", "Alimentation", ["s05","revue/regime-sighi.md","revue/referentiels-internationaux.md","revue/alimentation-v2.md","revue/veille-alimentation.md","revue/allergie-attentes.md","s04","d06","d07","d12","d16"]],
     ["traitements", "Traitements", ["s04","revue/dao-orale.md","d20","s07","d18"]],
     ["mecanismes", "Mécanismes", ["d02","revue/migraine-hormones.md","d03","d07","d08","d09","d10","d12","d13","d15"]],
     ["genetique", "Génétique", ["d05","d11","d06","d04"]],
-    ["recherche", "Recherche", ["d01","revue/veille-alimentation.md","revue/fiabilite-dao.md","revue/migraine-hormones.md","revue/alimentation-v2.md","revue/allergie-attentes.md","s06","s07","d18","d19","d21","d22","d23","d24","revue/README.md","methode-de-recherche.md"]]
+    ["recherche", "Recherche", ["d01","revue/referentiels-internationaux.md","revue/veille-alimentation.md","revue/fiabilite-dao.md","revue/migraine-hormones.md","revue/alimentation-v2.md","revue/allergie-attentes.md","s06","s07","d18","d19","d21","d22","d23","d24","revue/README.md","methode-de-recherche.md"]]
   ];
   const types = {
     fiches: ["Fiches", "Toutes les fiches", "Retrouvez la synthèse clinique, le dossier de recherche et les documents de méthode.", data.articles],
@@ -94,7 +94,12 @@ function explore(data) {
       id: "regime-" + diet.id, title: diet.nom, group: diet.nature, url: "#regimes/" + diet.id,
       excerpt: diet.principe, text: diet.repere + " " + diet.limite
     })))],
-    recherche: ["Recherche", "Recherche", "Recherchez dans les fiches, les études, les essais, les conclusions, les aliments et les régimes."],
+    referentiels: ["Référentiels", "Référentiels internationaux", "", data.referentiels.map(doc => ({
+      id: "ref-" + doc.id, title: doc.nom, group: doc.pays.join(" · ") + " · " + doc.annee,
+      url: "#referentiels/" + doc.id, excerpt: doc.apport,
+      text: [doc.type,doc.sujet,doc.sighi === "Non citée" ? "" : "SIGHI",doc.limite].join(" ")
+    }))],
+    recherche: ["Recherche", "Recherche", "Recherchez dans les fiches, les études, les essais, les conclusions, les aliments, les régimes et les référentiels."],
     favoris: ["Favoris", "Mes favoris", "Votre sélection est enregistrée uniquement dans ce navigateur."]
   };
   const status = {
@@ -156,10 +161,11 @@ function explore(data) {
     const end = item.text.indexOf(" ", pos + 105);
     return (start ? "…" : "") + (end < 0 ? item.text.slice(start) : item.text.slice(start, end) + "…");
   }
+  const hasDialog = kind => ["etudes","essais","conclusions"].includes(kind);
   function result(item, mixed = false, words = []) {
     const excerpt = snippet(item, words);
     const title = esc(item.title);
-    const href = ["fiches","aliments"].includes(item.kind) ? item.url : "#" + item.kind + "/" + item.id;
+    const href = hasDialog(item.kind) ? "#" + item.kind + "/" + item.id : item.url;
     const label = mixed ? types[item.kind][0] + " · " + item.group : item.group;
     return `<div class="result">
       <a href="${esc(href)}"><span class="tag">${esc(label)}</span><strong>${title}</strong>
@@ -297,7 +303,7 @@ function explore(data) {
   function route(event) {
     const [page, id] = location.hash.slice(1).split("/");
     const item = byId.get(id);
-    if (item && page === item.kind && !["fiches","aliments"].includes(page)) {
+    if (item && page === item.kind && hasDialog(page)) {
       returnTo = event ? new URL(event.oldURL).hash : null;
       if (returnTo == null) browse(page);
       detail(item);

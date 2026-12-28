@@ -26,6 +26,7 @@ extra:
     - data/parcours.json
     - data/aliments.csv
     - data/regimes.json
+    - data/referentiels.json
     - revue/tri-veille.tsv
     - data/veille.json
     - revue/requetes-dosages.json
@@ -112,6 +113,7 @@ nav:
   - Méthode: methode-de-recherche.md
   - Questions cliniques:
       - Régime SIGHI et listes alimentaires: revue/regime-sighi.md
+      - Référentiels internationaux et alimentation: revue/referentiels-internationaux.md
       - Veille sur les régimes et les essais: revue/veille-alimentation.md
       - Histamine, FODMAP et évictions: revue/alimentation-v2.md
       - Migraine, cycle et grossesse: revue/migraine-hormones.md

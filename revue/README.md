@@ -2,6 +2,10 @@
 
 Chaque contrôle porte sur une version précise du texte et sur les sources consultées. Il aide à repérer les chiffres inexacts et les conclusions qui dépassent ce que l’étude permet d’affirmer. La relecture a été faite avec des IA, sans validation médicale.
 
+## Référentiels internationaux du 26 décembre 2026
+
+La [synthèse sur les référentiels alimentaires](referentiels-internationaux.md) compare les usages de la SIGHI, le protocole australien du Royal Prince Alfred Hospital et les recommandations sur l’urticaire. Le [répertoire par pays](../data/referentiels.json) indique la nature et les limites de chaque document, ainsi que le passage à consulter.
+
 ## Questions cliniques du 25 décembre 2026
 
 La [fiche sur le régime SIGHI](regime-sighi.md) compare les documents officiels aux analyses alimentaires. Le [bilan de veille](veille-alimentation.md) examine six publications et quatre essais. Le [journal de tri](tri-veille.tsv) indique la portée de lecture et le motif retenu pour chacune des 53 notices initiales.

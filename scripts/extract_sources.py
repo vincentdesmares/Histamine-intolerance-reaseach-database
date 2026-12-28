@@ -86,7 +86,7 @@ def collect(root: Path, index: dict[str, dict]) -> list[dict]:
     # Les historiques de vérification et les résultats de veille restent à part.
     paths.extend(root / "revue" / name for name in (
         "alimentation-v2.md", "allergie-attentes.md", "fiabilite-dao.md", "migraine-hormones.md",
-        "regime-sighi.md", "veille-alimentation.md",
+        "referentiels-internationaux.md", "regime-sighi.md", "veille-alimentation.md",
     ))
     for path in paths:
         if not path.is_file():

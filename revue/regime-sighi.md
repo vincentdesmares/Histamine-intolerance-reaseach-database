@@ -16,6 +16,12 @@ La Communauté suisse d’intérêts pour l’intolérance à l’histamine (SIG
 
 Les documents sont publiés par la SIGHI sur [www.histaminintoleranz.ch](https://www.histaminintoleranz.ch/fr/telechargements.html) et [www.mastzellaktivierung.info](https://www.mastzellaktivierung.info/fr/telechargements.html#listealiments). Les dates sont celles des PDF consultés. L’association peut remplacer le document à la même adresse. L’Atlas renvoie aux originaux hébergés par la SIGHI.
 
+## Qui s’appuie sur la liste ?
+
+Un [avis d’experts sur les soins à domicile](https://pmc.ncbi.nlm.nih.gov/articles/PMC13447341/#Sec25) cite la liste de 2024 comme aide possible au choix des aliments en cas d’intolérance à l’histamine. Une [étude espagnole sur les amines des végétaux](https://pmc.ncbi.nlm.nih.gov/articles/PMC6306728/#B8-foods-07-00205) se réfère à une fiche antérieure. Ces deux usages documentent le rôle pratique de la SIGHI. Aucun des deux ne mesure la fréquence des réactions pour chaque note.
+
+La [revue internationale du 26 décembre](referentiels-internationaux.md) compare ces usages au protocole australien RPAH et aux recommandations sur l’urticaire. L’absence de citation de la SIGHI dans un guide ne renseigne pas sur son utilisation par l’ensemble des professionnels d’un pays.
+
 ## Comment interpréter la note ?
 
 Dans la liste détaillée, **0 à 3 indique une difficulté de tolérance croissante selon la SIGHI**. Une note de 2 ne signifie ni 2 mg d’histamine ni un risque deux fois plus élevé. Le point d’interrogation signale des informations insuffisantes ou discordantes. Le tiret indique qu’une réponse générale est difficile. Une note de 0 ne garantit pas l’absence de réaction, en particulier en cas d’allergie.

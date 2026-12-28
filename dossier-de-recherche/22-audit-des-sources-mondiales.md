@@ -114,6 +114,10 @@ Ce qu’il faudrait pour fermer ce qui reste ouvert tient en une phrase : un acc
 
 Le chevauchement entre bases ne garantit pas la couverture des essais, en particulier des résultats non indexés et des publications sans identifiant de registre. Cette recherche ne permet pas de chiffrer le risque d’avoir manqué un essai important. Voir la [relecture du 24 décembre](../revue/2026-12-24-relecture.md).
 
+## Complément sur les référentiels alimentaires
+
+Cet audit couvrait surtout les agences de sécurité alimentaire, les registres et les prépublications. Une [recherche complémentaire par pays](../revue/referentiels-internationaux.md) examine aussi les guides de sociétés savantes, les portails publics et les protocoles hospitaliers. Elle distingue les intolérances alimentaires, l’intoxication par l’histamine et l’urticaire chronique.
+
 ---
 
 Précédent : [Comment tester ces hypothèses chez l’humain](21-experience-proposee.md)\
