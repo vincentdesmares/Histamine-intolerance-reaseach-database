@@ -240,5 +240,490 @@
     "limite": "Le traitement antihistaminique a été maintenu. Sans groupe témoin, on ignore la part de l’amélioration attribuable au régime.",
     "repere": "Méthodes et résultats",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5839887/"
+  },
+  {
+    "id": "fuchs",
+    "nom": "Revue de Martin Fuchs sur l’intolérance à l’histamine",
+    "pays": [
+      "Tchéquie"
+    ],
+    "annee": 2024,
+    "type": "Revue narrative",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Liste citée",
+    "apport": "Fuchs cite la traduction tchèque de la liste suisse de 2021. Selon lui, les restrictions strictes de cette liste visent les troubles de l’activation mastocytaire et ne devraient pas être transposées telles quelles à l’intolérance à l’histamine.",
+    "limite": "Le texte discute les indications du régime. Il ne teste pas les notes de la liste française de 2024.",
+    "repere": "p. 23 et référence 31, p. 25",
+    "url": "https://solen.cz/doi/10.36290/med.2024.002.pdf#page=6"
+  },
+  {
+    "id": "cebrian",
+    "nom": "Histamine et alimentation selon Cebrián Fernández",
+    "pays": [
+      "Espagne"
+    ],
+    "annee": 2018,
+    "type": "Mémoire de master",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Liste citée",
+    "apport": "La bibliographie de ce mémoire en nutrition et santé cite la liste de compatibilité alimentaire SIGHI de 2016, consultée en juin 2018.",
+    "limite": "La référence permet d’identifier la version citée. Elle ne documente pas un essai du classement chez des patients.",
+    "repere": "p. 48, référence 73",
+    "url": "https://openaccess.uoc.edu/bitstreams/4b662832-58e3-4077-87e7-d6257de393e2/download#page=48"
+  },
+  {
+    "id": "pacheco",
+    "nom": "Histamine et conserves de poisson selon Pacheco",
+    "pays": [
+      "Portugal"
+    ],
+    "annee": 2020,
+    "type": "Mémoire de master",
+    "sujet": "Teneurs alimentaires",
+    "sighi": "Fiche citée",
+    "apport": "À Porto, un mémoire sur les teneurs en histamine pendant la production de conserves de poisson cite la fiche d’éviction SIGHI de 2017 pour décrire la durée des symptômes chez des personnes présentant un déficit en DAO.",
+    "limite": "La fiche est citée avec une autre source. Le mémoire ne teste pas un régime d’éviction.",
+    "repere": "p. 14 et bibliographie p. 50",
+    "url": "https://repositorio-aberto.up.pt/bitstream/10216/126821/2/392032.pdf#page=28"
+  },
+  {
+    "id": "comas-baste",
+    "nom": "Comparaison des régimes par Comas-Basté et coll.",
+    "pays": [
+      "Espagne"
+    ],
+    "annee": 2020,
+    "type": "Revue de la littérature",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Site cité",
+    "apport": "Le tableau 3 compare la fréquence des exclusions alimentaires dans dix sources. Parmi elles, la référence 118 renvoie au site de la SIGHI, consulté en juillet 2020.",
+    "limite": "Le lien ne précise pas l’édition de la liste. Une fréquence d’exclusion dans des régimes ne donne pas la probabilité de réagir à un aliment.",
+    "repere": "Tableau 3 et référence 118",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7463562/#B118-biomolecules-10-01181"
+  },
+  {
+    "id": "buczylko",
+    "nom": "Cas cliniques de Buczyłko sur le dosage de la DAO",
+    "pays": [
+      "Pologne"
+    ],
+    "annee": 2022,
+    "type": "Série de cas",
+    "sujet": "Dosage de la DAO",
+    "sighi": "Site cité",
+    "apport": "L’auteur renvoie au site de la SIGHI dans une discussion sur les seuils de sensibilité. Il présente neuf observations où les symptômes peuvent aussi évoquer une allergie.",
+    "limite": "La référence ne donne pas la version d’une liste. Les observations ne permettent pas de mesurer la fiabilité des notes ou du dosage de la DAO.",
+    "repere": "Discussion des seuils et référence 6",
+    "url": "https://www.termedia.pl/Usefulness-of-DAO-biomarker-in-difficult-allergy-Consideration-based-on-own-typical-cases,123,48483,1,1.html"
+  },
+  {
+    "id": "monash",
+    "nom": "Histamine et intestin irritable selon l’université Monash",
+    "pays": [
+      "Australie"
+    ],
+    "annee": 2020,
+    "type": "Information des patients",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "La diététicienne Erin Dwyer décrit le chevauchement des symptômes digestifs. Elle évoque la personnalisation du régime avec un professionnel en cas de syndrome de l’intestin irritable diagnostiqué.",
+    "limite": "Cet article pédagogique ne permet pas d’attribuer des symptômes digestifs à l’histamine seule.",
+    "repere": "Histamines and IBS, diagnostic et conclusion",
+    "url": "https://www.monashfodmap.com/blog/histamines-and-ibs/"
+  },
+  {
+    "id": "ascia-mastocytes",
+    "nom": "ASCIA et syndrome d’activation mastocytaire",
+    "pays": [
+      "Australie",
+      "Nouvelle-Zélande"
+    ],
+    "annee": 2025,
+    "type": "Prise de position",
+    "sujet": "Maladies mastocytaires",
+    "sighi": "Non citée",
+    "apport": "Pour le syndrome d’activation mastocytaire, l’ASCIA juge les essais insuffisants pour établir l’efficacité des régimes pauvres en histamine. Elle alerte sur les restrictions nutritionnelles excessives.",
+    "limite": "Cette prise de position porte sur le syndrome d’activation mastocytaire. Elle ne permet pas de trancher la question des réactions à l’histamine ingérée dans d’autres situations.",
+    "repere": "Prise en charge, passage sur les régimes",
+    "url": "https://allergy.org.au/hp/tests/mcas/"
+  },
+  {
+    "id": "mastocytose-canada",
+    "nom": "Mastocytosis Society Canada",
+    "pays": [
+      "Canada"
+    ],
+    "annee": 2025,
+    "type": "Information des patients",
+    "sujet": "Maladies mastocytaires",
+    "sighi": "Non citée",
+    "apport": "L’association présente quatre changements alimentaires associés à un soulagement chez certains patients, dont la réduction de l’histamine. Elle évoque les risques de carences.",
+    "limite": "Ces témoignages de patients ayant des maladies mastocytaires ne permettent pas d’établir l’efficacité du régime.",
+    "repere": "Nutrition/Lifestyle Recommendations",
+    "url": "https://mastocytosis.ca/nutrition-lifestyle-recommendations/"
+  },
+  {
+    "id": "hall",
+    "nom": "Article de Chloe Hall publié par la British Dietetic Association",
+    "pays": [
+      "Royaume-Uni"
+    ],
+    "annee": 2023,
+    "type": "Information des patients",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "La diététicienne souligne l’absence de liste de référence unique et la variabilité liée à la transformation des aliments. Elle décrit les conséquences nutritionnelles et sociales possibles des évictions.",
+    "limite": "Il s’agit d’un article signé par une professionnelle. Il ne fixe pas de recommandation nationale.",
+    "repere": "Rubrique sur les aliments exclus et conclusion",
+    "url": "https://www.bda.uk.com/resource/histamine-intolerance-and-the-low-histamine-diet.html"
+  },
+  {
+    "id": "aha-suisse",
+    "nom": "aha! Centre d’Allergie Suisse",
+    "pays": [
+      "Suisse"
+    ],
+    "annee": 2022,
+    "type": "Information des patients",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "Le centre décrit la recherche d’autres causes, la tenue d’un journal et l’adaptation des quantités à la tolérance individuelle.",
+    "limite": "La fiche indique qu’il manque un test concluant. Elle ne donne pas de barème de risque par aliment.",
+    "repere": "Diagnostic et traitement",
+    "url": "https://www.aha.ch/centre-allergie-suisse/allergies-intolerances/intolerances-alimentaires/intolerance-histamine"
+  },
+  {
+    "id": "reese",
+    "nom": "Recommandation germanophone de Reese et coll.",
+    "pays": [
+      "Allemagne",
+      "Autriche",
+      "Suisse"
+    ],
+    "annee": 2021,
+    "type": "Recommandation clinique",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "Le tableau 2 distingue une réduction temporaire, une réintroduction ciblée et une alimentation adaptée à long terme. Les auteurs jugent insuffisantes les preuves concernant les aliments dits libérateurs d’histamine.",
+    "limite": "Une révision a été annoncée. Le tableau décrit une démarche sans établir la valeur prédictive d’une liste.",
+    "repere": "Tableau 2 et passage sur les libérateurs",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827/"
+  },
+  {
+    "id": "pologne-guide",
+    "nom": "Recommandations polonaises sur l’intolérance à l’histamine",
+    "pays": [
+      "Pologne"
+    ],
+    "annee": 2023,
+    "type": "Recommandation clinique",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "Les auteurs abordent la fraîcheur, les aliments fermentés et le journal alimentaire. Ils déconseillent d’exclure sans raison des aliments tolérés.",
+    "limite": "Des spécialistes de la Société polonaise d’allergologie contestent plusieurs aspects du diagnostic proposé. Leur commentaire figure dans le répertoire.",
+    "repere": "Traitement et rubrique Dieta niskohistaminowa",
+    "url": "https://www.termedia.pl/Wytyczne-diagnostyki-i-postepowania-w-nietolerancji-histaminy,123,51503,1,0.html"
+  },
+  {
+    "id": "pologne-commentaire",
+    "nom": "Commentaire de la Société polonaise d’allergologie",
+    "pays": [
+      "Pologne"
+    ],
+    "annee": 2023,
+    "type": "Commentaire scientifique",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "La section spécialisée en anaphylaxie, allergie aux venins et mastocytose alerte sur le risque de retarder la reconnaissance d’une anaphylaxie ou d’une mastocytose.",
+    "limite": "Le commentaire critique les propositions diagnostiques publiées en 2023. Il ne compare pas les régimes.",
+    "repere": "Commentaire sur les recommandations de 2023",
+    "url": "https://www.termedia.pl/Komentarz-Sekcji-Anafilaksji-Alergii-na-Jady-Owadow-i-Mastocytozy-Polskiego-Towarzystwa-Alergologicznego-do-artykulu-Wytyczne-diagnostyki-i-postepowania-w-nietolerancji-histaminy-autorstwa-Krzysztofa-,123,52071,1,0.html"
+  },
+  {
+    "id": "acsa",
+    "nom": "Agence catalane de sécurité alimentaire (ACSA)",
+    "pays": [
+      "Espagne"
+    ],
+    "annee": 2025,
+    "type": "Rapport public",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "Le rapport distingue intoxication et intolérance. Il décrit des critères proposés, dont la présence d’au moins deux symptômes et l’amélioration sous régime après recherche d’autres causes.",
+    "limite": "Les auteurs signalent l’absence d’algorithme universel et les incertitudes sur le dosage de la DAO. Ces critères restent des propositions.",
+    "repere": "Version espagnole, § 5.2, p. 26",
+    "url": "https://doi.org/10.62727/DSalut.ASPC/13959"
+  },
+  {
+    "id": "russie-dao",
+    "nom": "Revue russe sur le déficit en DAO",
+    "pays": [
+      "Russie"
+    ],
+    "annee": 2024,
+    "type": "Revue narrative",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "La revue décrit les divergences entre listes d’éviction et examine comment les régimes pauvres en histamine sont étudiés dans plusieurs maladies.",
+    "limite": "Les auteurs discutent des travaux publiés. Cette revue ne définit pas de liste officielle pour la Russie.",
+    "repere": "Régime pauvre en histamine, p. 201",
+    "url": "https://www.nogr.org/jour/article/download/2820/2420#page=8"
+  },
+  {
+    "id": "cleveland",
+    "nom": "Cleveland Clinic",
+    "pays": [
+      "États-Unis"
+    ],
+    "annee": 2024,
+    "type": "Information des patients",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "La fiche explique pourquoi il faut envisager plusieurs causes et comment un journal des repas et des symptômes peut aider à préparer la consultation.",
+    "limite": "L’établissement rappelle les incertitudes du diagnostic. La fiche ne mesure pas la capacité d’une liste à prévoir les symptômes.",
+    "repere": "Diagnosis and Tests",
+    "url": "https://my.clevelandclinic.org/health/diseases/histamine-intolerance"
+  },
+  {
+    "id": "horikawa-adachi",
+    "nom": "Réactions après le maquereau, Horikawa et Adachi",
+    "pays": [
+      "Japon"
+    ],
+    "annee": 2008,
+    "type": "Formation médicale",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "Dans la revue japonaise d’allergologie, les auteurs discutent trois explications possibles d’une urticaire après le maquereau. Ils distinguent l’allergie au poisson, l’allergie au parasite Anisakis et l’intolérance à l’histamine.",
+    "limite": "Ce cours destiné aux spécialistes décrit un diagnostic différentiel. Il ne valide aucun test ni aucune liste alimentaire.",
+    "repere": "Page 1248, colonne de gauche, rubrique sur Anisakis",
+    "url": "https://www.jstage.jst.go.jp/article/arerugi/57/12/57_KJ00005180549/_pdf/-char/ja#page=4"
+  },
+  {
+    "id": "kobe",
+    "nom": "Urticaire et intoxication alimentaire à Kobe",
+    "pays": [
+      "Japon"
+    ],
+    "annee": 2014,
+    "type": "Revue hospitalière",
+    "sujet": "Urticaire",
+    "sighi": "Non citée",
+    "apport": "Dans la revue des hôpitaux municipaux de Kobe, Horikawa explique comment l’histamine peut s’accumuler dans le thon ou le maquereau conservé à température ambiante. Les symptômes d’une intoxication peuvent ressembler à ceux d’une allergie.",
+    "limite": "Ce passage décrit l’intoxication par une dose élevée d’histamine. Il ne permet pas de définir la tolérance d’une personne aux aliments courants.",
+    "repere": "Page 3, colonne de droite, rubrique sur l’urticaire non allergique",
+    "url": "https://www.jstage.jst.go.jp/article/kobecityhospital/52/0/52_1/_pdf/-char/ja#page=3"
+  },
+  {
+    "id": "han-orl",
+    "nom": "Revue de Han et coll. sur les symptômes ORL",
+    "pays": [
+      "Chine"
+    ],
+    "annee": 2026,
+    "type": "Revue narrative",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "Les auteurs examinent les vertiges, la rhinite et les acouphènes. Ils relèvent des divergences entre listes alimentaires et soulignent les risques nutritionnels d’évictions étendues.",
+    "limite": "L’algorithme présenté est une proposition des auteurs. Son efficacité reste à évaluer dans des essais ciblant ces symptômes.",
+    "repere": "Sections 6.1 et 8",
+    "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1949125/full#s6"
+  },
+  {
+    "id": "chiang",
+    "nom": "Cohorte hospitalière de Chiang et coll.",
+    "pays": [
+      "Taïwan"
+    ],
+    "annee": 2022,
+    "type": "Étude observationnelle",
+    "sujet": "Urticaire",
+    "sighi": "Non citée",
+    "apport": "Dans deux hôpitaux, 78 adultes ont terminé l’étude et 72 ont suivi les conseils de régime pauvre en histamine. Le tableau 1 rapporte une réponse favorable chez 55 de ces 72 personnes (76,4 %).",
+    "limite": "Le texte indique 70,5 %, soit 55 sur 78. Les patients prenaient aussi des médicaments et aucun groupe témoin ne permet d’isoler l’effet du régime.",
+    "repere": "Sections 2.1 et 3, tableau 1",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8888069/#tab1"
+  },
+  {
+    "id": "argentine-colella",
+    "nom": "Aliments et intolérances selon Colella et Salvador-Parisi",
+    "pays": [
+      "Argentine"
+    ],
+    "annee": 2023,
+    "type": "Revue clinique",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "Ces allergologues argentins discutent des diagnostics à écarter, dont l’allergie liée aux IgE et la mastocytose. Ils considèrent l’amélioration sous régime pauvre en histamine comme une confirmation diagnostique.",
+    "limite": "Les auteurs ne mesurent pas la spécificité de cette réponse. Plusieurs constituants du repas peuvent changer ensemble. Le texte appelle aussi à mieux évaluer le dosage sanguin de DAO.",
+    "repere": "Diagnostic et traitement, p. 267",
+    "url": "https://api.index-360.com/media/article/pdf_1/29122/ram-1337.pdf#page=3"
+  },
+  {
+    "id": "bresil-sirqueira",
+    "nom": "Suivi nutritionnel de Sirqueira et Cruz",
+    "pays": [
+      "Brésil"
+    ],
+    "annee": 2021,
+    "type": "Retour d’expérience clinique",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "Une clinique d’allergologie décrit trois mois de suivi associant antihistaminiques et prise en charge nutritionnelle en trois étapes. Après une restriction initiale, les patients réintroduisaient des aliments avec suivi des symptômes avant de personnaliser leur alimentation.",
+    "limite": "Le récit ne précise pas l’effectif ni le taux de réponse. Les interventions simultanées et l’absence de groupe témoin empêchent d’isoler l’effet du régime.",
+    "repere": "Résumé, p. 1 et récit clinique, p. 3",
+    "url": "https://acervomais.com.br/medico/pt_BR/article/download/9419/5700/#page=3"
+  },
+  {
+    "id": "bresil-sousa",
+    "nom": "Traitements nutritionnels selon Sousa et coll.",
+    "pays": [
+      "Brésil"
+    ],
+    "annee": 2025,
+    "type": "Revue intégrative",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "Les auteurs retiennent cinq publications portant sur des questions différentes, dont la réponse à un repas, la comparaison de deux régimes et la relation entre DAO et symptômes.",
+    "limite": "Le résumé avance une amélioration chez plus de 70 % des patients. Le tableau des études ne fournit pas de calcul commun permettant de retrouver cette proportion.",
+    "repere": "Résumé, p. 1, résultats, p. 3 et tableau 1, p. 5 et 6",
+    "url": "https://periodicos.unichristus.edu.br/jhbs/article/download/5746/2380#page=5"
+  },
+  {
+    "id": "portugal-manteigas",
+    "nom": "Classement alimentaire de Manteigas et coll.",
+    "pays": [
+      "Portugal"
+    ],
+    "annee": 2026,
+    "type": "Revue narrative",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "Le tableau 2 rapproche les teneurs publiées, les mécanismes proposés et les exclusions alimentaires recensées. Les auteurs jugent les arguments moins solides pour les exclusions qui vont au-delà des produits riches en histamine.",
+    "limite": "Les listes varient entre études. Les auteurs signalent le manque d’essais prolongés, les risques nutritionnels et le risque d’isolement social en cas de restrictions durables.",
+    "repere": "Tableau 2, p. 5 et 6, discussion, p. 7 et 12",
+    "url": "https://mdpi-res.com/d_attachment/nutraceuticals/nutraceuticals-06-00046/article_deploy/nutraceuticals-06-00046.pdf#page=5"
+  },
+  {
+    "id": "bresil-gloria",
+    "nom": "Histamine dans les aliments du Brésil selon Gloria et coll.",
+    "pays": [
+      "Brésil"
+    ],
+    "annee": 2025,
+    "type": "Revue systématique des teneurs",
+    "sujet": "Teneurs alimentaires",
+    "sighi": "Non citée",
+    "apport": "Cette synthèse réunit des dosages d’histamine pour 343 types d’aliments au Brésil, dont 156 d’origine animale et 187 d’origine végétale. Les tableaux détaillent les moyennes et les intervalles observés.",
+    "limite": "Les mesures proviennent d’échantillons alimentaires. Elles ne permettent pas de prédire une réaction individuelle ni de valider une liste de tolérance.",
+    "repere": "Section 7, tableaux 3 et 4",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12620675/#fsn371151-sec-0013"
+  },
+  {
+    "id": "panama-sainz",
+    "nom": "Aliments signalés et activité de la DAO au Panama",
+    "pays": [
+      "Panama"
+    ],
+    "annee": 2025,
+    "type": "Étude rétrospective",
+    "sujet": "Dosage de la DAO",
+    "sighi": "Non citée",
+    "apport": "Sainz et coll. ont étudié 116 dossiers avec une activité sanguine de la DAO intermédiaire ou basse. Les auteurs ne trouvent pas de différence statistiquement significative entre ces groupes pour les allergies alimentaires rapportées.",
+    "limite": "Le tableau recense des allergies signalées, sans groupe à activité de DAO normale. Il n’évalue ni un régime ni les réactions spécifiquement dues à l’histamine des repas.",
+    "repere": "Résultats et tableau 3, p. 33",
+    "url": "https://revistas.up.ac.pa/index.php/revistamedicocientifica/article/download/8227/5995#page=7"
+  },
+  {
+    "id": "mexique-maldonado",
+    "nom": "Régimes et urticaire selon Maldonado-Domínguez et coll.",
+    "pays": [
+      "Mexique"
+    ],
+    "annee": 2025,
+    "type": "Revue clinique",
+    "sujet": "Urticaire",
+    "sighi": "Non citée",
+    "apport": "La figure 1 classe les aliments d’après le nombre de régimes pauvres en histamine qui les excluent. Le tableau 2 rassemble des études de régimes pauvres en histamine ou en pseudo-allergènes dans l’urticaire chronique.",
+    "limite": "La fréquence d’exclusion d’un aliment dans des listes ne mesure pas la fréquence des réactions chez les patients. Les études et les synthèses du tableau se recoupent.",
+    "repere": "Figure 1, p. 126 et tableau 2, p. 127",
+    "url": "https://www.scielo.org.mx/j/ram/a/K5SqtwyQTzYsQmPXz5dd3Sx/?lang=es&ilang=es"
+  },
+  {
+    "id": "oztekin",
+    "nom": "Comparaison des listes d’éviction par Öztekin",
+    "pays": [
+      "Turquie"
+    ],
+    "annee": 2024,
+    "type": "Revue narrative",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "Le tableau de cette revue turque classe les aliments selon la fréquence à laquelle les régimes étudiés les excluent. Les tomates sont écartées plus souvent que les œufs ou les bananes.",
+    "limite": "Les pourcentages décrivent des listes, sans donner la proportion de personnes qui réagissent. L’autrice reprend les données de Comas-Basté et coll. publiées en 2020.",
+    "repere": "Tableau 1, p. 452 et conclusion, p. 454",
+    "url": "https://dergipark.org.tr/tr/download/article-file/3480971#page=7"
+  },
+  {
+    "id": "acibadem",
+    "nom": "Groupe hospitalier Acıbadem",
+    "pays": [
+      "Turquie"
+    ],
+    "annee": 2026,
+    "type": "Information des patients",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "Le comité de rédaction médicale évoque un journal alimentaire et, si nécessaire, une modification temporaire encadrée par un médecin et un diététicien. Il met en garde contre les listes uniformes diffusées sur Internet.",
+    "limite": "La fiche rappelle que le dosage sanguin de DAO ne suffit pas pour poser le diagnostic ou justifier des restrictions prolongées. Elle présente la position du groupe hospitalier.",
+    "repere": "Rubrique « Histaminle İlişkili Şikayetlerde Nasıl Bir Yol İzlenir? », mise à jour du 8 octobre",
+    "url": "https://www.acibadem.com.tr/saglik-sozlugu/histamin-nedir/"
+  },
+  {
+    "id": "hage",
+    "nom": "Hypersensibilités alimentaires selon Hage et coll.",
+    "pays": [
+      "Liban",
+      "États-Unis"
+    ],
+    "annee": 2025,
+    "type": "Revue narrative",
+    "sujet": "Intolérances alimentaires",
+    "sighi": "Non citée",
+    "apport": "L’équipe distingue l’intoxication à l’histamine des réactions attribuées à une intolérance. La conservation des aliments, la variabilité de leur teneur et les différences de tolérance compliquent la définition d’un régime commun.",
+    "limite": "Les auteurs soulignent les incertitudes sur les critères de diagnostic. Leur synthèse ne compare pas la capacité des listes à prédire les symptômes.",
+    "repere": "Section 3.2.5, « Histamine Intolerance »",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029945/#sec3dot2dot5-nutrients-17-01359"
+  },
+  {
+    "id": "ismatova",
+    "nom": "Réponse au régime et activité de la DAO selon Ismatova et coll.",
+    "pays": [
+      "Ouzbékistan",
+      "Géorgie"
+    ],
+    "annee": 2026,
+    "type": "Revue narrative",
+    "sujet": "Urticaire",
+    "sighi": "Non citée",
+    "apport": "Dans l’urticaire chronique spontanée, les auteurs relèvent une faible concordance entre les améliorations après éviction et les réactions lors de tests en aveugle avec l’histamine.",
+    "limite": "Une amélioration sous régime peut avoir plusieurs causes. Cette revue reprend des études antérieures, dont celle de Son et coll. Elle ne constitue pas un nouvel essai.",
+    "repere": "« Dietary evidence and the problem of attribution », p. 6 et conclusions, p. 10",
+    "url": "https://assets.cureus.com/uploads/review_article/pdf/550394/20261210-172604-sv4s78.pdf#page=6"
+  },
+  {
+    "id": "jassim",
+    "nom": "Migraine et histamine selon Jassim et Jassim",
+    "pays": [
+      "Irak"
+    ],
+    "annee": 2026,
+    "type": "Revue narrative",
+    "sujet": "Migraine",
+    "sighi": "Non citée",
+    "apport": "Les auteurs de Bagdad discutent le rôle possible de l’histamine alimentaire et la diversité des réponses aux modifications du régime chez les personnes migraineuses.",
+    "limite": "Cette revue ne démontre pas qu’un régime pauvre en histamine prévient les crises. Les auteurs demandent des essais plus larges et plus longs.",
+    "repere": "Sections 2.2 et 3, p. 197 à 199",
+    "url": "https://muthmj.mu.edu.iq/journal/vol13/iss3/3/"
   }
 ]

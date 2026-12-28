@@ -4,8 +4,8 @@ pmc,PMC8511827,pmc.ncbi.nlm.nih.gov,7,12,recommandation germanophone de 2021,met
 pubmed,PMID:37648152,pubmed.ncbi.nlm.nih.gov,6,9,Munich,README.md;dossier-de-recherche/01-ou-la-recherche-est-bloquee.md;dossier-de-recherche/21-experience-proposee.md;revue/allergie-attentes.md;synthese-clinique/01-essentiel.md;synthese-clinique/03-diagnostic.md,https://pubmed.ncbi.nlm.nih.gov/37648152/,37648152
 pmc,PMC10346277,pmc.ncbi.nlm.nih.gov,6,6,cohorte suédoise de 1 051 adultes,README.md;dossier-de-recherche/01-ou-la-recherche-est-bloquee.md;dossier-de-recherche/04-dosage-sanguin-dao.md;revue/fiabilite-dao.md;synthese-clinique/01-essentiel.md;synthese-clinique/03-diagnostic.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC10346277/,37447214
 pmc,PMC8989821,pmc.ncbi.nlm.nih.gov,6,6,souris sans DAO,README.md;dossier-de-recherche/01-ou-la-recherche-est-bloquee.md;dossier-de-recherche/02-mecanisme-suppose.md;dossier-de-recherche/03-resultat-qui-casse-le-modele.md;dossier-de-recherche/19-hypotheses.md;dossier-de-recherche/23-questions-ouvertes.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8989821/,35303133
+pmc,PMC8511827,pmc.ncbi.nlm.nih.gov,5,6,recommandation de 2021,dossier-de-recherche/17-diagnostics-voisins.md;dossier-de-recherche/22-audit-des-sources-mondiales.md;revue/alimentation-v2.md;revue/referentiels-internationaux.md;revue/regime-sighi.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827/,34651098
 pubmed,PMID:9547362,pubmed.ncbi.nlm.nih.gov,5,5,"Preuss et coll., 1998",dossier-de-recherche/05-genetique.md;dossier-de-recherche/10-hnmt.md;dossier-de-recherche/13-voie-par-voie.md;dossier-de-recherche/19-hypotheses.md;dossier-de-recherche/23-questions-ouvertes.md,https://pubmed.ncbi.nlm.nih.gov/9547362/,9547362
-pmc,PMC8511827,pmc.ncbi.nlm.nih.gov,4,5,recommandation de 2021,dossier-de-recherche/17-diagnostics-voisins.md;dossier-de-recherche/22-audit-des-sources-mondiales.md;revue/alimentation-v2.md;revue/regime-sighi.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8511827/,34651098
 pubmed,PMID:10779295,pubmed.ncbi.nlm.nih.gov,4,5,Kanny 1993,dossier-de-recherche/19-hypotheses.md;dossier-de-recherche/22-audit-des-sources-mondiales.md;synthese-clinique/03-diagnostic.md;synthese-clinique/06-travaux-par-pays.md,https://pubmed.ncbi.nlm.nih.gov/10779295/,10779295
 clinicaltrials,NCT07397962,clinicaltrials.gov,4,4,NCT07397962,dossier-de-recherche/07-bacteries.md;dossier-de-recherche/18-solidite-de-la-litterature.md;synthese-clinique/04-traitements.md;synthese-clinique/07-essais-en-cours.md,https://clinicaltrials.gov/study/NCT07397962,
 pubmed,PMID:19178400,pubmed.ncbi.nlm.nih.gov,4,4,Allergy 2009,dossier-de-recherche/10-hnmt.md;dossier-de-recherche/13-voie-par-voie.md;dossier-de-recherche/19-hypotheses.md;dossier-de-recherche/23-questions-ouvertes.md,https://pubmed.ncbi.nlm.nih.gov/19178400/,19178400
@@ -30,6 +30,7 @@ pubmed,PMID:40185471,pubmed.ncbi.nlm.nih.gov,3,3,Ann Allergy Asthma Immunol 2025
 web,www.ameli.fr,www.ameli.fr,3,3,sans surveillance médicale,revue/alimentation-v2.md;revue/allergie-attentes.md;synthese-clinique/05-alimentation.md,https://www.ameli.fr/assure/sante/themes/allergie-alimentaire/que-faire-consultation-medicale,
 pmc,PMC8143338,pmc.ncbi.nlm.nih.gov,2,6,comparaison de dix publications,synthese-clinique/01-essentiel.md;synthese-clinique/05-alimentation.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8143338,33919293
 clinicaltrials,NCT06710366,clinicaltrials.gov,2,3,NCT06710366,dossier-de-recherche/18-solidite-de-la-litterature.md;synthese-clinique/07-essais-en-cours.md,https://clinicaltrials.gov/study/NCT06710366,
+doi,DOI:10.62727/DSalut.ASPC/13959,doi.org,2,3,Efectos adversos de la histamina y otras aminas biógenas: de la intoxicación escombroidea a la intolerancia a la histamina,dossier-de-recherche/22-audit-des-sources-mondiales.md;revue/referentiels-internationaux.md,https://doi.org/10.62727/DSalut.ASPC/13959,
 isrctn,ISRCTN64888465,www.isrctn.com,2,3,"ISRCTN64888465, Barcelone",revue/alimentation-v2.md;synthese-clinique/07-essais-en-cours.md,https://www.isrctn.com/pdf/ISRCTN64888465,
 pubmed,PMID:9020424,pubmed.ncbi.nlm.nih.gov,2,3,1996,dossier-de-recherche/19-hypotheses.md;dossier-de-recherche/22-audit-des-sources-mondiales.md,https://pubmed.ncbi.nlm.nih.gov/9020424/,9020424
 web,agriculture.gouv.fr,agriculture.gouv.fr,2,3,ne détruit pas l’histamine déjà formée,revue/alimentation-v2.md;synthese-clinique/05-alimentation.md,https://agriculture.gouv.fr/lhistamine,
@@ -100,8 +101,8 @@ web,kiss.kstudy.com,kiss.kstudy.com,2,2,étude coréenne de 2015,synthese-cliniq
 web,ouci.dntb.gov.ua,ouci.dntb.gov.ua,2,2,"Revue Française d’Allergologie, 2017",methode-de-recherche.md;synthese-clinique/06-travaux-par-pays.md,https://ouci.dntb.gov.ua/works/4MgVoZN9,
 web,www.fda.gov,www.fda.gov,2,2,"FDA, guide de 2024",dossier-de-recherche/16-sources-chinoises.md;dossier-de-recherche/22-audit-des-sources-mondiales.md,https://www.fda.gov/food/hfp-constituent-updates/fda-issues-final-compliance-policy-guide-scombrotoxin-histamine-forming-fish-and-fishery-products,
 web,www.mastzellaktivierung.info,www.mastzellaktivierung.info,2,2,"liste française du 29 août 2024, pages 1 à 3",revue/referentiels-internationaux.md;revue/regime-sighi.md,https://www.mastzellaktivierung.info/downloads/foodlist/SIGHI-FoodList_FR_Histamin_alphabetisch_inKategorien.pdf,
+web,www.scielo.org.mx,www.scielo.org.mx,2,2,"figure 1 de Maldonado-Domínguez et coll., 2025",revue/referentiels-internationaux.md;revue/veille-alimentation.md,https://www.scielo.org.mx/j/ram/a/K5SqtwyQTzYsQmPXz5dd3Sx/?lang=es&ilang=es,
 web,www.termedia.pl,www.termedia.pl,2,2,"Recommandations polonaises, 2023",methode-de-recherche.md;synthese-clinique/06-travaux-par-pays.md,"https://www.termedia.pl/Wytyczne-diagnostyki-i-postepowania-w-nietolerancji-histaminy,123,51503,0,0.html",
-doi,DOI:10.62727/DSalut.ASPC/13959,doi.org,1,2,Efectos adversos de la histamina y otras aminas biógenas: de la intoxicación escombroidea a la intolerancia a la histamina,dossier-de-recherche/22-audit-des-sources-mondiales.md,https://doi.org/10.62727/DSalut.ASPC/13959,
 pmc,PMC4374381,pmc.ncbi.nlm.nih.gov,1,2,n’ont rien changé au résultat,methode-de-recherche.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC4374381/,25874584
 pmc,PMC9778485,pmc.ncbi.nlm.nih.gov,1,2,expérience sur du thon,synthese-clinique/05-alimentation.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC9778485/,36553776
 web,www.bristol.ac.uk,www.bristol.ac.uk,1,2,ROBINS-I,methode-de-recherche.md,https://www.bristol.ac.uk/population-health-sciences/centres/beam-centre/barr/riskofbias/,
@@ -123,6 +124,7 @@ clinicaltrials,NCT07835776,clinicaltrials.gov,1,1,"NCT07835776, États-Unis",syn
 doi,DOI:10.5935/2526-5393.20250003/pdf/aaai-9-1-5.pdf,aaai-asbai.org.br,1,1,"prise de position conjointe de 2025, tableau 9, pages 40 et 41",revue/referentiels-internationaux.md,https://aaai-asbai.org.br/article/10.5935/2526-5393.20250003/pdf/aaai-9-1-5.pdf#page=37,
 doi,DOI:10.1007/s15007-013-0063-x,doi.org,1,1,travail de Schnoor et coll.,revue/fiabilite-dao.md,https://doi.org/10.1007/s15007-013-0063-x,
 doi,DOI:10.1016/j.foohum.2026.101272,doi.org,1,1,Food and Humanity 2026,dossier-de-recherche/22-audit-des-sources-mondiales.md,https://doi.org/10.1016/j.foohum.2026.101272,
+doi,DOI:10.1055/a-2381-3875,doi.org,1,1,lettre de 2024,revue/recherche-referentiels.md,https://doi.org/10.1055/a-2381-3875,
 doi,DOI:10.1101/2023.04.13.536689,doi.org,1,1,bioRxiv 2023,dossier-de-recherche/22-audit-des-sources-mondiales.md,https://doi.org/10.1101/2023.04.13.536689,
 doi,DOI:10.11569/wcjd.v30.i20.886,doi.org,1,1,DOI 10.11569/wcjd.v30.i20.886,dossier-de-recherche/16-sources-chinoises.md,https://doi.org/10.11569/wcjd.v30.i20.886,
 doi,DOI:10.15789/1563-0625-rod-2204,doi.org,1,1,Medical Immunology 2022,dossier-de-recherche/22-audit-des-sources-mondiales.md,https://doi.org/10.15789/1563-0625-rod-2204,
@@ -132,13 +134,17 @@ doi,DOI:10.20944/preprints202610.1884.v1,doi.org,1,1,Preprints 2026,dossier-de-r
 doi,DOI:10.21203/rs.3.rs-2350667/v2,doi.org,1,1,prépublication,revue/veille-alimentation.md,https://doi.org/10.21203/rs.3.rs-2350667/v2,
 doi,DOI:10.2340/00015555-0565,doi.org,1,1,article,synthese-clinique/03-diagnostic.md,https://doi.org/10.2340/00015555-0565,19197542
 doi,DOI:10.2903/j.efsa.2011.2393,doi.org,1,1,"EFSA, 2011",dossier-de-recherche/22-audit-des-sources-mondiales.md,https://doi.org/10.2903/j.efsa.2011.2393,
+doi,DOI:10.2903/sp.efsa.2014.en-589,doi.org,1,1,Consultation publique de l’EFSA sur l’iode,revue/recherche-referentiels.md,https://doi.org/10.2903/sp.efsa.2014.en-589,
 doi,DOI:10.35541/cjd.20220609,doi.org,1,1,"guide de 2022, page 1045",revue/referentiels-internationaux.md,https://doi.org/10.35541/cjd.20220609,
 doi,DOI:10.35541/cjd.20230004,doi.org,1,1,"consensus de 2023, page 490",revue/referentiels-internationaux.md,https://doi.org/10.35541/cjd.20230004,
+doi,DOI:10.37247/pan.1.2021.10,doi.org,1,1,Chapitre sur l’intolérance à l’histamine,revue/recherche-referentiels.md,https://doi.org/10.37247/pan.1.2021.10,
 doi,DOI:10.59290/978-65-6029-105-8.3,doi.org,1,1,titre de 2024,methode-de-recherche.md,https://doi.org/10.59290/978-65-6029-105-8.3,
 doi,DOI:10.66825/2949-4664-apps-4-1-4-9,doi.org,1,1,Archives of Pediatrics 2026,dossier-de-recherche/22-audit-des-sources-mondiales.md,https://doi.org/10.66825/2949-4664-apps-4-1-4-9,
 doi,DOI:10.1007/s10654-020-00703-7,link.springer.com,1,1,Bradford Hill,methode-de-recherche.md,https://link.springer.com/article/10.1007/s10654-020-00703-7,
+doi,DOI:10.36290/med.2024.002.pdf,solen.cz,1,1,"Tchéquie · Fuchs, 2024, p. 23 et 25",revue/referentiels-internationaux.md,https://solen.cz/doi/10.36290/med.2024.002.pdf#page=6,
 doi,DOI:10.1136/bmj.l4898,www.doi.org,1,1,RoB 2,methode-de-recherche.md,https://www.doi.org/10.1136/bmj.l4898,
 doi,DOI:10.3389/fnut.2026.1947475,www.frontiersin.org,1,1,"Tableau clinique de 226 patients, 2026",synthese-clinique/06-travaux-par-pays.md,https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1947475/full,
+doi,DOI:10.3389/fnut.2026.1949125,www.frontiersin.org,1,1,"Han et coll., 2026, § 6 et 8",revue/referentiels-internationaux.md,https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1949125/full#s6,43129251
 guideline,register.awmf.org,register.awmf.org,1,1,Registre AWMF 061-030,methode-de-recherche.md,https://register.awmf.org/assets/guidelines/061-030l_S1_Vorgehen-bei-Verdacht-auf-Unvertraeglichkeit-gegenueber-oral-aufgenommenem-Histamin_2022-03.pdf,
 guideline,www.efsa.europa.eu,www.efsa.europa.eu,1,1,avis de l’EFSA sur les amines alimentaires,synthese-clinique/03-diagnostic.md,https://www.efsa.europa.eu/fr/efsajournal/pub/2393,
 guideline,www.has-sante.fr,www.has-sante.fr,1,1,HAS,methode-de-recherche.md,https://www.has-sante.fr/upload/docs/application/pdf/2013-06/etat_des_lieux_niveau_preuve_gradation.pdf,
@@ -150,9 +156,11 @@ pmc,PMC10136010,pmc.ncbi.nlm.nih.gov,1,1,Raffaelli et coll.,revue/migraine-hormo
 pmc,PMC10288193,pmc.ncbi.nlm.nih.gov,1,1,associations avec les symptômes,revue/veille-alimentation.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC10288193/,37359379
 pmc,PMC10313791,pmc.ncbi.nlm.nih.gov,1,1,une autre étude de McGill et coll.,revue/allergie-attentes.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC10313791/,36799898
 pmc,PMC10314969,pmc.ncbi.nlm.nih.gov,1,1,McGill et coll.,revue/allergie-attentes.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC10314969/,36728603
+pmc,PMC12029945,pmc.ncbi.nlm.nih.gov,1,1,"Hage et coll., 2025, § 3.2.5",revue/referentiels-internationaux.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC12029945/#sec3dot2dot5-nutrients-17-01359,40284223
 pmc,PMC12114600,pmc.ncbi.nlm.nih.gov,1,1,"Fischer et coll., 2025",revue/veille-alimentation.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC12114600/,40431369
 pmc,PMC12594113,pmc.ncbi.nlm.nih.gov,1,1,une supervision humaine et une déclaration de l’usage de l’IA,methode-de-recherche.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC12594113/,41220062
 pmc,PMC12616900,pmc.ncbi.nlm.nih.gov,1,1,de Mora et coll.,revue/migraine-hormones.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC12616900/,41233718
+pmc,PMC12620675,pmc.ncbi.nlm.nih.gov,1,1,"Gloria et coll., 2025, tableaux 3 et 4",revue/referentiels-internationaux.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC12620675/#fsn371151-sec-0013,41256231
 pmc,PMC13377774,pmc.ncbi.nlm.nih.gov,1,1,"Pierce et Coetzee, 2026",revue/veille-alimentation.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC13377774/,42491458
 pmc,PMC13447341,pmc.ncbi.nlm.nih.gov,1,1,l’avis d’experts,revue/regime-sighi.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC13447341/,42525195
 pmc,PMC13466004,pmc.ncbi.nlm.nih.gov,1,1,"guide international de 2026, § 4.2.3",revue/referentiels-internationaux.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC13466004/#all70210-sec-0016,41649409
@@ -179,12 +187,15 @@ pmc,PMC5947167,pmc.ncbi.nlm.nih.gov,1,1,"Pinzer, Allemagne, 2018",synthese-clini
 pmc,PMC6643056,pmc.ncbi.nlm.nih.gov,1,1,consensus sur l’activation mastocytaire,synthese-clinique/02-page-pour-le-medecin.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC6643056,30737190
 pmc,PMC6859183,pmc.ncbi.nlm.nih.gov,1,1,"Schnedl, 2019",synthese-clinique/06-travaux-par-pays.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC6859183,31807350
 pmc,PMC6859183,pmc.ncbi.nlm.nih.gov,1,1,"Schnedl, Autriche, 2019",synthese-clinique/04-traitements.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC6859183/,31807350
+pmc,PMC7159716,pmc.ncbi.nlm.nih.gov,1,1,Recueil de congrès de 2013,revue/recherche-referentiels.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC7159716/,24085684
 pmc,PMC7190266,pmc.ncbi.nlm.nih.gov,1,1,SWiM,methode-de-recherche.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC7190266/,31948937
 pmc,PMC7463562,pmc.ncbi.nlm.nih.gov,1,1,revue de Comas-Basté et coll.,synthese-clinique/02-page-pour-le-medecin.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC7463562,32824107
+pmc,PMC7463562,pmc.ncbi.nlm.nih.gov,1,1,"Espagne · Comas-Basté et coll., 2020, tableau 3 et réf. 118",revue/referentiels-internationaux.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC7463562/#B118-biomolecules-10-01181,32824107
 pmc,PMC7475190,pmc.ncbi.nlm.nih.gov,1,1,Beltrán-Ortiz et coll.,revue/fiabilite-dao.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC7475190/,32922624
 pmc,PMC8068686,pmc.ncbi.nlm.nih.gov,1,1,Karsan et coll.,revue/migraine-hormones.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8068686/,33399964
 pmc,PMC8270366,pmc.ncbi.nlm.nih.gov,1,1,PRISMA-S,methode-de-recherche.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366,34285662
 pmc,PMC8551945,pmc.ncbi.nlm.nih.gov,1,1,eLIBRARY.RU,methode-de-recherche.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8551945,
+pmc,PMC8888069,pmc.ncbi.nlm.nih.gov,1,1,"tableau 1 de Chiang et coll., 2022",revue/referentiels-internationaux.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8888069/#tab1,35242884
 pmc,PMC8945898,pmc.ncbi.nlm.nih.gov,1,1,"revue narrative sur l’intolérance à l’histamine, 2022, § 7.2",revue/referentiels-internationaux.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC8945898/#sec7dot2-biomolecules-12-00454,35327646
 pmc,PMC9547800,pmc.ncbi.nlm.nih.gov,1,1,revue de Hohenheim,synthese-clinique/04-traitements.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC9547800,36208352
 pmc,PMC9633985,pmc.ncbi.nlm.nih.gov,1,1,"Sánchez-Pérez, Espagne, 2022",synthese-clinique/04-traitements.md,https://pmc.ncbi.nlm.nih.gov/articles/PMC9633985/,36337620
@@ -321,9 +332,13 @@ pubmed,PMID:8005453,pubmed.ncbi.nlm.nih.gov,1,1,Wantke et coll. (1994),dossier-d
 pubmed,PMID:8768808,pubmed.ncbi.nlm.nih.gov,1,1,autre publication,dossier-de-recherche/22-audit-des-sources-mondiales.md,https://pubmed.ncbi.nlm.nih.gov/8768808/,8768808
 pubmed,PMID:9399025,pubmed.ncbi.nlm.nih.gov,1,1,DiSilvestro et coll.,dossier-de-recherche/06-cofacteurs.md,https://pubmed.ncbi.nlm.nih.gov/9399025/,9399025
 web,acervomais.com.br,acervomais.com.br,1,1,"Retour d’expérience, 2021",synthese-clinique/06-travaux-par-pays.md,https://acervomais.com.br/index.php/medico/article/download/9419/5700/,
+web,acervomais.com.br,acervomais.com.br,1,1,"suivi de Sirqueira et Cruz, 2021",revue/referentiels-internationaux.md,https://acervomais.com.br/medico/pt_BR/article/download/9419/5700/#page=3,
+web,allergy.org.au,allergy.org.au,1,1,"ASCIA, Australie et Nouvelle-Zélande, 2025",revue/referentiels-internationaux.md,https://allergy.org.au/hp/tests/mcas/,
 web,allergy.org.au,allergy.org.au,1,1,"fiche pour les patients de 2024, questions 4 et 6",revue/referentiels-internationaux.md,https://allergy.org.au/wp-content/uploads/pc/ASCIA_PC_Food_intolerance_FAQ_2024.pdf,
+web,api.index-360.com,api.index-360.com,1,1,"Colella et Salvador-Parisi, 2023, p. 267",revue/referentiels-internationaux.md,https://api.index-360.com/media/article/pdf_1/29122/ram-1337.pdf#page=3,
 web,arxiv.org,arxiv.org,1,1,indexe très mal le chinois,methode-de-recherche.md,https://arxiv.org/pdf/2507.19302,
 web,assets.cureus.com,assets.cureus.com,1,1,"Ismatova, 2026",synthese-clinique/06-travaux-par-pays.md,https://assets.cureus.com/uploads/review_article/pdf/550394/20261210-172604-sv4s78.pdf,
+web,assets.cureus.com,assets.cureus.com,1,1,"Ismatova et coll., 2026, p. 6 et 10",revue/referentiels-internationaux.md,https://assets.cureus.com/uploads/review_article/pdf/550394/20261210-172604-sv4s78.pdf#page=6,
 web,base.ub.uni-bielefeld.de,base.ub.uni-bielefeld.de,1,1,BASE,methode-de-recherche.md,https://base.ub.uni-bielefeld.de/about_sources_english.html,
 web,bl.uk,bl.uk,1,1,EThOS,methode-de-recherche.md,https://bl.uk/collection/ethos,
 web,bmj.com,bmj.com,1,1,recommandations pour revues rapides,methode-de-recherche.md,https://bmj.com/content/384/bmj-2023-076335,
@@ -335,6 +350,7 @@ web,crossref.org,crossref.org,1,1,publiée par Crossref,methode-de-recherche.md,
 web,cyberleninka.ru,cyberleninka.ru,1,1,CyberLeninka,methode-de-recherche.md,https://cyberleninka.ru/,
 web,dergipark.org.tr,dergipark.org.tr,1,1,"Öztekin, 2024",synthese-clinique/06-travaux-par-pays.md,https://dergipark.org.tr/en/download/article-file/3480971,
 web,dergipark.org.tr,dergipark.org.tr,1,1,Revue de 2024,methode-de-recherche.md,https://dergipark.org.tr/en/pub/igusabder/article/1377431,
+web,dergipark.org.tr,dergipark.org.tr,1,1,"Öztekin, 2024, p. 452",revue/referentiels-internationaux.md,https://dergipark.org.tr/tr/download/article-file/3480971#page=7,
 web,dialnet.unirioja.es,dialnet.unirioja.es,1,1,"Résumé de congrès, 2018",methode-de-recherche.md,https://dialnet.unirioja.es/descarga/articulo/6595863.pdf,
 web,dialnet.unirioja.es,dialnet.unirioja.es,1,1,"thèse sur 67 enfants, 2016",synthese-clinique/06-travaux-par-pays.md,https://dialnet.unirioja.es/servlet/tesis?codigo=57468,
 web,education.asht.org,education.asht.org,1,1,grille d’Oxford 2011,methode-de-recherche.md,https://education.asht.org/sites/default/files/CEBM-Levels-of-Evidence-2.1.pdf,
@@ -346,17 +362,30 @@ web,groups.google.com,groups.google.com,1,1,hors ligne pour refonte,methode-de-r
 web,guides.lib.uw.edu,guides.lib.uw.edu,1,1,Global Index Medicus,methode-de-recherche.md,https://guides.lib.uw.edu/hsl/gim,
 web,ir.evommune.com,ir.evommune.com,1,1,"Evommune, EADV 2025",dossier-de-recherche/09-degranulation-sans-ige.md,https://ir.evommune.com/news-events/press-releases/detail/85/evommune-presents-full-phase-2-data-for-oral-mrgprx2-inhibitor-evo756-in-chronic-inducible-urticaria-during-late-breaker-at-eadv-2025-congress,
 web,jbi.global,jbi.global,1,1,Grilles JBI,methode-de-recherche.md,https://jbi.global/critical-appraisal-tools,
+web,koreamed.org,koreamed.org,1,1,Park,revue/recherche-referentiels.md,https://koreamed.org/SearchBasic.php?RID=1484217,
+web,koreamed.org,koreamed.org,1,1,Byun,revue/recherche-referentiels.md,https://koreamed.org/SearchBasic.php?RID=1789605,
+web,mastocytosis.ca,mastocytosis.ca,1,1,"Mastocytosis Society Canada, 2025",revue/referentiels-internationaux.md,https://mastocytosis.ca/nutrition-lifestyle-recommendations/,
+web,mdpi-res.com,mdpi-res.com,1,1,"Portugal, Manteigas et coll., 2026, tableau 2",revue/referentiels-internationaux.md,https://mdpi-res.com/d_attachment/nutraceuticals/nutraceuticals-06-00046/article_deploy/nutraceuticals-06-00046.pdf#page=5,
 web,meshb.nlm.nih.gov,meshb.nlm.nih.gov,1,1,Amine Oxidase (Copper-Containing),methode-de-recherche.md,https://meshb.nlm.nih.gov/record/ui?ui=D006631,
+web,muthmj.mu.edu.iq,muthmj.mu.edu.iq,1,1,"Jassim et Jassim, 2026, § 2.2 et 3",revue/referentiels-internationaux.md,https://muthmj.mu.edu.iq/journal/vol13/iss3/3/,
+web,my.clevelandclinic.org,my.clevelandclinic.org,1,1,"Cleveland Clinic, 2024",revue/referentiels-internationaux.md,https://my.clevelandclinic.org/health/diseases/histamine-intolerance,
+web,openaccess.uoc.edu,openaccess.uoc.edu,1,1,"Espagne · Cebrián Fernández, 2018, p. 48",revue/referentiels-internationaux.md,https://openaccess.uoc.edu/bitstreams/4b662832-58e3-4077-87e7-d6257de393e2/download#page=48,
 web,orca.cardiff.ac.uk,orca.cardiff.ac.uk,1,1,recommandé pour les sujets difficiles à chercher,methode-de-recherche.md,https://orca.cardiff.ac.uk/168882/1/bmj-2023-078384.full.pdf,
+web,periodicos.unichristus.edu.br,periodicos.unichristus.edu.br,1,1,"Sousa et coll., 2025, tableau 1",revue/referentiels-internationaux.md,https://periodicos.unichristus.edu.br/jhbs/article/download/5746/2380#page=5,
 web,refubium.fu-berlin.de,refubium.fu-berlin.de,1,1,"thèse de la Charité, 2013",synthese-clinique/06-travaux-par-pays.md,https://refubium.fu-berlin.de/handle/fub188/12684?show=full,
 web,reposit.haw-hamburg.de,reposit.haw-hamburg.de,1,1,"mémoire de Hambourg, 2017",synthese-clinique/06-travaux-par-pays.md,https://reposit.haw-hamburg.de/bitstream/20.500.12738/9019/1/Sponbiel_geschwaerzt.pdf,
+web,repositorio-aberto.up.pt,repositorio-aberto.up.pt,1,1,"Portugal · Pacheco, 2020, p. 14 et 50",revue/referentiels-internationaux.md,https://repositorio-aberto.up.pt/bitstream/10216/126821/2/392032.pdf#page=28,
+web,revistas.up.ac.pa,revistas.up.ac.pa,1,1,"116 dossiers de Sainz et coll., 2025, tableau 3",revue/referentiels-internationaux.md,https://revistas.up.ac.pa/index.php/revistamedicocientifica/article/download/8227/5995#page=7,
 web,rivm.openrepository.com,rivm.openrepository.com,1,1,"RIVM, Pays-Bas, 1996",synthese-clinique/03-diagnostic.md,https://rivm.openrepository.com/entities/publication/767f4fa4-0773-4fa8-a7ac-5241e58d31e4,
 web,storage.wjgnet.com,storage.wjgnet.com,1,1,numéro complet en accès libre,dossier-de-recherche/16-sources-chinoises.md,https://storage.wjgnet.com/ejournals-1009-3079/WCJDv30i20.pdf,
 web,trdizin.gov.tr,trdizin.gov.tr,1,1,TR Dizin,methode-de-recherche.md,https://trdizin.gov.tr/en/,
 web,uwaterloo.ca,uwaterloo.ca,1,1,OATD,methode-de-recherche.md,https://uwaterloo.ca/library/find-and-use-resources/theses-and-dissertations,
+web,www.acibadem.com.tr,www.acibadem.com.tr,1,1,"Acıbadem, 2026",revue/referentiels-internationaux.md,https://www.acibadem.com.tr/saglik-sozlugu/histamin-nedir/,
+web,www.aha.ch,www.aha.ch,1,1,"aha! Centre d’Allergie Suisse, 2022",revue/referentiels-internationaux.md,https://www.aha.ch/centre-allergie-suisse/allergies-intolerances/intolerances-alimentaires/intolerance-histamine,
 web,www.allergyfoundation.co.za,www.allergyfoundation.co.za,1,1,"Allergy Foundation of South Africa, fiche d’information de 2020, point 3",revue/referentiels-internationaux.md,https://www.allergyfoundation.co.za/intolerance/food-intolerance/,
 web,www.ameli.fr,www.ameli.fr,1,1,Reconnaître les signes d’AVC,revue/migraine-hormones.md,https://www.ameli.fr/assure/sante/themes/accident-vasculaire-cerebral-avc/avc-symptomes-evolution,
 web,www.ameli.fr,www.ameli.fr,1,1,appelez immédiatement le 15 ou le 112,synthese-clinique/05-alimentation.md,https://www.ameli.fr/assure/sante/themes/urticaire/que-faire-cas-faut-consulter,
+web,www.bda.uk.com,www.bda.uk.com,1,1,"Chloe Hall, 2023, British Dietetic Association",revue/referentiels-internationaux.md,https://www.bda.uk.com/resource/histamine-intolerance-and-the-low-histamine-diet.html,
 web,www.bmj.com,www.bmj.com,1,1,essai N-of-1,methode-de-recherche.md,https://www.bmj.com/content/350/bmj.h1793,
 web,www.bristol.ac.uk,www.bristol.ac.uk,1,1,QUADAS-3,methode-de-recherche.md,https://www.bristol.ac.uk/population-health-sciences/projects/quadas/quadas-3/,
 web,www.businesswire.com,www.businesswire.com,1,1,"communiqué Evommune, 29 juin 2026",dossier-de-recherche/09-degranulation-sans-ige.md,https://www.businesswire.com/news/home/20260629470075/en/Evommune-Announces-Top-line-Results-from-EVO756-Phase-2b-Trial-in-Moderate-to-Severe-Chronic-Spontaneous-Urticaria,
@@ -373,13 +402,21 @@ web,www.healthdirect.gov.au,www.healthdirect.gov.au,1,1,"Healthdirect, rubrique 
 web,www.histaminintoleranz.ch,www.histaminintoleranz.ch,1,1,"Feuille simplifiée en français, 17 novembre 2021",revue/regime-sighi.md,https://www.histaminintoleranz.ch/downloads/Feuille_di%C3%A9t%C3%A9tique_histamine_SIGHI_(FR).pdf,
 web,www.histaminintoleranz.ch,www.histaminintoleranz.ch,1,1,www.histaminintoleranz.ch,revue/regime-sighi.md,https://www.histaminintoleranz.ch/fr/telechargements.html,
 web,www.histaminintoleranz.ch,www.histaminintoleranz.ch,1,1,présentation du régime par la SIGHI,revue/regime-sighi.md,https://www.histaminintoleranz.ch/fr/therapie_regimealimentaire.html,
+web,www.jstage.jst.go.jp,www.jstage.jst.go.jp,1,1,"Horikawa et Adachi, 2008, p. 1248",revue/referentiels-internationaux.md,https://www.jstage.jst.go.jp/article/arerugi/57/12/57_KJ00005180549/_pdf/-char/ja#page=4,
 web,www.jstage.jst.go.jp,www.jstage.jst.go.jp,1,1,"Société japonaise de dermatologie, 2018, tableau 1, page 2504",revue/referentiels-internationaux.md,https://www.jstage.jst.go.jp/article/dermatol/128/12/128_2503/_pdf/-char/ja#page=2,
+web,www.jstage.jst.go.jp,www.jstage.jst.go.jp,1,1,"revue hospitalière de Kobe, 2014, p. 3",revue/referentiels-internationaux.md,https://www.jstage.jst.go.jp/article/kobecityhospital/52/0/52_1/_pdf/-char/ja#page=3,
 web,www.lib.u-tokyo.ac.jp,www.lib.u-tokyo.ac.jp,1,1,Ichushi-Web,methode-de-recherche.md,https://www.lib.u-tokyo.ac.jp/en/node/47386,
 web,www.lib.unb.ca,www.lib.unb.ca,1,1,"Garuda, Vietnam Journals Online, PakMediNet",methode-de-recherche.md,https://www.lib.unb.ca/sites/default/files/media/documents/Databases%20covering%20research%20outputs%20from%20the%20global%20south%20AG%202024-05-03.pdf,
 web,www.mdpi.com,www.mdpi.com,1,1,"Arih, 2023",synthese-clinique/06-travaux-par-pays.md,https://www.mdpi.com/2072-6643/15/19/4246,
 web,www.mediasphera.ru,www.mediasphera.ru,1,1,revue de 2023,synthese-clinique/06-travaux-par-pays.md,https://www.mediasphera.ru/issues/profilakticheskaya-meditsina/2023/6/1230549482023061130,
+web,www.monashfodmap.com,www.monashfodmap.com,1,1,"l’université Monash, 2020",revue/referentiels-internationaux.md,https://www.monashfodmap.com/blog/histamines-and-ibs/,
 web,www.nature.com,www.nature.com,1,1,"Lackner, Autriche, 2019",synthese-clinique/04-traitements.md,https://www.nature.com/articles/s41430-018-0260-5,
-web,www.scielo.org.mx,www.scielo.org.mx,1,1,le tableau 2 dans l’original en espagnol,revue/veille-alimentation.md,https://www.scielo.org.mx/j/ram/a/K5SqtwyQTzYsQmPXz5dd3Sx/?lang=es&ilang=es,
+web,www.nogr.org,www.nogr.org,1,1,"Russie, revue de 2024, p. 201",revue/referentiels-internationaux.md,https://www.nogr.org/jour/article/download/2820/2420#page=8,
 web,www.termedia.pl,www.termedia.pl,1,1,critique de spécialistes polonais,synthese-clinique/06-travaux-par-pays.md,"https://www.termedia.pl/Komentarz-Sekcji-Anafilaksji-Alergii-na-Jady-Owadow-i-Mastocytozy-Polskiego-Towarzystwa-Alergologicznego-do-artykulu-Wytyczne-diagnostyki-i-postepowania-w-nietolerancji-histaminy-autorstwa-Krzysztofa-,123,52071,0,0.html",
+web,www.termedia.pl,www.termedia.pl,1,1,section de la Société polonaise d’allergologie,revue/referentiels-internationaux.md,"https://www.termedia.pl/Komentarz-Sekcji-Anafilaksji-Alergii-na-Jady-Owadow-i-Mastocytozy-Polskiego-Towarzystwa-Alergologicznego-do-artykulu-Wytyczne-diagnostyki-i-postepowania-w-nietolerancji-histaminy-autorstwa-Krzysztofa-,123,52071,1,0.html",
+web,www.termedia.pl,www.termedia.pl,1,1,"Pologne · Buczyłko, 2022, réf. 6",revue/referentiels-internationaux.md,"https://www.termedia.pl/Usefulness-of-DAO-biomarker-in-difficult-allergy-Consideration-based-on-own-typical-cases,123,48483,1,1.html",
+web,www.termedia.pl,www.termedia.pl,1,1,recommandations de 2023,revue/referentiels-internationaux.md,"https://www.termedia.pl/Wytyczne-diagnostyki-i-postepowania-w-nietolerancji-histaminy,123,51503,1,0.html",
 web,www.ucl.ac.uk,www.ucl.ac.uk,1,1,DART-Europe,methode-de-recherche.md,https://www.ucl.ac.uk/library/dart-europe-e-theses-portal-has-closed-down,
 web,www.zbmed.de,www.zbmed.de,1,1,LIVIVO,methode-de-recherche.md,https://www.zbmed.de/fileadmin/user_upload/Downloads/Flyer/LIVIVO_Flyer_Datenbanken_englisch_Online_12_2022.pdf,
+web,zenodo.org,zenodo.org,1,1,"comparer des ingrédients de préparations infantiles, p. 3 et 14",revue/recherche-referentiels.md,https://zenodo.org/records/19391415,
+web,zenodo.org,zenodo.org,1,1,"documenter une base de données, p. 2 et 3",revue/recherche-referentiels.md,https://zenodo.org/records/19423468,

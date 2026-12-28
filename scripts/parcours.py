@@ -178,7 +178,7 @@ def guidelines(root, routes):
         references(item, "pays")
         if type(item.get("annee")) is not int or not 1000 <= item["annee"] <= 9999:
             raise ValueError(f"{uid} — année invalide")
-        if item["sighi"] not in {"Source SIGHI", "Liste citée", "Fiche citée", "Non citée"}:
+        if item["sighi"] not in {"Source SIGHI", "Liste citée", "Fiche citée", "Site cité", "Non citée"}:
             raise ValueError(f"{uid} — statut SIGHI inconnu")
         url = item["url"]
         check_source(url, uid)

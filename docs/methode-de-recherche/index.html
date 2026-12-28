@@ -63,7 +63,7 @@
 
 
         <details open><summary>Sur cette page</summary>
-<a href="#vue-densemble">Vue d’ensemble</a><a href="#etape-1-definir-la-pathologie-et-poser-les-questions">Étape 1 : définir la pathologie et poser les questions</a><a href="#etape-2-ou-chercher">Étape 2 : où chercher</a><a href="#etape-3-comment-chercher">Étape 3 : comment chercher</a><a href="#etape-4-trier-et-extraire">Étape 4 : trier et extraire</a><a href="#etape-5-evaluer-chaque-etude">Étape 5 : évaluer chaque étude</a><a href="#etape-6-recouper-les-etudes">Étape 6 : recouper les études</a><a href="#etape-7-du-resultat-au-soin">Étape 7 : du résultat au soin</a><a href="#application-a-lhistamine">Application à l’histamine</a><a href="#ce-que-ce-dossier-na-pas-livre-de-cette-methode">Ce que ce dossier n&#39;a pas livré de cette méthode</a><a href="#limites-de-la-methode">Limites de la méthode</a>
+<a href="#vue-densemble">Vue d’ensemble</a><a href="#etape-1-definir-la-pathologie-et-poser-les-questions">Étape 1 : définir la pathologie et poser les questions</a><a href="#etape-2-ou-chercher">Étape 2 : où chercher</a><a href="#etape-3-comment-chercher">Étape 3 : comment chercher</a><a href="#etape-4-trier-et-extraire">Étape 4 : trier et extraire</a><a href="#etape-5-evaluer-chaque-etude">Étape 5 : évaluer chaque étude</a><a href="#etape-6-recouper-les-etudes">Étape 6 : recouper les études</a><a href="#etape-7-du-resultat-au-soin">Étape 7 : du résultat au soin</a><a href="#application-a-lhistamine">Application à l’histamine</a><a href="#limites-du-dossier-initial-et-complements-ulterieurs">Limites du dossier initial et compléments ultérieurs</a><a href="#limites-de-la-methode">Limites de la méthode</a>
         </details>
 
         <a class="back" href="../#fiches">← Toutes les fiches</a>
@@ -509,23 +509,26 @@
 <li><strong>Évaluation, recoupement et dossier pour le médecin.</strong></li>
 </ol>
 <p><strong>Livrables attendus</strong> : le journal de recherche, le tableau des études, une synthèse par question avec sa certitude, et le dossier d’une page.</p>
-<h2 id="ce-que-ce-dossier-na-pas-livre-de-cette-methode">Ce que ce dossier n'a pas livré de cette méthode<a class="headerlink" href="#ce-que-ce-dossier-na-pas-livre-de-cette-methode" title="Permanent link">&para;</a></h2>
+<h2 id="limites-du-dossier-initial-et-complements-ulterieurs">Limites du dossier initial et compléments ultérieurs<a class="headerlink" href="#limites-du-dossier-initial-et-complements-ulterieurs" title="Permanent link">&para;</a></h2>
 <p>Un lecteur accorde à un document le crédit de la méthode qu'il annonce. Celle-ci a été écrite en
 même temps que le dossier, et plusieurs de ses livrables n'existent pas. Le relevé complet, une
 ligne par promesse, est dans <a href="../revue/promesses.tsv">revue/promesses.tsv</a> ; l'essentiel :</p>
 <ul>
-<li><strong>Aucun protocole daté n'a été figé avant lecture des résultats.</strong> Le dossier a été écrit en
+<li><strong>Le dossier initial n’avait pas de protocole fixé avant la lecture des résultats.</strong> Le dossier a été écrit en
   deux jours, les questions arrêtées en cours de route. Cette promesse-là ne peut pas être tenue
   après coup : elle vaut pour le prochain dossier, pas pour celui-ci.</li>
-<li><strong>Le journal de recherche n'est pas au format PRISMA-S.</strong> Les bases, les dates et les langues
+<li><strong>Le journal initial n’est pas au format PRISMA-S.</strong> Les bases, les dates et les langues
   sont données en prose ; l'équation exacte de chaque recherche, le nombre de résultats et le
   nombre gardé après doublons manquent, donc la recherche ne peut pas être refaite à l'identique.</li>
 <li><strong>Les grilles de risque de biais ne sont remplies sur aucune étude.</strong>
   <a href="../revue/etudes.tsv">revue/etudes.tsv</a> nomme la grille attendue et le risque jugé pour les études
   qui portent les conclusions les plus engageantes, ce qui n'est pas la même chose que d'avoir
   rempli RoB 2 ou QUADAS-3.</li>
-<li><strong>Aucune liste d'exclusion motivée n'existe.</strong> On voit les études retenues, pas celles qui ont
-  été écartées ni pourquoi.</li>
+<li><strong>Les motifs d’exclusion ne sont disponibles que pour certaines recherches.</strong> Les sélections sur la
+  <a href="../revue/selection-dao.tsv">DAO orale</a> et la <a href="../revue/tri-veille.tsv">veille alimentaire</a> conservent les décisions.
+  La <a href="../revue/recherche-referentiels/">recherche internationale sur la SIGHI</a> du 28 décembre 2026
+  documente les douze requêtes principales, les 274 notices après dédoublonnage et les accès complémentaires.
+  Ces relevés ne reconstituent pas les recherches antérieures.</li>
 <li><strong>La première vérification en aveugle a eu lieu le 23 décembre 2026</strong>, et elle est partielle : 50
   affirmations sur 264, par des agents et non par une personne
   (<a href="../revue/2026-12-23-verdict/">verdict</a>). La relecture humaine que cette méthode exige reste à

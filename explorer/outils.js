@@ -203,18 +203,23 @@ function createTools(data, articles, normalize) {
         ${search("ref-search","Rechercher…")}
         ${filter("ref-country","Tous les pays",uniqueChoices(rows.flatMap(r => r.pays)))}
         ${filter("ref-subject","Tous les sujets",uniqueChoices(rows.map(r => r.sujet),{"Intolérances alimentaires":"Intolérances"}))}
-        ${filter("ref-mention","Mention SIGHI",[["cite","Cite la SIGHI"],["Source SIGHI","Source SIGHI"],["Non citée","SIGHI non citée"]])}
+        ${filter("ref-type","Tous les types",uniqueChoices(rows.map(r => r.type)))}
+        ${filter("ref-mention","Mention SIGHI",[["cite","Cite la SIGHI"],["Liste citée","Liste citée"],
+          ["Fiche citée","Fiche citée"],["Site cité","Site cité"],["Source SIGHI","Source SIGHI"],["Non citée","SIGHI non citée"]])}
         </div><div class="tally"><span id="ref-count" role="status"></span>
           <button type="button" id="ref-reset">Effacer les filtres</button>
+          <a class="file" id="ref-method" href="${esc(articles.get("revue/recherche-referentiels.md").url)}">Méthode</a>
           ${download("data/referentiels.json","Données JSON")}</div>
         <div class="duo foods-view"><div class="picker-list" id="ref-list"></div>
           <div class="sheet" id="ref-detail" aria-live="polite"></div></div>`;
     }
     const country = $("#ref-country"), subject = $("#ref-subject"), mention = $("#ref-mention");
-    const cites = r => ["Liste citée","Fiche citée"].includes(r.sighi);
+    const type = $("#ref-type");
+    const cites = r => ["Liste citée","Fiche citée","Site cité"].includes(r.sighi);
     picker(id, {
       key:"ref", route:"referentiels", rows, noun:"document",
       include:r => (!country.value || r.pays.includes(country.value)) && (!subject.value || r.sujet === subject.value)
+        && (!type.value || r.type === type.value)
         && (!mention.value || (mention.value === "cite" ? cites(r) : r.sighi === mention.value))
         && matches("#ref-search",r.nom,r.type,r.sujet,r.pays.join(" "),r.annee,r.apport,r.limite),
       label:r => `<strong>${esc(r.nom)}</strong><span>${esc(r.pays.join(" · "))} · ${r.annee}</span>`,
@@ -408,7 +413,7 @@ function createTools(data, articles, normalize) {
     carte:["Carte des mécanismes","Sélectionnez un élément pour suivre ses liens avec l’histamine. Les flèches décrivent des rôles biologiques ou des hypothèses. Elles ne prédisent pas vos symptômes.", map],
     aliments:["Histamine dans les aliments",`Explorez ${data.aliments.length} catégories de produits analysés en Espagne. Les concentrations varient d’un échantillon à l’autre. Aucune valeur ne détermine ce que vous pouvez manger.`, foods],
     regimes:["Régimes alimentaires","Les listes de compatibilité et les analyses alimentaires répondent à des questions différentes. Ces repères ne prescrivent aucun régime.", diets],
-    referentiels:["Référentiels internationaux","Explorez les guides et études par pays. Citer la liste SIGHI ne suffit pas à valider ses notes de tolérance.", guidelines],
+    referentiels:["Référentiels internationaux","Quels guides et études citent la liste, la fiche ou le site de la SIGHI ?", guidelines],
     hypotheses:["Comparer deux hypothèses","Choisissez deux pistes pour confronter les résultats et leurs limites. Plusieurs mécanismes peuvent coexister. La comparaison ne donne pas de probabilité individuelle.", compare],
     symptomes:["Explorer les symptômes","Choisissez une situation pour préparer une consultation. Cet outil ne pose aucun diagnostic et n’enregistre pas votre sélection.", symptoms],
     chronologie:["Chronologie des études","Parcourez une sélection de travaux par année de publication. Ouvrez une étude pour voir les limites, la population et les sources.", timeline],

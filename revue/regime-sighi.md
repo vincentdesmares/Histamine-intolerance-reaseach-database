@@ -20,7 +20,7 @@ Les documents sont publiés par la SIGHI sur [www.histaminintoleranz.ch](https:/
 
 Un [avis d’experts sur les soins à domicile](https://pmc.ncbi.nlm.nih.gov/articles/PMC13447341/#Sec25) cite la liste de 2024 comme aide possible au choix des aliments en cas d’intolérance à l’histamine. Une [étude espagnole sur les amines des végétaux](https://pmc.ncbi.nlm.nih.gov/articles/PMC6306728/#B8-foods-07-00205) se réfère à une fiche antérieure. Ces deux usages documentent le rôle pratique de la SIGHI. Aucun des deux ne mesure la fréquence des réactions pour chaque note.
 
-La [revue internationale du 26 décembre](referentiels-internationaux.md) compare ces usages au protocole australien RPAH et aux recommandations sur l’urticaire. L’absence de citation de la SIGHI dans un guide ne renseigne pas sur son utilisation par l’ensemble des professionnels d’un pays.
+La [revue internationale actualisée le 28 décembre](referentiels-internationaux.md) recense sept documents citant la liste, la fiche ou le site. On y trouve aussi une lecture critique de la liste par un allergologue tchèque. La [méthode de recherche](recherche-referentiels.md) détaille les autres mentions et les textes dont le contenu reste incertain. L’absence de citation de la SIGHI dans un guide ne renseigne pas sur son utilisation par l’ensemble des professionnels d’un pays.
 
 ## Comment interpréter la note ?
 
@@ -56,7 +56,7 @@ Comparer la SIGHI à une autre stratégie accompagnée de la même façon permet
 
 ## Portée de la recherche
 
-Recherche ciblée du 25 décembre 2026. Lecture des deux PDF officiels, de la présentation du régime, de la recommandation de 2021 et des tableaux alimentaires. La liste détaillée indique notamment comme sources l’expérience des personnes concernées et la littérature. Elle ne donne pas de taux de réaction observé pour chaque note.
+Première recherche du 25 décembre 2026, avant la [recherche élargie du 28 décembre](recherche-referentiels.md). Lecture des deux PDF officiels, de la présentation du régime, de la recommandation de 2021 et des tableaux alimentaires. La liste détaillée indique notamment comme sources l’expérience des personnes concernées et la littérature. Elle ne donne pas de taux de réaction observé pour chaque note.
 
 - PubMed et Europe PMC, recherche dans les titres et résumés avec `SIGHI`, `"Swiss Interest Group Histamine Intolerance"` ou `"Swiss Interest Group for Histamine Intolerance"`. Les deux mêmes notices sans rapport dans chaque base. PubMed n’a pas reconnu les deux expressions exactes.
 - Europe PMC, recherche étendue au texte indexé avec `("SIGHI" AND histamine) OR "Swiss Interest Group Histamine Intolerance"`. Trois notices dont les deux versions linguistiques d’un avis d’experts sur l’EM/SFC et un recueil de résumés de congrès. La mention de la liste dans [l’avis d’experts](https://pmc.ncbi.nlm.nih.gov/articles/PMC13447341/) ne mesure pas son efficacité.

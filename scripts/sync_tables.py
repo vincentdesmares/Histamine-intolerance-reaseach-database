@@ -131,6 +131,8 @@ def build_dashboard(root: Path) -> str:
         "[limites des données alimentaires](../revue/alimentation-v2.md). Le [régime SIGHI](../revue/regime-sighi.md) "
         "illustre la différence entre compatibilité et teneur mesurée. Les [référentiels par pays](../data/referentiels.json) "
         "renvoient aux documents de la [synthèse internationale](../revue/referentiels-internationaux.md). "
+        "La [méthode de recherche sur la SIGHI](../revue/recherche-referentiels.md) "
+        "donne accès aux requêtes et aux décisions par notice. "
         "Le [journal de tri](../revue/tri-veille.tsv) "
         "documente les décisions sur les [références de veille](../data/veille.json).",
         "",

@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-28",
+  "requetes": {
+    "PM": {
+      "base": "pubmed",
+      "requete": "SIGHI[tiab] OR \"histamine intolerance\"[tiab] OR \"ingested histamine\"[tiab] OR \"low histamine diet\"[tiab] OR \"histamine free diet\"[tiab] OR \"histamine restricted diet\"[tiab] OR \"histamine elimination diet\"[tiab] OR \"histamine poor diet\"[tiab] OR \"histamine reduced diet\"[tiab] OR \"histamine exclusion diet\"[tiab]",
+      "n": 228
+    },
+    "EP": {
+      "base": "europe_pmc",
+      "requete": "(SRC:MED OR SRC:PMC OR SRC:PPR) AND (TITLE_ABS:(\"histamine intolerance\" OR \"ingested histamine\" OR \"low histamine diet\" OR \"histamine free diet\" OR \"histamine restricted diet\" OR \"histamine elimination diet\" OR \"histamine poor diet\" OR \"histamine reduced diet\" OR \"histamine exclusion diet\" OR \"Histaminintoleranz\" OR \"intolerancia a la histamina\" OR \"intolerância à histamina\" OR \"intolérance à l’histamine\" OR \"nietolerancja histaminy\") OR ((SIGHI OR \"Swiss Interest Group\" OR \"histaminintoleranz.ch\" OR \"mastzellaktivierung.info\" OR \"Schweizerische Interessengemeinschaft\") AND (histamine OR mastocytosis OR \"mast cell\")))",
+      "n": 227,
+      "aliases": [
+        "PMC13825884"
+      ]
+    },
+    "CT": {
+      "base": "clinicaltrials",
+      "requete": "SIGHI OR \"Swiss Interest Group Histamine Intolerance\" OR \"histaminintoleranz.ch\" OR \"mastzellaktivierung.info\" OR \"histamine intolerance\" OR \"ingested histamine\" OR \"low histamine diet\" OR \"histamine free diet\" OR \"histamine restricted diet\" OR \"histamine elimination diet\" OR \"histamine poor diet\" OR \"histamine reduced diet\" OR \"histamine exclusion diet\"",
+      "n": 13
+    },
+    "OA0": {
+      "base": "openalex",
+      "requete": "\"SIGHI\" AND (histamine OR mastocytosis OR \"mast cell\")",
+      "n": 13
+    },
+    "OA1": {
+      "base": "openalex",
+      "requete": "\"Swiss Interest Group Histamine Intolerance\"",
+      "n": 9
+    },
+    "OA2": {
+      "base": "openalex",
+      "requete": "\"Swiss Interest Group for Histamine Intolerance\"",
+      "n": 0
+    },
+    "OA3": {
+      "base": "openalex",
+      "requete": "\"Swiss Interest Group on Histamine Intolerance\"",
+      "n": 0
+    },
+    "OA4": {
+      "base": "openalex",
+      "requete": "\"Schweizerische Interessengemeinschaft Histamin-Intoleranz\"",
+      "n": 0
+    },
+    "OA5": {
+      "base": "openalex",
+      "requete": "\"mastzellaktivierung.info\" OR \"histaminintoleranz.ch\"",
+      "n": 0
+    },
+    "OA6": {
+      "base": "openalex",
+      "requete": "\"SIGHI\" AND (histamina OR histamin OR histaminy OR histaminose OR histaminosis)",
+      "n": 9
+    },
+    "OA7": {
+      "base": "openalex",
+      "requete": "\"Swiss Interest Group\" AND (histamine OR histaminosis OR mastocytosis)",
+      "n": 9
+    },
+    "OA8": {
+      "base": "openalex",
+      "requete": "\"SIGHI\" AND (histaminintoleranz OR DAO OR \"low histamine\")",
+      "n": 11
+    }
+  }
+}
