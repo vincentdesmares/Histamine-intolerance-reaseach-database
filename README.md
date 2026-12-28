@@ -29,7 +29,9 @@ Sur 94 notices examinées, neuf publications cliniques ont été retenues. Les q
 
 La [fiche SIGHI](revue/regime-sighi.md) renvoie aux deux listes officielles en français. L’explorateur met en regard les [approches alimentaires](data/regimes.json) et les mesures publiées pour cinq aliments ou familles d’aliments. Une note de compatibilité ne se convertit pas en milligrammes.
 
-Les [référentiels internationaux](revue/referentiels-internationaux.md) distinguent les documents qui citent la SIGHI, les protocoles hospitaliers comme celui de Sydney (RPAH) et les recommandations sur l’urticaire. Dans l’explorateur, ouvrez **Aliments → Référentiels** pour filtrer les [documents](data/referentiels.json) par pays, sujet et mention de la SIGHI.
+Les [référentiels internationaux](revue/referentiels-internationaux.md) distinguent les documents qui citent la SIGHI, les protocoles hospitaliers comme celui de Sydney (RPAH) et les recommandations sur l’urticaire. Dans l’explorateur, ouvrez **Aliments → Référentiels** pour filtrer les [documents](data/referentiels.json) par pays, sujet, type de document et mention de la SIGHI.
+
+La [méthode de recherche internationale](revue/recherche-referentiels.md) détaille les 274 notices examinées et les recherches régionales complémentaires. Elle distingue les citations de la liste, de la fiche simplifiée et du site de la SIGHI.
 
 Le [premier bilan de veille](revue/veille-alimentation.md) détaille les études retenues et les quatre essais ajoutés au suivi. Le [journal des 53 décisions de tri](revue/tri-veille.tsv) conserve aussi les références indirectes et les doublons repérés.
 

@@ -13,6 +13,7 @@ all: sync
 check:
 	$(PYTHON) scripts/check_repo.py --strict
 	$(PYTHON) scripts/recherche_dao.py
+	$(PYTHON) scripts/recherche_referentiels.py
 	$(PYTHON) scripts/veille.py
 	$(PYTHON) scripts/parcours.py
 	$(PYTHON) scripts/sync_tables.py --check
